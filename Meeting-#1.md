@@ -7,7 +7,12 @@ Location: Google Meet
 
 ## Participants
 
-[] TBD
+-[]
+-[]
+-[]
+-[]
+-[]
+-[]
 
 ## Action Items
 
