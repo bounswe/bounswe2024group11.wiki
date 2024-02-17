@@ -7,17 +7,12 @@ Location: Google Meet
 
 ## Participants
 
--[]
-
--[]
-
--[]
-
--[]
-
--[]
-
--[]
+- [ ]  @meminciftci 
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ## Action Items
 
