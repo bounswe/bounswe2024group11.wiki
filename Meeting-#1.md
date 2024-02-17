@@ -8,10 +8,15 @@ Location: Google Meet
 ## Participants
 
 -[]
+
 -[]
+
 -[]
+
 -[]
+
 -[]
+
 -[]
 
 ## Action Items
