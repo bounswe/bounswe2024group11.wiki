@@ -28,11 +28,13 @@ Location: Google Meet
 
 ## Outcomes
 
-*
+* Everyone will learn the fundamentals of Git and GitHub. 
+* Everyone will create an issue for creating a bio page for themselves.
+* Everyone will create their bio page.
+* Arda will create a discord server for communication.
+* Ümit Can will create an issue template and a private drive folder for sharing documents.
+* Hasan Kerem will create a poll to determine the date and time of the weekly meetings.
+* Muhammet Emin will document the first meeting's notes.
+* Emre will update the description of the labels. 
 
-
-## Action Items
-
-- Do X
-- Do Y
 
