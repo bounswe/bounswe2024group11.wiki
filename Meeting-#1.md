@@ -36,5 +36,6 @@ Location: Google Meet
 * Hasan Kerem will create a poll to determine the date and time of the weekly meetings.
 * Muhammet Emin will document the first meeting's notes.
 * Emre will update the description of the labels. 
+* Information about the personal efforts will be documented on the drive folder until the next meeting.
 
 
