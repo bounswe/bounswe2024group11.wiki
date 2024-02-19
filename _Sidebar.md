@@ -1,9 +1,6 @@
 ## BOUNSWE 2024 Group 11
 
-[Team Members](https://github.com/bounswe/bounswe2024group11/wiki/Team-Members)
-[Repository Research](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research)
-
-Contributors
+🧑🏼‍💻 Contributors
 - [Arda Vural]()
 - [Ceydanur ŞEN](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)
 - [Emre Kılıç]()
