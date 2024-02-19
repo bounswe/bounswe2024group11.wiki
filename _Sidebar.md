@@ -12,7 +12,7 @@
 - [Emre Kılıç]()
 - [Hasan Kerem Şeker](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker)
 - [Muhammed Emin Arayıcı]()
-- [Muhammet Emin Çiftçi]()
+- [Muhammet Emin Çiftçi](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i)
 - [Mücahit Erdoğan Ünlü](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC)
 - [Ozan Oytun Karakaya](https://github.com/bounswe/bounswe2024group11/wiki/Ozan-Oytun-Karakaya)
 - [Ümit Can Evleksiz](https://github.com/bounswe/bounswe2024group11/wiki/%C3%9Cmit-Can-Evleksiz)
@@ -22,4 +22,4 @@
 
 ## ✍ Meeting Notes
 
-- [Meeting #1]()
+- [Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231)
