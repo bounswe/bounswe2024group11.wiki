@@ -24,7 +24,7 @@
 </summary>
 
 - [Arda Vural]()
-- [Ceydanur ŞEN]()
+- [Ceydanur ŞEN](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Ceydanur-%C5%9Een))
 - [Emre Kılıç]()
 - [Hasan Kerem Şeker](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Hasan-Kerem-Şeker))
 - [Muhammed Emin Arayıcı]()
