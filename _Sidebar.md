@@ -2,9 +2,7 @@
 <details>
 
 <summary>
-
 ## 🧑🏼‍💻 Contributors
-
 </summary>
 
 - [Arda Vural]()
