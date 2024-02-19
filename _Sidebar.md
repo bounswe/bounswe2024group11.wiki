@@ -1,4 +1,4 @@
-## BOUNSWE2024 Group 11
+# BOUNSWE2024 G11
 <details>
 
 <summary>
