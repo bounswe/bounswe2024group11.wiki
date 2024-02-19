@@ -20,6 +20,13 @@
 
 </details>
 
+<details>
+<summary>
+
 ## 📆 Meeting Notes
 
+</summary>
+
 - [Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231)
+
+</details>
