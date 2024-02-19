@@ -19,3 +19,7 @@
 - [Yunus Kağan Aydın](https://github.com/bounswe/bounswe2024group11/wiki/Yunus-Ka%C4%9Fan-Ayd%C4%B1n)
 
 </details>
+
+## ✍ Meeting Notes
+
+- [Meeting #1]()
