@@ -9,7 +9,7 @@
 
 - [Arda Vural]()
 - [Ceydanur ŞEN](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)
-- [Emre Kılıç]()
+- [Emre Kılıç](https://github.com/bounswe/bounswe2024group11/wiki/Emre-Kılıç)
 - [Hasan Kerem Şeker](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker)
 - [Muhammed Emin Arayıcı]()
 - [Muhammet Emin Çiftçi](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i)
