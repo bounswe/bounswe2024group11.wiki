@@ -21,7 +21,7 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 | Emre Kılıç             | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Emre-Kılıç)          | [⚡️ Efforts]()   |
 | Hasan Kerem Şeker      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker)| [⚡️ Efforts]() |
 | Muhammed Emin Arayıcı  | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Muhammed-Emin-Arayıcı)| [⚡️ Efforts]()  |
-| Muhammet Emin Çiftçi   | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i) | [⚡️ Efforts]()  |
+| Muhammet Emin Çiftçi   | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i) | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Muhammet-Emin-%C3%87ift%C3%A7i))  |
 | Mücahit Erdoğan Ünlü   | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC) | [⚡️ Efforts]()  |
 | Ozan Oytun Karakaya    | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Ozan-Oytun-Karakaya) | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Efforts-(Ozan-Oytun-Karakaya))  |
 | Ümit Can Evleksiz      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/%C3%9Cmit-Can-Evleksiz) | [⚡️ Efforts]()  |
