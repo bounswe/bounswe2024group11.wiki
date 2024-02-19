@@ -2,15 +2,15 @@
 
 ## 🔗 Shortcuts
 
-- [About Project](#-about-project)
-- [Contributors](#-contributors)
-- [Meeting Notes](#-meeting-notes)
-- [Resources](#-resources)
-- [Research](#-research)
+- [About Project](https://github.com/bounswe/bounswe2024group11/wiki#about-project)
+- [Contributors](https://github.com/bounswe/bounswe2024group11/wiki#contributors)
+- [Meeting Notes](https://github.com/bounswe/bounswe2024group11/wiki#meeting-notes)
+- [Resources](https://github.com/bounswe/bounswe2024group11/wiki#resources)
+- [Research](https://github.com/bounswe/bounswe2024group11/wiki#research)
 
 ## ⏳ Status
 
-Metawork
+Metawork 👽
 
 ## 🧑🏼‍💻 Contributors
 
