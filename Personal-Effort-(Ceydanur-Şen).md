@@ -5,4 +5,4 @@
 * Created a bio page for myself.
 * Researched some repository on GitHub.
 * Studied Git commands and watched "Git For Ages 4 And Up" on YouTube.
-* Prepared a Research page.
+* Prepared a Resources page for further use.
