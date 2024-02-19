@@ -5,6 +5,6 @@
 * [Mücahit Erdoğan Ünlü](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC)
 * [Arda Vural](https://github.com/ArdaVural)
 * [Ozan Oytun Karakaya](https://github.com/bounswe/bounswe2024group11/wiki/Ozan-Oytun-Karakaya)
-* [Ceyda Nur Şen](https://github.com/ceydanursen)
+* [Ceyda Nur Şen](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)
 * [Emre Kılıç](https://github.com/tenacke)
 * [Yunus Kağan Aydın](https://github.com/bounswe/bounswe2024group11/wiki/Yunus-Ka%C4%9Fan-Ayd%C4%B1n)
