@@ -45,3 +45,17 @@ Pynecone, or with its name Reflex, is an extensive full-stack web framework for 
 You can check this repository and learn more about it [here](https://github.com/reflex-dev/reflex).
 
 > Muhammed Emin Arayici
+
+## TheAlgorithms/Python
+
+This repository provides a wide range of implementations for algorithms and data structures using Python. It has well explanatory parts that covers important algorithms such as sorting, searching, and dynamic programming. Also, detailed explanation and comments for the code are given by the contributors, which makes it an excellent resource for learners.
+
+### Comments:
+
+* It has some visual explanations making the algortihms easier to understand.
+* It provides some analysis for algorithms and this feature allows us to gain a deeper understanding.
+* The repository has a large community of contributors and users who are willing to help. This can be beneficial for asking questions, and learning from others' experiences.
+
+You can check this repository and learn more about it [here](https://github.com/subbarayudu-j/TheAlgorithms-Python).
+
+> Ceydanur Şen
