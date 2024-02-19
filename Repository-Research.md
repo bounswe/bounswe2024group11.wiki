@@ -30,3 +30,18 @@ Off-the-shelf chains make it easy to get started. Components make it easy to cus
 You can check this repository and learn more about it [here](https://github.com/langchain-ai/langchainjs).
 
 > Hasan Kerem Şeker
+
+
+## Pynecone (renamed to Reflex)
+
+Pynecone, or with its name Reflex, is an extensive full-stack web framework for Python. It allows you to write both your full back-end and your full front-end in Python. You do not even use HTML. Also, with some limitations, it offers a hosting option so that with one tool, you can do almost everything you need to build a web site.
+
+### Comments:
+- It has a Swift like writing and reading experience for frontend, which is, in my opinion, very elegant, neat and clean.
+- You don't need to learn or master different languages for web development. Knowing only Python is enough.
+- It has a great compatibility with React components so that you can add your desired components which are not implemented as default. This gives a flexibility and adaptability to the developer.
+- In case you wonder what is happening under the hood, it generates some JS etc. files from your Python scripts. What is better, you can also see those generated files.
+
+You can check this repository and learn more about it [here](https://github.com/reflex-dev/reflex).
+
+> Muhammed Emin Arayici
