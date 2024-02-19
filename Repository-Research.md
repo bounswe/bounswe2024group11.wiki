@@ -32,7 +32,7 @@ You can check this repository and learn more about it [here](https://github.com/
 > Hasan Kerem Şeker
 
 
-## Pynecone (renamed to Reflex)
+## 🌲 Pynecone (renamed to Reflex)
 
 Pynecone, or with its name Reflex, is an extensive full-stack web framework for Python. It allows you to write both your full back-end and your full front-end in Python. You do not even use HTML. Also, with some limitations, it offers a hosting option so that with one tool, you can do almost everything you need to build a web site.
 
