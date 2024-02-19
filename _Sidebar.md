@@ -44,7 +44,7 @@
 - [Arda Vural]()
 - [Ceydanur ŞEN]()
 - [Emre Kılıç]()
-- [Hasan Kerem Şeker]()
+- [Hasan Kerem Şeker](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Hasan-Kerem-Şeker))
 - [Muhammed Emin Arayıcı]()
 - [Muhammet Emin Çiftçi]()
 - [Mücahit Erdoğan Ünlü]()
