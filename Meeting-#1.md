@@ -1,4 +1,5 @@
 ---
+<img width="1728" alt="Meeting #1" src="https://github.com/bounswe/bounswe2024group11/assets/68506701/265fd56e-7fca-4a58-8b9b-a4c2d90868f1">
 
 ## 2024G11 Meeting #1 Notes
 
