@@ -8,11 +8,9 @@
 - [Resources](#-resources)
 - [Research](#-research)
 
-## 🧱 About Project
+## 🧱 Status
 
-As a group of 10 passionate people, we are building a Github repository to grasp various aspects of OSS (Open Source Software), collaborative development, teamwork, project management, and as well as programming.
-
-Currently, we are doing the "metawork", where we build rather an infrastructure for what's coming up the next semester.
+Metawork
 
 ## 🧑🏼‍💻 Contributors
 
@@ -37,4 +35,4 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 
 ## 🔎 Research
 
-<!-- Useful git, github, docs links -->
+<!-- Useful git, GitHub, docs links -->
