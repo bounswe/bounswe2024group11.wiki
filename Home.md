@@ -25,6 +25,8 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 
 ## 📆 Meeting Notes
 
+- [Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231)
+
 ## 📚 Resources
 
 <!-- How we name stuff, how we open PR, what templates we use -->
