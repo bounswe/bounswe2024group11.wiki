@@ -1,4 +1,3 @@
-# Emre Kılıç
 <img src="https://github.com/bounswe/bounswe2024group11/assets/65127441/a5d5a2f1-10ad-460f-a567-1bb5394a3b1a" width=256>
 
 ## About
