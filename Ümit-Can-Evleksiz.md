@@ -1,4 +1,4 @@
-<img src="https://avatars.githubusercontent.com/u/101991332?s=400&u=3c5ab94be0bcfc8e8336aad2962f0b7589b312fa&v=4" width=256>
+<img src="https://media.licdn.com/dms/image/D5603AQG7_il61S-hvg/profile-displayphoto-shrink_400_400/0/1683663177233?e=1714003200&v=beta&t=YlVvLDdHRLceBNOX1GhK5d7d8UYqdhVaewj3Z7099i8" width=256>
 
 ## About 
 
