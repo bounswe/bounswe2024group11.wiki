@@ -4,19 +4,19 @@ This is the Wiki page for 2024G11, you will be able to find some handy informati
 It's recommended to utilize the sidebar to navigate yourself through, 👉
 In any case, find the essential info below though 👇
 
-## About Project
+## 🧱 About Project
 
-As a group of 10 passionate people, we are building a Github repository to grasp various aspects of OSS (Open Source Software), collaborative development, team work, project management, and as well as programming.
+As a group of 10 passionate people, we are building a Github repository to grasp various aspects of OSS (Open Source Software), collaborative development, teamwork, project management, and as well as programming.
 
-## Contributors
+## 🧑🏼‍💻 Contributors
 
-## Meeting Notes
+## 📆 Meeting Notes
 
-## Resources
+## 📚 Resources
 
 <!-- How we name stuff, how we open PR, what templates we use -->
 
-## Resources
+## 🔎 Research
 
 <!-- Useful git, github, docs links -->
 
