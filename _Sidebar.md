@@ -5,9 +5,7 @@
 
 <details>
 <summary>
-
-## 🧑🏼‍💻 Contributors
-
+**🧑🏼‍💻 Contributors**
 </summary>
 
 - [Arda Vural]()
@@ -25,9 +23,7 @@
 
 <details>
 <summary>
-
-## 📆 Meeting Notes
-
+**📆 Meeting Notes**
 </summary>
 
 - [Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231)
@@ -36,9 +32,7 @@
 
 <details>
 <summary>
-
-## 📃 Personal Efforts
-
+**📃 Personal Efforts**
 </summary>
 
 - [Arda Vural]()
