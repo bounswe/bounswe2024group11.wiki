@@ -30,3 +30,23 @@
 - [Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231)
 
 </details>
+
+<details>
+<summary>
+
+## 📃 Personal Efforts
+
+</summary>
+
+- [Arda Vural]()
+- [Ceydanur ŞEN]()
+- [Emre Kılıç]()
+- [Hasan Kerem Şeker]()
+- [Muhammed Emin Arayıcı]()
+- [Muhammet Emin Çiftçi]()
+- [Mücahit Erdoğan Ünlü]()
+- [Ozan Oytun Karakaya]()
+- [Ümit Can Evleksiz]()
+- [Yunus Kağan Aydın]()
+
+</details>
