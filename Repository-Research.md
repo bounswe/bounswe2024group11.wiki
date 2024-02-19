@@ -13,7 +13,7 @@ I chose this repository for a few reasons:
 
 You can check this repository and learn more about it [here](https://github.com/pandas-dev/pandas).
 
-[Ozan Oytun Karakaya](https://github.com/bounswe/bounswe2024group11/wiki/Ozan-Oytun-Karakaya)
+> Ozan Oytun Karakaya
 
 # 🔗 LangChain
 
@@ -31,4 +31,4 @@ Off-the-shelf chains make it easy to get started. Components make it easy to cus
 
 You can check this repository and learn more about it [here](https://github.com/langchain-ai/langchainjs).
 
-[Hasan Kerem Şeker](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker)
+> https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker
