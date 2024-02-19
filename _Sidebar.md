@@ -1,6 +1,6 @@
-# BOUNSWE 2024 Group 11
+## BOUNSWE2024 Group 11
 
-## 🧑🏼‍💻 Contributors
+### 🧑🏼‍💻 Contributors
 - [Arda Vural]()
 - [Ceydanur ŞEN](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)
 - [Emre Kılıç]()
