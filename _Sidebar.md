@@ -2,7 +2,6 @@
 <details>
 
 <summary>
-
 ## 🧑🏼‍💻 Contributors
 
 </summary>
