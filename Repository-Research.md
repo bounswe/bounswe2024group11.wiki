@@ -31,4 +31,4 @@ Off-the-shelf chains make it easy to get started. Components make it easy to cus
 
 You can check this repository and learn more about it [here](https://github.com/langchain-ai/langchainjs).
 
-> https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker
+> Hasan Kerem Şeker
