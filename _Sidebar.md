@@ -1,6 +1,6 @@
 # BOUNSWE2024 - G11
 
-## Shortcuts
+## 🔗 Shortcuts
 
 - [About Project](#-about-project)
 - [Contributors](#-contributors)
@@ -8,7 +8,7 @@
 - [Resources](#-resources)
 - [Research](#-research)
 
-## 🧱 Status
+## ⏳ Status
 
 Metawork
 
