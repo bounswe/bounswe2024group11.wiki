@@ -1,6 +1,4 @@
 ## BOUNSWE2024 Group 11
-
-
 <details>
 
 <summary>
