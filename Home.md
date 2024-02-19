@@ -1,5 +1,22 @@
 # Boğaziçi University Software Engineering ‐ 2024 Group 11
 
 This is the Wiki page for 2024G11, you will be able to find some handy information around.
+It's recommended to utilize the sidebar to navigate yourself through, 👉
+In any case, find the essential info below though 👇
 
-We recommend using the sidebar to navigate yourself through.
+## About Project
+
+As a group of 10 passionate people, we are building a Github repository to grasp various aspects of OSS (Open Source Software), collaborative development, team work, project management, and as well as programming.
+
+## Contributors
+
+## Meeting Notes
+
+## Resources
+
+<!-- How we name stuff, how we open PR, what templates we use -->
+
+## Resources
+
+<!-- Useful git, github, docs links -->
+
