@@ -2,9 +2,11 @@
 
 
 <details>
+
 <summary>
 ## 🧑🏼‍💻 Contributors
 </summary>
+
 - [Arda Vural]()
 - [Ceydanur ŞEN](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)
 - [Emre Kılıç]()
