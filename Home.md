@@ -28,7 +28,9 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 
 ## 📆 Meeting Notes
 
-- [Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231)
+| Meeting Number | Date       | Meeting Notes Link                                       |
+|----------------|------------|----------------------------------------------------------|
+| 1              | 2024-02-15 | [Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231) |
 
 ## 📚 Resources
 
