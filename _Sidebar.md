@@ -1,7 +1,4 @@
-
 # BOUNSWE2024 G11
-
-[Home](https://github.com/bounswe/bounswe2024group11/wiki)
 
 <details>
 <summary>
