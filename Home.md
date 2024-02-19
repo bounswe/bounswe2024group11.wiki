@@ -6,7 +6,9 @@ In any case, find the essential info below though 👇
 
 ## 🧱 About Project
 
-As a group of 10 passionate people, we are building a Github repository to grasp various aspects of OSS (Open Source Software), collaborative development, teamwork, project management, and as well as programming.
+As a group of 10 passionate people, we are building a Github repository to grasp various aspects of OSS (Open Source Software), collaborative development, teamwork, project management, and as well as programming. 
+
+Currently, we are doing the "metawork", where we build rather an infrastructure for what's coming up the next semester.
 
 ## 🧑🏼‍💻 Contributors
 
