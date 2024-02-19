@@ -10,9 +10,6 @@ As a group of 10 passionate people, we are building a Github repository to grasp
 
 ## 🧑🏼‍💻 Contributors
 
-
-# BOUNSWE2024 G11
-
 - [Arda Vural]()
 - [Ceydanur ŞEN](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)
 - [Emre Kılıç]()
