@@ -19,7 +19,7 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 | Arda Vural             | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural)         | [⚡️ Efforts]()   |
 | Ceydanur ŞEN           | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)  | [⚡️ Efforts]()   |
 | Emre Kılıç             | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Emre-Kılıç)          | [⚡️ Efforts]()   |
-| Hasan Kerem Şeker      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker)| [⚡️ Efforts]() https://github.com/bounswe/bounswe2024group11/wiki/_new  |
+| Hasan Kerem Şeker      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker)| [⚡️ Efforts]() |
 | Muhammed Emin Arayıcı  | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Muhammed-Emin-Arayıcı)| [⚡️ Efforts]()  |
 | Muhammet Emin Çiftçi   | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i) | [⚡️ Efforts]()  |
 | Mücahit Erdoğan Ünlü   | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC) | [⚡️ Efforts]()  |
