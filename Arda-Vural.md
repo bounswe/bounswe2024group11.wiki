@@ -1,5 +1,5 @@
-![kitten](https://github.com/bounswe/bounswe2024group11/assets/102807342/351b288a-c075-4b17-9821-4c2562cf3689)
 
+![Png](https://github.com/bounswe/bounswe2024group11/assets/102807342/8da65441-470c-4978-b803-d878afea80ec)
 
 ## About
 
