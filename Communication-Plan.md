@@ -1,6 +1,7 @@
 # Communication Plan
 
-* Who will participate: Everyone
-* Where: CMPE Lounge
-* Purpose: Weekly Sync
-* When: Saturday 6 PM or Sunday 11 AM
+| Participants | Location    | Purpose       | Date/Time                           |
+|--------------|-------------|---------------|-------------------------------------|
+| Everyone     | CMPE Lounge | Weekly Sync   | Saturday 6 PM  or Sunday 11 AM      |
+
+> This plan is subject to additions and modifications.
