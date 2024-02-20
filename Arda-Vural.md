@@ -18,6 +18,6 @@ Currently, I'm trying to find the right path for me.
 * Bartending
 
 ## Contact
-E-mail: arda.vural@std.bogazici.edu.tr , ardavural09@gmail.com
-[GitHub](github.com/ArdaVural)
-[LinkedIn](https://www.linkedin.com/in/ardavural/)
+* E-mail: arda.vural@std.bogazici.edu.tr , ardavural09@gmail.com
+* [GitHub](github.com/ArdaVural)
+* [LinkedIn](https://www.linkedin.com/in/ardavural/)
