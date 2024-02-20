@@ -18,7 +18,7 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 |------------------------|-------------------------------------------------------------------------------------|-------------------|
 | Arda Vural             | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural)         | [⚡️ Efforts]()   |
 | Ceydanur ŞEN           | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)  | [⚡️ Efforts]()   |
-| Emre Kılıç             | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Emre-Kılıç)          | [⚡️ Efforts]()   |
+| Emre Kılıç             | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Emre-Kılıç)          | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Emre-Kılıç-Personal-Effort)   |
 | Hasan Kerem Şeker      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker)| [⚡️ Efforts]() |
 | Muhammed Emin Arayıcı  | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Muhammed-Emin-Arayıcı)| [⚡️ Efforts]()  |
 | Muhammet Emin Çiftçi   | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i) | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Muhammet-Emin-%C3%87ift%C3%A7i))  |
