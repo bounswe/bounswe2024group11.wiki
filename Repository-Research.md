@@ -59,3 +59,15 @@ This repository provides a wide range of implementations for algorithms and data
 You can check this repository and learn more about it [here](https://github.com/subbarayudu-j/TheAlgorithms-Python).
 
 > Ceydanur Şen
+
+## [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS)
+
+This repository dives very deep into JS, and its compiler, providing valuable insights into scoping, variables, the inner mechanics that most of people is cluelass about. I enjoy reading this repo as it never fails to deliver useful content to get deeper knowledge of my everyday language JS/TS.
+
+### Comments:
+
+* It is a book-as-a-repo.
+* It has a very solid open-source foundation.
+* It has a very tangible language.
+
+> Ümit Can Evleksiz
