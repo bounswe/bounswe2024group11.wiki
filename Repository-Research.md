@@ -71,3 +71,19 @@ This repository dives very deep into JS, and its compiler, providing valuable in
 * It has a very tangible language.
 
 > Ümit Can Evleksiz
+
+## [React Router Typesafe](https://github.com/fredericoo/react-router-typesafe)
+
+This addition to the React Router library brings the type-safety it needed from the getgo. The actions are typed properly, making developers' life easier when using. 
+
+### Comments:
+
+* It's a repo from a good friend of mine and coworker!
+* I was introduced to the idea and execution and loved the process and progress from him.
+* I have also used it for a demo project I have done as a prospect to the company that I work at the moment. Therefore it has a special place in my heart.
+
+> Ümit Can Evleksiz
+
+## [Astro](https://github.com/withastro/astro)
+
+TBD
