@@ -7,6 +7,7 @@
 - [Meeting Notes](https://github.com/bounswe/bounswe2024group11/wiki#meeting-notes)
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki#resources)
 - [Research](https://github.com/bounswe/bounswe2024group11/wiki#research)
+- [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)
 
 ## ⏳ Status
 
