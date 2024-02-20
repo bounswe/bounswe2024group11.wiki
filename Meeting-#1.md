@@ -4,7 +4,9 @@
 ## Meeting #1 Notes
 
 **Date:** Feb 17, 2024  
-**Location:** Google Meet
+**Location:** Google Meet  
+**Time:** 18:00  
+**Duration:** 1 hour 30 minutes
 
 ### Participants
 
