@@ -107,3 +107,19 @@ Flink is a unified stream-processing and batch-processing framework written in J
 
 > Emre Kılıç
 
+## freeCodeCamp
+
+freeCodeCamp is a friendly community where everybody can learn how to code for free. It is run by a charity that is donor-supported to help millions of busy adults transition into tech. Their community has already helped more than 40,000 people get their first developer job.
+
+Their full-stack web development and machine learning curriculum is completely free and self-paced. They have thousands of interactive coding challenges to help people expand their skills.
+
+
+### Comments
+
+* It helped me to get a general perspective in building algorithms for different coding practices.
+* The fact that its running by a charity helping millions of people to meet with tech industry is a big bonus.
+
+You can check this repository and learn more about it [here](https://github.com/freeCodeCamp/freeCodeCamp).
+
+> Yunus Kağan Aydın
+
