@@ -1,7 +1,7 @@
 ---
 <img width="1728" alt="Meeting #1" src="https://github.com/bounswe/bounswe2024group11/assets/68506701/265fd56e-7fca-4a58-8b9b-a4c2d90868f1">
 
-## 2024G11 Meeting #1 Notes
+## Meeting #1 Notes
 
 **Date:** Feb 17, 2024  
 **Location:** Google Meet
@@ -21,7 +21,7 @@
 | Ümit Can Evleksiz      |
 | Yunus Kağan Aydın      |
 
-### Objectives
+### Agenda
 
 1. Getting to know each other as team members.
 2. Getting familiar with the repository.
@@ -29,7 +29,7 @@
 4. Deciding on how to adjust the labels and the Wiki page.
 5. Giving tasks to team members.
 
-### Outcomes
+### Action Items
 
 1. Everyone will learn the fundamentals of Git and GitHub.
 2. Everyone will create an issue for creating a bio page for themselves.
