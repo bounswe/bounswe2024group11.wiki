@@ -1,4 +1,4 @@
-# Communication Plan
+# Settled Meetings
 
 | Participants | Location    | Purpose       | Date/Time                           |
 |--------------|-------------|---------------|-------------------------------------|
