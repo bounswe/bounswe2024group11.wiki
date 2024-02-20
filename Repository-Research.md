@@ -86,4 +86,12 @@ This addition to the React Router library brings the type-safety it needed from 
 
 ## [Astro](https://github.com/withastro/astro)
 
-TBD
+A perfect web framework to create content-driven well-performing and SEO-friendly websites. The DevEX is second to none. The skill floor and ceiling are great. It is as easy for a non-web-developer to create a blog, article, biography with a bunch of templates and examples without having to deal with complex routing, data fetching, validation, etc.
+
+### Comments
+
+* Yet another web framework :) :) But we love variety.
+* Helped my friend create his blog page, within a few hours or less.
+* With Astro, we are building an open-source design-system which I will not disclose here at the moment
+
+> Ümit Can Evleksiz
