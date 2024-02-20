@@ -4,45 +4,63 @@
 
 <!--- Provide the information about date, location, time, and duration -->
 
-**Date:** [Month] [Day], 2024  
-**Location:** [Location]  
-**Time:** [Hour]:[Minute]  
-**Duration:** [Hour], [Minute]  
+* 📆 **Date:** [Month] [Day], 2024  
+*  📍 **Location:** [Location]  
+* ⏰ **Time:** [Hour]:[Minute]  
+* ⌛ **Duration:** [Hour], [Minute]  
 
-### Participants
+### 🧑🏼‍💻 Participants
 
 <!--- Provide the information about participated members -->
+<!--- Use ✅ for participated members -->
+<!--- Use ⬜️ for non-participated members --> 
 
-| Participant            |
-|------------------------|
-| Arda Vural             |
-| Ceydanur Şen           |
-| Emre Kılıç             |
-| Hasan Kerem Şeker      |
-| Muhammed Emin Arayıcı  |
-| Muhammet Emin Çiftçi   |
-| Mücahit Erdoğan Ünlü   |
-| Ozan Karakaya          |
-| Ümit Can Evleksiz      |
-| Yunus Kağan Aydın      |
+|Present| Participant            |
+|-------|------------------------|   
+|  ✅  | Arda Vural             | 
+|  ✅  | Ceydanur Şen           | 
+|  ✅  | Emre Kılıç             | 
+|  ✅  | Hasan Kerem Şeker      | 
+|  ✅  | Muhammed Emin Arayıcı  | 
+|  ✅  | Muhammet Emin Çiftçi   | 
+|  ✅  | Mücahit Erdoğan Ünlü   | 
+|  ✅  | Ozan Karakaya          |  
+|  ✅  | Ümit Can Evleksiz      | 
+|  ✅  | Yunus Kağan Aydın      | 
 
-### Agenda
+### 📅 Agenda
 
 <!--- Provide the information about objective tasks to be discussed on -->
 
-* Objective #1
-* Objective #2
-* Objective #3
+|   | Objective          |
+|---|---------------------|
+| 1 | Objective #1       |
+| 2 | Objective #2       |
+| 3 | Objective #3       |
+| 4 | Objective #4       |
+| 5 | Objective #5       |
 
-### Action Items
 
-<!-- Provide the information about what to do, who took which task, the responsibilities of each member etc. -->
+### 📌 Action Items
 
-* Action #1
-* Action #2
-* Action #3
+<!--- Provide the information about what to do, who took which task, the responsibilities of each member etc. -->
+<!--- Use ✅ for finished actions -->
+<!--- Use ⬜️ for unfinished actions -->
 
-### Additional Notes
+|    | Action     | Responsible | Deadline  | State |
+|----|------------|-------------|-----------|-------|
+| 1  | Action #1  | Member #1   | Date-Time | ⬜️   |
+| 2  | Action #2  | Member #2   | Date-Time | ⬜️   |
+| 3  | Action #3  | Member #3   | Date-Time | ⬜️   |
+| 4  | Action #4  | Member #4   | Date-Time | ⬜️   |
+| 5  | Action #5  | Member #5   | Date-Time | ⬜️   | 
+| 6  | Action #6  | Member #6   | Date-Time | ⬜️   |
+| 7  | Action #7  | Member #7   | Date-Time | ⬜️   |
+| 8  | Action #8  | Member #8   | Date-Time | ⬜️   |
+| 9  | Action #9  | Member #9   | Date-Time | ⬜️   |
+| 10 | Action #10 | Member #10  | Date-Time | ⬜️   |
+
+###  📝 Additional Notes
 
 <!-- Provide any additional information if needed -->
 
