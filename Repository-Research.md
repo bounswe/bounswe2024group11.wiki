@@ -95,3 +95,15 @@ A perfect web framework to create content-driven well-performing and SEO-friendl
 * With Astro, we are building an open-source design-system which I will not disclose here at the moment
 
 > Ümit Can Evleksiz
+
+## [Flink](https://github.com/apache/flink)
+
+Flink is a unified stream-processing and batch-processing framework written in Java and Scala by Apache Software Foundation. It is a very strong tool to process big data. The core of Flink is distributed which provides scalable and stable application. Flink executes arbitrary dataflow programs in a data-parallel and pipelined manner. 
+
+### Comments
+
+* It can be run under Zookeeper (which is another Apache product) so it is highly compatible with other Apache data streaming tools.
+* Helped me to process high density data streams with a smaller performance but distributive server. (approx 70000 entries per second)
+
+> Emre Kılıç
+
