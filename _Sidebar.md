@@ -37,3 +37,9 @@ Metawork 👽
 ## 🔎 Research
 
 <!-- Useful git, GitHub, docs links -->
+
+## 🗂️ Templates
+
+<!-- Templates for various kinds of documentation --> 
+
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-Notes-Template)
