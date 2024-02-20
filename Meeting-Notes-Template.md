@@ -1,14 +1,13 @@
 ## Meeting #X Notes
 
+<!--- Provide an image (optional) -->
+
 <!--- Provide the information about date, location, time, and duration -->
 
-Date: [Month] [Day], 2024
-
-Location: [Location]
-
-Time: [Hour]:[Minute]
-
-Duration: [Hour]:[Minute]
+**Date:** [Month] [Day], 2024  
+**Location:** [Location]  
+**Time:** [Hour]:[Minute]  
+**Duration:** [Hour], [Minute]  
 
 ### Participants
 
@@ -46,6 +45,8 @@ Duration: [Hour]:[Minute]
 ### Additional Notes
 
 <!-- Provide any additional information if needed -->
+
+---
 
 
 
