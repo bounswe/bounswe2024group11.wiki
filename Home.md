@@ -35,7 +35,7 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 
 ## 📚 Resources
 
-<!-- How we name stuff, how we open PR, what templates we use -->
+(Resources)[https://github.com/bounswe/bounswe2024group11/wiki/Resources]
 
 ## 🔎 Research
 
