@@ -33,7 +33,7 @@
 <!--- Provide the information about objective tasks to be discussed on -->
 
 |   | Objective          |
-|---|---------------------|
+|---|--------------------|
 | 1 | Objective #1       |
 | 2 | Objective #2       |
 | 3 | Objective #3       |
