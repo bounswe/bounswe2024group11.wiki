@@ -43,7 +43,7 @@ Duration: [Hour]:[Minute]
 * Action #2
 * Action #3
 
-### Additional Information
+### Additional Notes
 
 <!-- Provide any additional information if needed -->
 
