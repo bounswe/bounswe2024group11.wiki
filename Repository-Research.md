@@ -123,3 +123,14 @@ You can check this repository and learn more about it [here](https://github.com/
 
 > Yunus Kağan Aydın
 
+## [Tensorflow](https://github.com/tensorflow/tensorflow)
+TensorFlow is an end-to-end open source platform for machine learning. It has a comprehensive, flexible ecosystem of tools, libraries, and community resources that lets researchers push the state-of-the-art in ML and developers easily build and deploy ML-powered applications.
+
+TensorFlow provides stable Python and C++ APIs, as well as a non-guaranteed backward compatible API for other languages.
+
+### Comments
+* Tensorflow repo has very descriptive and helpful labels for its issues and PRs.
+* It also has guidelines and how to install procedures.
+* This repo also shares resources and courses to learn how to use tensorflow properly. Having plenty of resources makes it easy to learn.
+
+> Arda Vural
