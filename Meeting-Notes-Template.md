@@ -9,7 +9,7 @@
 * ⏰ **Time:** [Hour]:[Minute]  
 * ⌛ **Duration:** [Hour], [Minute]  
 
-### 🧑🏼‍💻 Participants
+## 🧑🏼‍💻 Participants
 
 <!--- Provide the information about participated members -->
 <!--- Use ✅ for participated members -->
@@ -28,7 +28,7 @@
 |  ✅  | Ümit Can Evleksiz      | 
 |  ✅  | Yunus Kağan Aydın      | 
 
-### 📅 Agenda
+## 📅 Agenda
 
 <!--- Provide the information about objective tasks to be discussed on -->
 
@@ -41,7 +41,7 @@
 | 5 | Objective #5       |
 
 
-### 📌 Action Items
+## 📌 Action Items
 
 <!--- Provide the information about what to do, who took which task, the responsibilities of each member etc. -->
 <!--- Use ✅ for finished actions -->
@@ -60,7 +60,7 @@
 | 9  | Action #9  | Member #9   | Date-Time | ⬜️   |
 | 10 | Action #10 | Member #10  | Date-Time | ⬜️   |
 
-###  📝 Additional Notes
+##  📝 Additional Notes
 
 <!-- Provide any additional information if needed -->
 
