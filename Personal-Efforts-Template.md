@@ -1,6 +1,6 @@
 <!-- Copy all the stuff below to create the weekly effort table -->
 
-- Week (NUM)
+## Week (NUM) (DATE)
 
 | Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
