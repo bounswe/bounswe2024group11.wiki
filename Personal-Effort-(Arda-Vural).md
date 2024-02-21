@@ -14,3 +14,4 @@
 | :-------- | :-----:  | -----: |
 | Participated in the group meeting.| Research | 2 hours |
 | Participated in the group meeting.| Research | 2 hours |
+| Participated in the group meeting.| Research | 2 hours |
