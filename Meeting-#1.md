@@ -8,7 +8,7 @@
 * ⏰ **Time:** 18:00  
 * ⌛ **Duration:** 1 hour 30 minutes
 
-### 🧑🏼‍💻 Participants
+## 🧑🏼‍💻 Participants
 
 |Present| Participant            |
 |-------|------------------------|   
@@ -23,7 +23,7 @@
 |  ✅  | Ümit Can Evleksiz      | 
 |  ✅  | Yunus Kağan Aydın      | 
 
-### 📅 Agenda
+## 📅 Agenda
 
 |   | Objective          |
 |---|--------------------|
@@ -33,7 +33,7 @@
 | 4 | Deciding on how to adjust the labels and the Wiki page. |
 | 5 | Giving tasks to team members. |
 
-### 📌 Action Items
+## 📌 Action Items
 
 |    | Action     | Responsible | Deadline  | State |
 |----|------------|-------------|-----------|-------|
