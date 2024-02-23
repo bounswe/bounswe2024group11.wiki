@@ -19,5 +19,5 @@
 | Task                                                      | Type      | Time Taken |
 |-----------------------------------------------------------|-----------|------------|
 | Created issues for group members to further organize Wiki pages | Repo     | 1 hours |
-| Met with Arda, and helped him learn the basics of GitHub and Web Repo management                         | Meeting   | 1 hour     |
+| Helped Arda learn the basics of GitHub and Web Repo management                         | Meeting   | 1 hour     |
 | Modified my repos on the research page to include more details                        | Research | 30 minutes
