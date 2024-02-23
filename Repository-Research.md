@@ -40,7 +40,7 @@ Pynecone, or with its name Reflex, is an extensive full-stack web framework for 
 
 > Muhammed Emin Arayici
 
-## [TheAlgorithms/Python](https://github.com/subbarayudu-j/TheAlgorithms-Python)
+## 🧠 [TheAlgorithms/Python](https://github.com/subbarayudu-j/TheAlgorithms-Python)
 
 This repository provides a wide range of implementations for algorithms and data structures using Python. It has well explanatory parts that covers important algorithms such as sorting, searching, and dynamic programming. Also, detailed explanation and comments for the code are given by the contributors, which makes it an excellent resource for learners.
 
@@ -52,7 +52,7 @@ This repository provides a wide range of implementations for algorithms and data
 
 > Ceydanur Şen
 
-## [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS)
+## 📚 [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS)
 
 This repository dives very deep into JS, and its compiler, providing valuable insights into scoping, variables, the inner mechanics that most of people is cluelass about. I enjoy reading this repo as it never fails to deliver useful content to get deeper knowledge of my everyday language JS/TS.
 
@@ -64,7 +64,7 @@ This repository dives very deep into JS, and its compiler, providing valuable in
 
 > Ümit Can Evleksiz
 
-## [React Router Typesafe](https://github.com/fredericoo/react-router-typesafe)
+## ⚛️ [React Router Typesafe](https://github.com/fredericoo/react-router-typesafe)
 
 This addition to the React Router library brings the type-safety it needed from the getgo. The actions are typed properly, making developers' life easier when using. 
 
@@ -76,7 +76,7 @@ This addition to the React Router library brings the type-safety it needed from 
 
 > Ümit Can Evleksiz
 
-## [Astro](https://github.com/withastro/astro)
+## 🚀 [Astro](https://github.com/withastro/astro)
 
 A perfect web framework to create content-driven well-performing and SEO-friendly websites. The DevEX is second to none. The skill floor and ceiling are great. It is as easy for a non-web-developer to create a blog, article, biography with a bunch of templates and examples without having to deal with complex routing, data fetching, validation, etc.
 
@@ -88,7 +88,7 @@ A perfect web framework to create content-driven well-performing and SEO-friendl
 
 > Ümit Can Evleksiz
 
-## [Flink](https://github.com/apache/flink)
+## 🔥 [Flink](https://github.com/apache/flink)
 
 Flink is a unified stream-processing and batch-processing framework written in Java and Scala by Apache Software Foundation. It is a very strong tool to process big data. The core of Flink is distributed which provides scalable and stable application. Flink executes arbitrary dataflow programs in a data-parallel and pipelined manner. 
 
@@ -99,7 +99,7 @@ Flink is a unified stream-processing and batch-processing framework written in J
 
 > Emre Kılıç
 
-## [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
+## 💻 [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
 
 freeCodeCamp is a friendly community where everybody can learn how to code for free. It is run by a charity that is donor-supported to help millions of busy adults transition into tech. Their community has already helped more than 40,000 people get their first developer job.
 
@@ -113,7 +113,7 @@ Their full-stack web development and machine learning curriculum is completely f
 
 > Yunus Kağan Aydın
 
-## [Tensorflow](https://github.com/tensorflow/tensorflow)
+## 🤖 [Tensorflow](https://github.com/tensorflow/tensorflow)
 TensorFlow is an end-to-end open source platform for machine learning. It has a comprehensive, flexible ecosystem of tools, libraries, and community resources that lets researchers push the state-of-the-art in ML and developers easily build and deploy ML-powered applications.
 
 TensorFlow provides stable Python and C++ APIs, as well as a non-guaranteed backward compatible API for other languages.
