@@ -5,8 +5,8 @@
 | Created my first issue and self-assigned                  | Good first issue      | 30 minutes |
 | Created my bio page                                      | Repo      | 1 hour     |
 | Created a drive folder for the group                     | General     | 30 minutes |
-| Updated label descriptions for issues and pull requests  | Task      | 30 minutes hour     |
-| Studied Markdown language for wiki                       | Research  | 30 minutes hours    |
+| Updated label descriptions for issues and pull requests  | Task      | 30 minutes     |
+| Studied Markdown language for wiki                       | Research  | 30 minutes    |
 | Studied YAML language and wrote GitHub issue front matters| Research  | 2 hours    |
 | Created a branch and PR, helped Ceyda merge it           | Repo      | 1.5 hours |
 | Designed group image assets                              | Repo      | 1 hours    |
