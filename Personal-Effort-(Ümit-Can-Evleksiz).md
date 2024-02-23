@@ -1,12 +1,14 @@
 ## Week 1: 13-19 February
-* Participated in the group meeting
-* Created my first issue and self-assigned
-* Created my bio page.
-* Created a drive folder for the group.
-* Updated label descriptions for issues and pull requests
-* Studied Markdown language for wiki
-* Studied YAML language to write github issue front matters
-* Created a branch and PR, helped Ceyda merge it.
-* Designed group image assets
-* Created an organized home page.
-* Collected some useful links and resources.
+| Task                                                      | Type      | Time Taken |
+|-----------------------------------------------------------|-----------|------------|
+| Participated in the group meeting                         | Meeting   | 1 hour     |
+| Created my first issue and self-assigned                  | Task      | 30 minutes |
+| Created my bio page                                      | Task      | 1 hour     |
+| Created a drive folder for the group                     | Task      | 30 minutes |
+| Updated label descriptions for issues and pull requests  | Task      | 1 hour     |
+| Studied Markdown language for wiki                       | Research  | 2 hours    |
+| Studied YAML language to write GitHub issue front matters| Research  | 2 hours    |
+| Created a branch and PR, helped Ceyda merge it           | Task      | 1.5 hours |
+| Designed group image assets                              | Task      | 3 hours    |
+| Created an organized home page                           | Task      | 2 hours    |
+| Collected some useful links and resources                | Task      | 1.5 hours |
