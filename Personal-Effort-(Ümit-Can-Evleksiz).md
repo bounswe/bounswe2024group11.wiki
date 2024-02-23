@@ -9,6 +9,6 @@
 | Studied Markdown language for wiki                       | Research  | 2 hours    |
 | Studied YAML language to write GitHub issue front matters| Research  | 2 hours    |
 | Created a branch and PR, helped Ceyda merge it           | Task      | 1.5 hours |
-| Designed group image assets                              | Task      | 3 hours    |
+| Designed group image assets                              | Task      | 1 hours    |
 | Created an organized home page                           | Task      | 2 hours    |
 | Collected some useful links and resources                | Task      | 1.5 hours |
