@@ -8,4 +8,7 @@
 | Researched the some repository on GitHub.| Research | 1 hour |
 | Studied Git commands and watched some tutorials on YouTube.| Research | 3 hours |
 | Created a Discord Server to communicate and share information directly.| Research | 30 mins|
+| Searched GitHub Actions.| Research | 1 hour|
+| Wikis updated and harcoded links are removed.| Research | 30 mins|
+
 
