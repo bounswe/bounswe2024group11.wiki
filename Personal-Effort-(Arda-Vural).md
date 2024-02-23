@@ -3,7 +3,7 @@
 | Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
 | Participated in the group meeting.| Research | 2 hours |
-| Created my first issue and self-assigned. | good first issue | 10 mins |
+| Created my first issue and self-assigned. | Good first issue | 10 mins |
 | Created a bio page for myself.| Repo | 15 mins |
 | Researched the some repository on GitHub.| Research | 1 hour |
 | Studied Git commands and watched some tutorials on YouTube.| Research | 3 hours |
