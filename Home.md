@@ -39,7 +39,6 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 
 ## 🔎 Research
 
-<!-- Useful git, github, docs links -->
 - [Git Tutorial](https://github.com/bounswe/bounswe2024group11/wiki/Git-Tutorial)
 - [Repo Research](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research)
 
