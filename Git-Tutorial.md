@@ -2,7 +2,7 @@
 Git is a version control system that allows users to work on a project simultaneously. It keeps track of the changes to the files, enables users to return to any version of the code and enables users to work collaboratively.
 
 # Installation
-To install Git, visit https://git-scm.com/downloads and follow the instructions for your workspace.
+To install Git, visit [Git Website](https://git-scm.com/downloads) and follow the instructions for your workspace.
 
 # Configuration
 Configure your Git username and email address so that the Git can associate your commits with your username.
