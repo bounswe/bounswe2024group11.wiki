@@ -1,4 +1,4 @@
-## 🐼 pandas
+## 🐼 [pandas](https://github.com/pandas-dev/pandas)
 
 <img align="right" src="https://camo.githubusercontent.com/60ef9d8e7273373857bd6fb871678ef4fc5367433589be0da330d6972a305bda/68747470733a2f2f70616e6461732e7079646174612e6f72672f7374617469632f696d672f70616e6461735f77686974652e737667" width="300" height="100">
 
@@ -10,11 +10,9 @@ I chose this repository for a few reasons:
   * It greatly assists with data processing for machine learning and artificial intelligence studies.
   * It is easy to learn and use.
 
-You can check this repository and learn more about it [here](https://github.com/pandas-dev/pandas).
-
 > Ozan Oytun Karakaya
 
-## 🔗 LangChain
+## 🔗 [LangChain](https://github.com/langchain-ai/langchainjs)
 
 LangChain is a framework for developing applications powered by language models. It is used to create context-aware and reasoning language models. The main value propositions of the LangChain libraries are:
 
@@ -27,12 +25,10 @@ Off-the-shelf chains make it easy to get started. Components make it easy to cus
   * It has interactive videos to teach how to use it, which I believe are really helpful and speed up the learning process.
   * It has different labels for PRs and issues. For example, tags show the number of lines changed in the PR. These tags have the following form: size:S, size:M.
 
-You can check this repository and learn more about it [here](https://github.com/langchain-ai/langchainjs).
-
 > Hasan Kerem Şeker
 
 
-## 🌲 Pynecone (renamed to Reflex)
+## 🌲 [Pynecone (renamed to Reflex)](https://github.com/reflex-dev/reflex)
 
 Pynecone, or with its name Reflex, is an extensive full-stack web framework for Python. It allows you to write both your full back-end and your full front-end in Python. You do not even use HTML. Also, with some limitations, it offers a hosting option so that with one tool, you can do almost everything you need to build a web site.
 
@@ -42,11 +38,9 @@ Pynecone, or with its name Reflex, is an extensive full-stack web framework for 
 - It has a great compatibility with React components so that you can add your desired components which are not implemented as default. This gives a flexibility and adaptability to the developer.
 - In case you wonder what is happening under the hood, it generates some JS etc. files from your Python scripts. What is better, you can also see those generated files.
 
-You can check this repository and learn more about it [here](https://github.com/reflex-dev/reflex).
-
 > Muhammed Emin Arayici
 
-## TheAlgorithms/Python
+## [TheAlgorithms/Python](https://github.com/subbarayudu-j/TheAlgorithms-Python)
 
 This repository provides a wide range of implementations for algorithms and data structures using Python. It has well explanatory parts that covers important algorithms such as sorting, searching, and dynamic programming. Also, detailed explanation and comments for the code are given by the contributors, which makes it an excellent resource for learners.
 
@@ -55,8 +49,6 @@ This repository provides a wide range of implementations for algorithms and data
 * It has some visual explanations making the algortihms easier to understand.
 * It provides some analysis for algorithms and this feature allows us to gain a deeper understanding.
 * The repository has a large community of contributors and users who are willing to help. This can be beneficial for asking questions, and learning from others' experiences.
-
-You can check this repository and learn more about it [here](https://github.com/subbarayudu-j/TheAlgorithms-Python).
 
 > Ceydanur Şen
 
@@ -107,7 +99,7 @@ Flink is a unified stream-processing and batch-processing framework written in J
 
 > Emre Kılıç
 
-## freeCodeCamp
+## [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
 
 freeCodeCamp is a friendly community where everybody can learn how to code for free. It is run by a charity that is donor-supported to help millions of busy adults transition into tech. Their community has already helped more than 40,000 people get their first developer job.
 
@@ -118,8 +110,6 @@ Their full-stack web development and machine learning curriculum is completely f
 
 * It helped me to get a general perspective in building algorithms for different coding practices.
 * The fact that its running by a charity helping millions of people to meet with tech industry is a big bonus.
-
-You can check this repository and learn more about it [here](https://github.com/freeCodeCamp/freeCodeCamp).
 
 > Yunus Kağan Aydın
 
