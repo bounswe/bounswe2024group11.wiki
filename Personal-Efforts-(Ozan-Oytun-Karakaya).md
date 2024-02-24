@@ -14,4 +14,4 @@
 |-----------------------------------------------------------|-----------|------------|----------------|
 | Participated in the group meeting                         | General   | 1 hour     | 1 hour
 | Updated my personal efforts page according to the new template | Repo   | 10 minutes | 10 minutes
-| Updated my repository research with wiki and issue usage of the repository | Repo   |  | 15 minutes |
+| Updated my repository research with wiki and issue usage of the repository | Repo   | 30 minutes | 20 minutes |
