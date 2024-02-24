@@ -7,3 +7,10 @@
 | Explored some repositories (keras and tf) on Github      | Research, Repo      | 1.5 hours |
 | Studied Git and watched "Git For Ages 4 And Up" on Youtube  | Research      | 2 hours |
 | Prepared a Git Tutorial page                        | Research, Repo    | 1 hours |
+
+
+## Week 2: 20-26 February
+| Task                                                      | Type      | Time Taken |
+|-----------------------------------------------------------|-----------|------------|
+| Participated in the group meeting                         | General   | 1 hour     |
+| Updated my personal efforts page according to the new template | Repo   | 10 minutes |
