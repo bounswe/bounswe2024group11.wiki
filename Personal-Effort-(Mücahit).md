@@ -1,7 +1,9 @@
-## Week 1 : February 13 - February 19
-* Participated in the group meeting.
-* Created my first issue and self-assigned.
-* Created a bio page for myself.
-* Explored some repositories (keras and tf) on Github.
-* Studied Git and watched "Git For Ages 4 And Up" on Youtube.
-* Prepared a Git Tutorial page.
+## Week 1: 13-19 February
+| Task                                                      | Type      | Time Taken |
+|-----------------------------------------------------------|-----------|------------|
+| Participated in the group meeting                         | General   | 1.5 hour     |
+| Created my first issue and self-assigned                  | Good first issue      | 30 minutes |
+| Created my bio page                                      | Repo      | 1 hour     |
+| Explored some repositories (keras and tf) on Github      | Research, Repo      | 1.5 hours |
+| Studied Git and watched "Git For Ages 4 And Up" on Youtube  | Research      | 2 hours |
+| Prepared a Git Tutorial page                        | Research, Repo    | 1 hours |
