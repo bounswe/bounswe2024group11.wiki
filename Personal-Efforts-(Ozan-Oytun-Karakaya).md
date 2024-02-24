@@ -1,6 +1,17 @@
 ## Week 1 : February 13 - February 19
-* Participated in the group meeting.
-* Created a bio page for myself in our wiki page.
-* Created the [research page](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research) in wiki, explored some repositories on Github and created a research entry on it.
-* Studied Git and watched "Git For Ages 4 And Up" on Youtube.
-* Made contributions to sidebar creation in wiki.
+
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Participated in the group meeting.                         | General   | 1 hour     | 1.5 hours   |
+| Created a bio page for myself in our wiki page.                 | Good first issue | 30 minutes      | 30 minutes |
+| Created the [research page](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research) in wiki, explored some repositories on Github and created a research entry on it.                                      | Repo | 1 hour | 1.5 hours |
+| Studied Git and watched "Git For Ages 4 And Up" on Youtube.      | Research      | 1.5 hours | 1.5 hours |
+| Made contributions to sidebar creation in wiki.  | Repo      |  30 minutes | 1 hour |
+
+
+## Week 2: 20-26 February
+| Task                                                      | Type      | Time Taken | Estimated Time |
+|-----------------------------------------------------------|-----------|------------|----------------|
+| Participated in the group meeting                         | General   | 1 hour     | 1 hour
+| Updated my personal efforts page according to the new template | Repo   | 10 minutes | 10 minutes
+| Updated my repository research with wiki and issue usage of the repository | Repo   |  | 15 minutes |
