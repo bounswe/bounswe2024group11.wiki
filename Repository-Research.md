@@ -11,9 +11,9 @@ I chose this repository for a few reasons:
   * It is easy to learn and use.
 
 ### Github Repository Review:
-* pandas is an open-source developed library and it is very widely used, thus there are lots of issues open in the repository (3.5K open issues in Feb 24, 2024). The active usage of issues in this repository provides updated critical feedbacks to overcome the bugs in new versions.
-* Labels for issues are highly categorized since there are many of them for many possible reasons. Some of labels are not explained well and might be unnecessary since they don't specify any certain points both in their names and explanations.
-* pandas-dev repository does not have a wiki page, however, they have a very detailed comprehensive website that includes more of any wiki page can cover. I think documentation of pandas is beyond being sufficient even for beginners according to my own data analytics experience. 
+1. **Issue Usage:** pandas is an open-source developed library and it is very widely used, thus there are lots of issues open in the repository (3.5K open issues in Feb 24, 2024). The active usage of issues in this repository provides updated critical feedbacks to overcome the bugs in new versions.
+2. **Issue Labels:** Labels for issues are highly categorized since there are many of them for many possible reasons. Some of labels are not explained well and might be unnecessary since they don't specify any certain points both in their names and explanations.
+3. **Wiki Page:** pandas-dev repository does not have a wiki page, however, they have a very detailed comprehensive [website](https://pandas.pydata.org/) that includes more of any wiki page can cover. I think [documentation](https://pandas.pydata.org/docs/) of pandas is beyond being sufficient even for beginners according to my own data analytics experience. 
 > Ozan Oytun Karakaya
 
 ## 🔗 [LangChain](https://github.com/langchain-ai/langchainjs)
