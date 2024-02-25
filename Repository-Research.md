@@ -128,3 +128,14 @@ TensorFlow provides stable Python and C++ APIs, as well as a non-guaranteed back
 * This repo also shares resources and courses to learn how to use tensorflow properly. Having plenty of resources makes it easy to learn.
 
 > Arda Vural
+
+## 🍓 [Home Assistant - Core](https://github.com/home-assistant/core)  
+Core is an open source home automation that puts local control and privacy first. It is very suitable to run on a Raspberry Pi or a local server. The system of home assistant is built using a modular approach so support for other devices or actions can be implemented easily. 
+
+### Comments
+* Core repository has a very straightforward description that everyone can understand. Also, there are so many labels to be very specific about what you want or to understand what others want from you.
+* The issue activity is very high due to customers always demanding improvements and help. It is somewhat understandable yet you can very easily overwhelmed by the number of issues and their contents.
+* There is no Wiki page for the repository but there are some links to their websites in various places such as the README file. By using these links, one can get any information about the products. However, it would be nice to see a well-organized Wiki page to reach what you are searching for.  
+* Again, for the installation and other technical parts, there are no specific files that gets the job done but links to their website to do the work.
+
+> Muhammet Emin Çiftçi
