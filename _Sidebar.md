@@ -29,6 +29,7 @@ Metawork 👽
 ## 📆 Meeting Notes
 
 - [2024-02-18 Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231)
+- [2024-02-24 Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%232)
 
 ## 📚 Resources
 
