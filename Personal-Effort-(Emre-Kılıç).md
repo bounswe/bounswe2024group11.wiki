@@ -14,6 +14,6 @@
 | :-------- | :-----:  | -----: |
 | Created a personal efforts template | Documentation | 20 min | 
 | Edited my personal efforts with the new template | Documentation | 20 min | 
-| Researched about repositories | 90 min |
-| Documented Flink and Guard to the repository research page | 30 min |
-| Researched about Monorepo concept | 30 min |
+| Researched about repositories | Research | 90 min |
+| Documented Flink and Guard to the repository research page | Documentation | 30 min |
+| Researched about Monorepo concept | Research | 30 min |
