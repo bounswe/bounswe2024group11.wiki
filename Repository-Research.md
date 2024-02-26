@@ -25,12 +25,12 @@ LangChain is a framework for developing applications powered by language models.
 
 Off-the-shelf chains make it easy to get started. Components make it easy to customize existing chains and build new ones.
 
-### Comments:
-  * It has interactive videos to teach how to use it, which I believe are really helpful and speed up the learning process.
-  * It has different labels for PRs and issues. For example, tags show the number of lines changed in the PR. These tags have the following form: size:S, size:M.
+### Github Repository Review and Comments:
+1. **Issue Usage:** LangChain is an open-source developed library and there are lots of issues open in the repository (It has 261 open and 1314 closed issues on Feb 26, 2024). The frequent usage of issues allows developers to quickly develop the library and track their progress.
+2. **Issue Labels:** It has different labels (24 labels) for PRs and issues. For example, tags show the number of lines changed in the PR. These tags have the following form: size:S, size:M. In my opinion, this is an important feature because this allows developers to track the size of changes.
+3. **Wiki Page:** LangChain does not have a wiki page, but, they have a documentation website. This website includes documentation and guides. I especially like the Cookbook section which includes interactive videos to teach how to use it. I believe those videos are helpful and speed up the learning process.
 
 > Hasan Kerem Şeker
-
 
 ## 🌲 [Pynecone (renamed to Reflex)](https://github.com/reflex-dev/reflex)
 
