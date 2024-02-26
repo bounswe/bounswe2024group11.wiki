@@ -139,3 +139,13 @@ Core is an open source home automation that puts local control and privacy first
 * Again, for the installation and other technical parts, there are no specific files that gets the job done but links to their website to do the work.
 
 > Muhammet Emin Çiftçi
+
+## 🏰 [Guard](https://github.com/guard/guard)
+Guard is a open source command line tool to easily handle events on file system modifications. Guard automates various tasks by running custom rules whenever file or directories are modified.
+
+## Comments
+* The repository has a descriptive readme with a simple introduction and usage details. The complicated parts about library specific details are documented using Github Wiki.
+* The project has a strong community in different communication platforms to give feedback and contribute the project. Github issue and pull request system is used properly.
+* The repository lacks clearances about what Guard is and what are the usage areas of the tool. It is somehow hard to join the community since it needs effort to understand what is going on. 
+
+> Emre Kılıç
