@@ -149,3 +149,14 @@ Guard is a open source command line tool to easily handle events on file system 
 * The repository lacks clearances about what Guard is and what are the usage areas of the tool. It is somehow hard to join the community since it needs effort to understand what is going on. 
 
 > Emre Kılıç
+
+## 🤖 [Sherlock](https://github.com/sherlock-project/sherlock)
+Sherlock helps you search for social media accounts by username across social networks.
+
+### Comments
+* Sherlock repo has issue templates which help create better issue descriptions.
+* It also provides a wiki page to give further information about the project.
+* It has a good readme file that clearly shows how to install and use.
+* It lacks a broad range of issue labels.
+
+> Mücahit Erdoğan Ünlü
