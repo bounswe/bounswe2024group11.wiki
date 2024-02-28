@@ -1,5 +1,3 @@
-## Meeting #X Notes
-
 <!--- Provide an image (optional) -->
 
 ## 📗 General
