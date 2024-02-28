@@ -66,6 +66,11 @@ This repository dives very deep into JS, and its compiler, providing valuable in
 * It has a very solid open-source foundation.
 * It has a very tangible language.
 
+### Github Repository Review:
+1. **Issues:** The issues are used extensively and most likely primarily for tracking features and bugs. There are hundreds of issues included in the repository. Additionally, labels are well customized and seemingly well functioning through a good variety of issues.
+3. **Wiki Page:** Unavailable. The repository itself speaks to the reader more than enough so they probably did not need a Wiki.
+4. **Discussions:** They only have 1 project, it is for V2 of the book and is long deprecated.
+
 > Ümit Can Evleksiz
 
 ## ⚛️ [React Router Typesafe](https://github.com/fredericoo/react-router-typesafe)
@@ -74,9 +79,14 @@ This addition to the React Router library brings the type-safety it needed from 
 
 ### Comments:
 
-* It's a repo from a good friend of mine and coworker!
+* It's a repo from a good friend of mine and a coworker!
 * I was introduced to the idea and execution and loved the process and progress from him.
 * I have also used it for a demo project I have done as a prospect to the company that I work at the moment. Therefore it has a special place in my heart.
+
+### Github Repository Review:
+1. **Issues:** The repo has only a few issues. They are created by actual users. The author doesn't keep track of his work via issues. It's probably an overkill to use issues for this sort of repository anyway.
+3. **Wiki Page:** Unavailable. 
+4. **Discussions:** Unavailable.
 
 > Ümit Can Evleksiz
 
@@ -89,6 +99,11 @@ A perfect web framework to create content-driven well-performing and SEO-friendl
 * Yet another web framework :) :) But we love variety.
 * Helped my friend create his blog page, within a few hours or less.
 * With Astro, we are building an open-source design-system which I will not disclose here at the moment
+
+### Github Repository Review:
+1. **Issues:** It's not a surprise that Astro has thousands of issues and an active community behind it. Issues are primary way for the development of the framework. Issue labels are customized and multi-layered.
+3. **Wiki Page:** Unavailable. 
+4. **Discussions:** Unavailable.
 
 > Ümit Can Evleksiz
 
