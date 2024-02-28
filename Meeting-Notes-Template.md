@@ -1,17 +1,19 @@
 ## Meeting #X Notes
 
 <!--- Provide an image (optional) -->
+<img width="1728" alt="Screenshot 2024-02-24 at 20 27 29" src="https://github.com/bounswe/bounswe2024group11/assets/68506701/cb250241-fc0b-4925-8ad9-2c078c8dbf9e">
 
-<!--- Provide the information about date, location, time, and duration -->
+## 📗 General
 
-* 📆 **Date:** [Month] [Day], 2024  
-*  📍 **Location:** [Location]  
-* ⏰ **Time:** [Hour]:[Minute]  
-* ⌛ **Duration:** [Hour], [Minute]  
+<!--- Provide the information about the date, location, time, and duration -->
+
+| 📆 Date       | 📍 Location    | ⏰ Time  | ⌛ Duration  |
+|---------------|----------------|----------|-------------|
+| e.g. Feb 24, 2024  | e.g. Google Meet    | e.g. 20:00    | e.g. 30 minutes  |
 
 ## 🧑🏼‍💻 Participants
 
-<!--- Provide the information about participated members -->
+<!--- Provide the information about members participated -->
 <!--- Use ✅ for participated members -->
 <!--- Use ⬜️ for non-participated members --> 
 
@@ -64,7 +66,6 @@
 
 <!-- Provide any additional information if needed -->
 
----
 
 
 
