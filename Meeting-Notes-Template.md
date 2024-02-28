@@ -1,7 +1,6 @@
 ## Meeting #X Notes
 
 <!--- Provide an image (optional) -->
-<img width="1728" alt="Screenshot 2024-02-24 at 20 27 29" src="https://github.com/bounswe/bounswe2024group11/assets/68506701/cb250241-fc0b-4925-8ad9-2c078c8dbf9e">
 
 ## 📗 General
 
