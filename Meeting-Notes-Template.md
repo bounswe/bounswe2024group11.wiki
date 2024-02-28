@@ -13,7 +13,7 @@
 
 ## 🧑🏼‍💻 Participants
 
-<!--- Provide the information about members participated -->
+<!--- Provide the information about members who participated -->
 <!--- Use ✅ for participated members -->
 <!--- Use ⬜️ for non-participated members --> 
 
