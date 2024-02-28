@@ -1,12 +1,13 @@
 ---
 <img width="1728" alt="Meeting #1" src="https://github.com/bounswe/bounswe2024group11/assets/68506701/265fd56e-7fca-4a58-8b9b-a4c2d90868f1">
 
-## Meeting #1 Notes
+## 📗 General
 
-* 📆 **Date:** Feb 17, 2024  
-*  📍 **Location:** Google Meet  
-* ⏰ **Time:** 18:00  
-* ⌛ **Duration:** 1 hour 30 minutes
+<!--- Provide the information about the date, location, time, and duration -->
+
+| 📆 Date       | 📍 Location    | ⏰ Time  | ⌛ Duration  |
+|---------------|----------------|----------|-------------|
+| Feb 17, 2024  | Google Meet    | 18:00    | 1 hour 30 minutes  |
 
 ## 🧑🏼‍💻 Participants
 
