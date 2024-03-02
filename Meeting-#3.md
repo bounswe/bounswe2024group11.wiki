@@ -47,7 +47,7 @@
 
 |    | Action     | Responsible | Deadline  | State |
 |----|------------|-------------|-----------|-------|
-| 1  | Asking Suzan Uskudarli about the mail in order to fully understand if it's an assignment or not.  | Emre Kılıç | March 4 - 23:59 | ⬜️   |
+| 1  | Asking Suzan Uskudarli about the mail in order to fully understand if it's an assignment or not via Discord.  | Emre Kılıç | March 4 - 23:59 | ⬜️   |
 | 2  | Arranging a proper time slot for upcoming meetings. | Mücahit Erdoğan Ünlü | March 3 - 23:59 | ⬜️   |
 | 3  | Documenting the meeting #3 notes.  | Yunus Kağan Aydın | March 2 - 23:59 | ✅   |
 
