@@ -6,6 +6,7 @@
 | Created my first issue as I self-assigned to it. | Good first issue | 15 minutes |
 | Created my personal bio page.| Documentation | 20 minutes |
 | Researched various repositories on GitHub.| Research | 1.5 hours |
+| Wrote a repository's summary to repo research page | Research | 20 minutes |
 | Studied Git commands and watched "Git For Ages 4 And Up" on YouTube.| Research | 3.5 hours |
 
 ## Week 2: February 20 - February 26
