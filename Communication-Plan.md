@@ -2,6 +2,6 @@
 
 | Participants | Location    | Purpose       | Date/Time                           |
 |--------------|-------------|---------------|-------------------------------------|
-| Everyone     | CMPE Lounge | Weekly Sync   | Saturday 6 PM  or Sunday 11 AM      |
+| Everyone     | Google Meet | Weekly Sync   | Wednesday 8 pm     |
 
 > This plan is subject to additions and modifications.
