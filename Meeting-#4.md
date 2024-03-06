@@ -51,7 +51,7 @@
 | 4  | Researching the details of Wikidata | Muhammed Emin Arayıcı - Arda Vural | March 10 - 23:59 | ⬜️   |
 | 5  | Determining the criterias of domain evaluation | Muhammed Emin Çiftçi - Mücahit Erdoğan Ünlü | March 10 - 23:59 | ⬜️   |
 | 6  | Finding various domain examples | Ozan Karakaya - Ümit Can Evleksiz (Anyone can contribute as well.) | March 10 - 23:59 | ⬜️   |
-| 7  | Activating projects and discussions in order to  | Ümit Can Evleksiz | March 10 - 23:59 | ⬜️   |
+| 7  | Activating projects and discussions in order to store our milestones. | Ümit Can Evleksiz | March 10 - 23:59 | ⬜️   |
 | 8  | Creating a proper Google Meet link at Google Calendar by collecting email's of group members.  | Ümit Can Evleksiz | March 10 - 23:59 | ⬜️   |
 | 9  | Documenting the meeting #4 notes.  | Yunus Kağan Aydın | March 6 - 23:59 | ✅   |
 
