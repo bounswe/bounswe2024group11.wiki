@@ -18,3 +18,10 @@
 | Rearranged my personal effort page with the new template | Documentation | 15 minutes |
 | Added my personal effort page link to home of the wiki page | Documentation | 2 minutes |
 
+## Week 3: February 27 - March 4
+
+| Task | Type | Time Taken |
+| :-------- | :-----:  | -----: |
+| Attended my third group meeting.| Meeting | 35 minutes |
+| Wrote the meeting notes of the third meeting | Documentation | 10 minutes |
+
