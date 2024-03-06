@@ -7,4 +7,4 @@ Hello, I am Ceydanur Şen, a junior Computer engineering student at Boğaziçi U
 * Python
 
 # Contact
-E-mail: ceydanur.sen@boun.edu.tr
+E-mail: ceydanur.sen@std.bogazici.edu.tr
