@@ -36,12 +36,14 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 | 2024-03-02 | [Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233) |
 | 2024-03-06 | [Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234) |
 
+
 ## 📚 Resources
 
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
+- [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 
 ## 🔎 Research
 
 - [Git Tutorial](https://github.com/bounswe/bounswe2024group11/wiki/Git-Tutorial)
 - [Repo Research](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research)
-
+- [Well Designed Documented API](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's-(like-OpenAPI))
