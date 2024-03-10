@@ -13,7 +13,21 @@
 | Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
 | Created a personal efforts template | Documentation | 20 min | 
-| Edited my personal efforts with the new template | Documentation | 20 min | 
+| Edited my efforts with the new template | Documentation | 20 min | 
 | Researched about repositories | Research | 90 min |
 | Documented Flink and Guard to the repository research page | Documentation | 30 min |
 | Researched about Monorepo concept | Research | 30 min |
+
+## Week 3: 27 February-4 March
+| Task | Type | Time Taken |
+| :-------- | :-----:  | -----: |
+| Attended the group meeting about some progress | Meeting | 35 min |
+
+## Week 4: 5-11 March
+| Task | Type | Time Taken |
+| :-------- | :-----:  | -----: |
+| Attended the group meeting about the new assignment | Meeting | 70 min |
+| Arranged the next meeting about the finalization of the discussions | Organization | 10 min |
+| Researched about Semantic Search and Browsers | Research | |
+| Documented the research | Documentation | |
+
