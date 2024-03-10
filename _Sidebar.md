@@ -26,6 +26,8 @@ Metawork 👽
 - [Ümit Can Evleksiz](https://github.com/bounswe/bounswe2024group11/wiki/%C3%9Cmit-Can-Evleksiz)
 - [Yunus Kağan Aydın](https://github.com/bounswe/bounswe2024group11/wiki/Yunus-Ka%C4%9Fan-Ayd%C4%B1n)
 
+- [Personal Mails](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Mails)
+
 ## 📆 Meeting Notes
 
 - [2024-02-18 Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231)
