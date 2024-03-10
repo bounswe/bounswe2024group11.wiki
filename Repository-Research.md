@@ -53,6 +53,11 @@ This repository provides a wide range of implementations for algorithms and data
 * It has some visual explanations making the algortihms easier to understand.
 * It provides some analysis for algorithms and this feature allows us to gain a deeper understanding.
 * The repository has a large community of contributors and users who are willing to help. This can be beneficial for asking questions, and learning from others' experiences.
+### Github Repository Review:
+1. **Issue Usage and Labeling:** There are not many issues open in the repository since the repository is not used widely, and the issue titles are not descriptive enough. This part should be handeled more efficiently and labeling is also limited.
+2. **Wiki Page:** Unavailable
+3. **Discussions:** Unavailable
+4. **Readme:** Readme is used to explain important algortihms and has some descriptive images.
 
 > Ceydanur Şen
 
