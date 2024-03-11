@@ -18,3 +18,11 @@
 |Participated in the group meeting | General | 30 minutes | <!-- Copy this part for all entries -->
 |Modified my repo on the research page to include more details| Research | 1 hour |
 |Updated Efforts Page according to the template | Repo | 30 minutes |
+
+## Week 3: (27 Feb-4 March)
+
+| Task | Type | Estimated Time| Time Taken |
+| :-------- | :-----:  | :-----:  |-----: |
+|Participated in the group meeting | General | 1 hour | 1 hour | <!-- Copy this part for all entries -->
+|Participated in PS| General | 1 hour | 1 hour |
+|Researched Wikidata and Responsibility Assignment Matrix | Research | 1 hour | 1.5 hour |
