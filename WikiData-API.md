@@ -71,27 +71,38 @@ Some advanced topics found:
 
 ## Documentations:
 
--
+- https://doc.wikimedia.org/Wikibase/master/php/repo_rest-api_README.html
+- https://www.mediawiki.org/wiki/API:Main_page
 
 ## Example projects:
 -
 
 ## General:
 - [Wikidata Query Service](https://query.wikidata.org/)
+
 ***
 
-https://www.wikidata.org/wiki/Wikidata:REST_API#How_to_use_the_API
-https://doc.wikimedia.org/Wikibase/master/js/rest-api/
-https://www.wikidata.org/wiki/Wikidata:Data_access
-https://www.wikidata.org/wiki/Wikidata:Tools/For_programmers
-https://www.mediawiki.org/wiki/Manual:Pywikibot
-https://agg-shashank.medium.com/an-introduction-to-using-wikidata-apis-a678ee6d2968
-https://www.jcchouinard.com/wikidata-api-python/
-https://doc.wikimedia.org/Wikibase/master/js/rest-api/#/
-https://www.wikidata.org/wiki/Wikidata:Data_access
-https://www.wikidata.org/wiki/Wikidata:Main_Page
-https://stackoverflow.com/questions/31266398/getting-readable-results-from-wikidata
-https://www.wikidata.org/wiki/Wikidata:REST_API
-https://www.wikidata.org/wiki/Wikidata:REST_API/Authentication
-https://github.com/topics/wikidata-api (İçinden projeler seçilebilir)
-https://www.mediawiki.org/wiki/Wikidata_Toolkit
+- https://www.wikidata.org/wiki/Wikidata:REST_API#How_to_use_the_API
+- https://doc.wikimedia.org/Wikibase/master/js/rest-api/
+- https://www.wikidata.org/wiki/Wikidata:Data_access
+- https://www.wikidata.org/wiki/Wikidata:Tools/For_programmers
+- https://www.mediawiki.org/wiki/Manual:Pywikibot
+- https://agg-shashank.medium.com/an-introduction-to-using-wikidata-apis-a678ee6d2968
+- https://www.jcchouinard.com/wikidata-api-python/
+- https://doc.wikimedia.org/Wikibase/master/js/rest-api/#/
+- https://www.wikidata.org/wiki/Wikidata:Data_access
+- https://www.wikidata.org/wiki/Wikidata:Main_Page
+- https://stackoverflow.com/questions/31266398/getting-readable-results-from-wikidata
+- https://www.wikidata.org/wiki/Wikidata:REST_API
+- https://www.wikidata.org/wiki/Wikidata:REST_API/Authentication
+- https://github.com/topics/wikidata-api (İçinden projeler seçilebilir)
+- https://www.mediawiki.org/wiki/Wikidata_Toolkit
+- https://www.wikidata.org/wiki/Wikidata:Stable_Interface_Policy
+- https://swagger.io/specification/#versions
+- https://www.wikidata.org/wiki/Wikidata:REST_API/Comparison
+- https://github.com/connorshea/wikidatum
+- https://github.com/internetarchive/wikibase-patcher
+- https://pypi.org/project/wikibase-rest-api-client/
+- https://en.wikipedia.org/wiki/OpenAPI_Specification
+- https://en.wikipedia.org/wiki/REST
+- https://en.wikipedia.org/wiki/OpenAPI_Specification
