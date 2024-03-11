@@ -30,3 +30,4 @@
 |-----------------------------------------------------------|-----------|------------|----------------|
 | Prepared a list of example domains for project  | General, Research   | 1.5 hours     | 1 hour
 | Made research about swagger and APIs | Research   | 30 minutes | 15 minutes
+| Participated to group meeting | General | 2 hours | 1 hour
