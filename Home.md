@@ -35,6 +35,7 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 | 2024-02-24 | [Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%232) |
 | 2024-03-02 | [Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233) |
 | 2024-03-06 | [Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234) |
+| 2024-03-11 | [Meeting #5](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%235) |
 
 
 ## 📚 Resources
