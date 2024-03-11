@@ -75,7 +75,8 @@ Some advanced topics found:
 - https://www.mediawiki.org/wiki/API:Main_page
 
 ## Example projects:
--
+
+<!-- - -->
 
 ## General:
 - [Wikidata Query Service](https://query.wikidata.org/)
