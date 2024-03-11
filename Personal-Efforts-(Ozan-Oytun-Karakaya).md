@@ -15,3 +15,11 @@
 | Participated in the group meeting                         | General   | 1 hour     | 1 hour
 | Updated my personal efforts page according to the new template | Repo   | 10 minutes | 10 minutes
 | Updated my repository research with wiki and issue usage of the repository | Repo, Research   | 30 minutes | 20 minutes |
+
+
+## Week 3: 27 February - 4 March
+| Task                                                      | Type      | Time Taken | Estimated Time |
+|-----------------------------------------------------------|-----------|------------|----------------|
+| Participated in the group meeting                         | General   | 1 hour     | 1 hour
+| Kept meeting notes | General   | 10 minutes | 10 minutes
+| Made some research about Wikidata and Wikidata API | Research   | 30 minutes | 30 minutes |
