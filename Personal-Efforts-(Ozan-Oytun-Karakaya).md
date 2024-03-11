@@ -23,3 +23,10 @@
 | Participated in the group meeting                         | General   | 1 hour     | 1 hour
 | Kept meeting notes | General   | 10 minutes | 10 minutes
 | Made some research about Wikidata and Wikidata API | Research   | 30 minutes | 30 minutes |
+
+
+## Week 4: 5 - 11 March
+| Task                                                      | Type      | Time Taken | Estimated Time |
+|-----------------------------------------------------------|-----------|------------|----------------|
+| Prepared a list of example domains for project  | General, Research   | 1.5 hours     | 1 hour
+| Made research about swagger and APIs | Research   | 30 minutes | 15 minutes
