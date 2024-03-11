@@ -46,12 +46,12 @@
 |    | Action     | Responsible | Deadline  | State |
 |----|------------|-------------|-----------|-------|
 | 1  | Asking the “by computing interesting values” part in line 12 of the assignment to instructor or TA's.  | Muhammed Emin Arayıcı | March 10 - 23:59 |  ⬜️  |
-| 2  | Researching Semantic Search and Semantic Browser | Hasan Kerem Şeker - Emre Kılıç | March 11 - 21:00 | ⬜️   |
-| 3  | Researching Well Designed Documented API (like OpenAPI) | Yunus Kağan Aydın - Ceydanur Şen | March 10 - 23:59 | ⬜️   |
+| 2  | Researching Semantic Search and Semantic Browser | Hasan Kerem Şeker - Emre Kılıç | March 11 - 21:00 | ✅   |
+| 3  | Researching Well Designed Documented API (like OpenAPI) | Yunus Kağan Aydın - Ceydanur Şen | March 10 - 23:59 | ✅   |
 | 4  | Researching the details of Wikidata | Muhammed Emin Arayıcı - Arda Vural | March 10 - 23:59 | ⬜️   |
 | 5  | Determining the criteria of domain evaluation | Muhammet Emin Çiftçi - Mücahit Erdoğan Ünlü | March 10 - 23:59 | ✅   |
-| 6  | Finding various domain examples | Ozan Karakaya - Ümit Can Evleksiz (Anyone can contribute as well.) | March 10 - 23:59 | ⬜️   |
-| 7  | Activating projects and discussions in order to store our milestones. | Ümit Can Evleksiz | March 10 - 23:59 | ⬜️   |
+| 6  | Finding various domain examples | Ozan Karakaya - Ümit Can Evleksiz (Anyone can contribute as well.) | March 10 - 23:59 | ✅   |
+| 7  | Activating projects and discussions in order to store our milestones. | Ümit Can Evleksiz | March 10 - 23:59 | ✅   |
 | 8  | Creating a proper Google Meet link at Google Calendar by collecting email's of group members.  | Ümit Can Evleksiz | March 10 - 23:59 | ⬜️   |
 | 9  | Documenting the meeting #4 notes.  | Yunus Kağan Aydın | March 6 - 23:59 | ✅   |
 
