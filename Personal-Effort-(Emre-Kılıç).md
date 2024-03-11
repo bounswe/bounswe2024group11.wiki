@@ -28,6 +28,7 @@
 | :-------- | :-----:  | -----: |
 | Attended the group meeting about the new assignment | Meeting | 70 min |
 | Arranged the next meeting about the finalization of the discussions | Organization | 10 min |
-| Researched about Semantic Search and Browsers | Research | |
-| Documented the research | Documentation | |
+| Researched about Semantic Search and Browsers | Research | 30 min |
+| Documented the research | Documentation | 25 min |
+| Attended the group meeting about deciding on domain and requirements | Meeting | 120 min |
 
