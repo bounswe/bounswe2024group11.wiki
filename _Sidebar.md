@@ -39,7 +39,6 @@ Metawork 👽
 
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
 - [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
-- [Well Designed Documented API's (like OpenAPI)](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's-(like-OpenAPI))
 
 ## 🔎 Research
 
