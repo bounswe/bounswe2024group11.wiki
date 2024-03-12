@@ -96,7 +96,7 @@ Some advanced topics found:
 - https://stackoverflow.com/questions/31266398/getting-readable-results-from-wikidata
 - https://www.wikidata.org/wiki/Wikidata:REST_API
 - https://www.wikidata.org/wiki/Wikidata:REST_API/Authentication
-- https://github.com/topics/wikidata-api (İçinden projeler seçilebilir)
+- https://github.com/topics/wikidata-api (we can select some of the project topics)
 - https://www.mediawiki.org/wiki/Wikidata_Toolkit
 - https://www.wikidata.org/wiki/Wikidata:Stable_Interface_Policy
 - https://swagger.io/specification/#versions
