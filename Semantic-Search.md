@@ -1,3 +1,4 @@
+### Description
 - Semantic search searches the information based on the meaning and the context of the query, unlike lexical search, which searches for the literal matches of the query. 
 - Semantic search retrieves information from richly structured data sources like ontologies and XML as found on the Semantic Web.
 
