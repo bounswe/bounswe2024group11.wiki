@@ -30,3 +30,7 @@
 |-----------------------------------------------------------|-----------|------------|----------------|
 | Participated in the group meeting                         | General   | 1 hour     | 1 hour         |
 | Determined domain selection criteria with my pair         | General   | 1 hour     | 1 hour         |
+| Participated in the second group meeting                  | General   | 2 hours     | 1 hour         |
+| Researched requirements elicitation questions             | Research  | 30 minutes  | 30 minutes |
+| Read my teammates' research pages                         | Research | 30 minutes | 30 minutes |
+ 
