@@ -14,7 +14,7 @@ Hasan Yıldırım is 20 years old student at a university. After spending some t
 
 - Hasan has registered on the platform and he is logged in.
 
-- He follows some inactive users.
+- He follows some inactive users who did not share anything for a long time.
 
 ## Scenario ## 
 
