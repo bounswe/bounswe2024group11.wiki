@@ -23,17 +23,17 @@
 
 * 1.1.2.1 Registered users shall be able to do anything a guest can do except 1.1.1.1
 * 1.1.2.2 Registered users shall be able to log in to the system by providing their username and password.
-* 1.1.2.2 Registered users shall be able to log out from the system. 
+* 1.1.2.3 Registered users shall be able to log out from the system. 
 <!--- enumeration is off --->
-* 1.1.2.3 Registered users shall be able to write a text document.
-* 1.1.2.4 Registered users shall be able to submit a text document to the system.
-* 1.1.2.5 Registered users shall be able to bookmark a post.
-* 1.1.2.6 Registered users shall be able to like a post.
-* 1.1.2.7 Registered users shall be able to follow another registered user. 
+* 1.1.2.4 Registered users shall be able to write a text document.
+* 1.1.2.5 Registered users shall be able to submit a text document to the system.
+* 1.1.2.6 Registered users shall be able to bookmark a post.
+* 1.1.2.7 Registered users shall be able to like a post.
+* 1.1.2.8 Registered users shall be able to follow another registered user. 
 <!--- further effort can be made to decide how? --->
-* 1.1.2.8 Registered users shall be able to see a following list that consists of those they follow. 
+* 1.1.2.9 Registered users shall be able to see a following list that consists of those they follow. 
 <!--- do we need to do this? and how to get to this page? --->
-* 1.1.2.9 Registered users shall be able to unfollow a registered user from his following list. 
+* 1.1.2.10 Registered users shall be able to unfollow a registered user from his following list. 
 <!--- do we need to do this? and how? --->
 <!--- shall we add an editing feature? if so, we need to document it meticulously. --->
 
