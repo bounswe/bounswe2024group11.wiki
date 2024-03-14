@@ -29,3 +29,9 @@ What are the specific needs and requirements of each stakeholder?
 - Can users comment on some posts?
 
 - What is the purpose of the semantic browsing? Should it be searching for the posts which are posted before or is semantic browsing only related to the WikiData API?
+
+- Can users block another user?
+
+- Can users have a hidden account (followers only)?
+
+- Can users message each other directly?
