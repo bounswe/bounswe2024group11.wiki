@@ -12,7 +12,7 @@
 #### 1.1.1 Guest User Requirements
 
 * 1.1.1.1 Guests shall be able to register the system by providing a unique username, email, and password.
-* 1.1.1.2 Guests shall be able to search.
+* 1.1.1.2 Guests shall be able to search for posts.
 * 1.1.1.3 Guests shall be able to browse the results after searching.
 * 1.1.1.4 Guests shall be able to see the writer of a post. 
 <!--- where? while browsing? while reading? --->
