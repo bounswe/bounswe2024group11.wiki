@@ -16,7 +16,7 @@
 * 1.1.1.3 Guests shall be able to browse the results after searching.
 * 1.1.1.4 Guests shall be able to see the writer of a post. 
 <!--- where? while browsing? while reading? --->
-* 1.1.1.5 Guests shall be able to see the list of people who liked the post by clicking a button.
+* 1.1.1.5 Guests shall be able to see the list of people who liked the post.
 
 #### 1.1.2 Registered User Requirements 
 <!--- name can be changed --->
@@ -27,13 +27,13 @@
 <!--- enumeration is off --->
 * 1.1.2.3 Registered users shall be able to write a text document.
 * 1.1.2.4 Registered users shall be able to submit a text document to the system.
-* 1.1.2.5 Registered users shall be able to bookmark a post by clicking a button.
-* 1.1.2.6 Registered users shall be able to like a post by clicking a button.
-* 1.1.2.7 Registered users shall be able to follow another registered user by clicking a button on the post. 
+* 1.1.2.5 Registered users shall be able to bookmark a post.
+* 1.1.2.6 Registered users shall be able to like a post.
+* 1.1.2.7 Registered users shall be able to follow another registered user. 
 <!--- further effort can be made to decide how? --->
 * 1.1.2.8 Registered users shall be able to see a following list that consists of those they follow. 
 <!--- do we need to do this? and how to get to this page? --->
-* 1.1.2.9 Registered users shall be able to unfollow a registered user from his following list by clicking a button next to the user. 
+* 1.1.2.9 Registered users shall be able to unfollow a registered user from his following list. 
 <!--- do we need to do this? and how? --->
 <!--- shall we add an editing feature? if so, we need to document it meticulously. --->
 
