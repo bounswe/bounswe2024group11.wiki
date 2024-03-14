@@ -42,7 +42,7 @@
   * 1.1.2.4.1 Users shall be able to see how many people have bookmarked the post.
 
 * 1.1.2.5 Registered users shall be able to edit their posts.
-  * 1.1.2.5.1 The system should mark the post as edited.
+  * 1.1.2.5.1 Users shall be able to see that the post is edited.
 
 * 1.1.2.6 Registered users shall be able to delete their posts.
   * 1.1.2.6.1 Users should not be able to see a deleted post.
