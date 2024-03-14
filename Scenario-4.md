@@ -29,5 +29,4 @@ Magnus Carlsen is 33 years old. He is a Norwegian chess grandmaster. He is a fiv
 - 1.1.2.4 Registered users shall be able to write a text document.
 - 1.1.2.5 Registered users shall be able to submit a text document to the system.
 - 1.1.2.7 Registered users shall be able to like a post
-
-**1.1.2.11 Registered users shall be able to make comments on the posts.**
+- **1.1.2.11 Registered users shall be able to make comments on the posts.**
