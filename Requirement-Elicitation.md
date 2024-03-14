@@ -16,6 +16,8 @@
 
 - Can users comment on the posts?
 
+- Can users see trending posts?
+
 - What are the primary objectives of the software project?
 Who are the primary stakeholders involved in this project?
 What are the specific needs and requirements of each stakeholder?
