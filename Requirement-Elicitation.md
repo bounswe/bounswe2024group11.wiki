@@ -35,3 +35,5 @@ What are the specific needs and requirements of each stakeholder?
 - Can users have a hidden account (followers only)?
 
 - Can users message each other directly?
+
+- Can we add some non functional limitations (mostly performance related)
