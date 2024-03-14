@@ -1,4 +1,7 @@
 <!--- Provide an image (optional) -->
+![meeting6](https://github.com/bounswe/bounswe2024group11/assets/115792721/1bdc813d-a18a-4566-a5e4-a49c5c690a28)
+
+
 
 ## 📗 General
 
@@ -6,7 +9,7 @@
 
 | 📆 Date       | 📍 Location    | ⏰ Time  | ⌛ Duration  |
 |---------------|----------------|----------|-------------|
-| e.g. March 13, 2024  | Google Meet    | 20:00    | 120 minutes  |
+| March 13, 2024  | Google Meet    | 20:00    | 120 minutes  |
 
 ## 🧑🏼‍💻 Participants
 
