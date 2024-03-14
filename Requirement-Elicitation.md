@@ -21,3 +21,11 @@
 - What are the primary objectives of the software project?
 Who are the primary stakeholders involved in this project?
 What are the specific needs and requirements of each stakeholder?
+
+- Can users authenticate using another source like a Google account etc?
+
+- Can users change their passwords?
+
+- Can users comment on some posts?
+
+- What is the purpose of the semantic browsing? Should it be searching for the posts which are posted before or is semantic browsing only related to the WikiData API?
