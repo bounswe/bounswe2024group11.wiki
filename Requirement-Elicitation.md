@@ -12,6 +12,9 @@
 
 - What is the app!!!!
 
+- Can users share posts with pictures or videos?
+
+- Can users comment on the posts?
 
 - What are the primary objectives of the software project?
 Who are the primary stakeholders involved in this project?
