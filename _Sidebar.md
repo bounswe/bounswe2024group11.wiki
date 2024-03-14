@@ -35,6 +35,7 @@ Metawork 👽
 - [2024-03-02 Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233)
 - [2024-03-06 Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234)
 - [2024-03-11 Meeting #5](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%235)
+- [2024-03-13 Meeting #6](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%236)
 
 ## 📚 Resources
 
