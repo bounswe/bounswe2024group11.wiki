@@ -1,47 +1,78 @@
 ## Glossary
-* Guest user:
-* Registered user:
-* Text document:
-* Post: A submitted text document (shortly)
+* User: A person who uses the application or website. Can be registered or not registered.
+* Guest user: A user who uses the application or website without logging in to the system.
+* Registered user: A user who is registered and uses the application or website as logged in.
+* Username: A unique string that identifies the registered user.
+* Password: A string that is used by the user to authenticate the system.
+* Post:
 * Follow:
 * Following list:
 ## 1. Functional Requirements
 
 ### 1.1 User Requirements
 
-#### 1.1.1 Guest User Requirements
+#### 1.1.1 Login Requirements
 
-* 1.1.1.1 Guests shall be able to register the system by providing a unique username, email, and password.
-* 1.1.1.2 Guests shall be able to search for posts.
-* 1.1.1.3 Guests shall be able to browse the results after searching.
-* 1.1.1.4 Guests shall be able to see the writer of a post. 
-<!--- where? while browsing? while reading? --->
-* 1.1.1.5 Guests shall be able to see the list of people who liked the post.
+* 1.1.1.1 Users shall be able to register the system.
+  * 1.1.1.1.1 Users should provide a unique username, email, and password for registration. 
 
-#### 1.1.2 Registered User Requirements 
-<!--- name can be changed --->
+* 1.1.1.2 Registered users shall be able to log in to the system.
+  * 1.1.1.2.1 Registered users should provide their username and password for authentication.
 
-* 1.1.2.1 Registered users shall be able to do anything a guest can do except 1.1.1.1
-* 1.1.2.2 Registered users shall be able to log in to the system by providing their username and password.
-* 1.1.2.3 Registered users shall be able to log out from the system. 
-<!--- enumeration is off --->
-* 1.1.2.4 Registered users shall be able to write a text document.
-* 1.1.2.5 Registered users shall be able to submit a text document to the system.
-* 1.1.2.6 Registered users shall be able to bookmark a post.
-* 1.1.2.7 Registered users shall be able to like a post.
-* 1.1.2.8 Registered users shall be able to follow another registered user. 
-<!--- further effort can be made to decide how? --->
-* 1.1.2.9 Registered users shall be able to see a following list that consists of those they follow. 
-<!--- do we need to do this? and how to get to this page? --->
-* 1.1.2.10 Registered users shall be able to unfollow a registered user from his following list. 
-<!--- do we need to do this? and how? --->
-<!--- shall we add an editing feature? if so, we need to document it meticulously. --->
+* 1.1.1.3 Registered users shall be able to log out from the system.
 
+#### 1.1.2 Post Requirements
+
+* 1.1.2.1 Registered users shall be able to create posts.
+  * 1.1.2.1.1 The post creator should provide a title and text to create the post.
+  * 1.1.2.1.2 The post creator shall be able to provide an image or video for the post.
+  * 1.1.2.1.3 Users shall be able to see the post.
+  * 1.1.2.1.4 Users shall be able to see the creator of the post.
+
+* 1.1.2.2 Registered users shall be able to like a post.
+  * 1.1.2.2.1 Users shall be able to see how many people have liked the post.
+  * 1.1.2.2.2 Users shall be able to see who liked the post.
+
+* 1.1.2.3 Registered users shall be able to comment on a post.
+  * 1.1.2.3.1 Users shall be able to see the comments on the post.
+  * 1.1.2.3.2 Users shall be able to see how many people have commented on the post.
+  * 1.1.2.3.3 Registered users shall be able to reply to the comment.
+
+* 1.1.2.4 Registered users shall be able to bookmark a post.
+  * 1.1.2.4.1 Users shall be able to see how many people have bookmarked the post.
+
+* 1.1.2.5 Registered users shall be able to edit their posts.
+  * 1.1.2.5.1 The system should mark the post as edited.
+
+* 1.1.2.6 Registered users shall be able to delete their posts.
+  * 1.1.2.6.1 Users should not be able to see a deleted post.
+
+#### 1.1.3 Profile Requirements
+
+* 1.1.3.1 Registered users should have a profile page.
+  * 1.1.3.1.1 Registered users shall be able to edit their profile.
+    * 1.1.3.1.1.1 Registered users shall be able to put up a profile picture.
+    * 1.1.3.1.1.2 Registered users shall be able to put up a biography.
+    * 1.1.3.1.1.3 Registered users shall be able to put up an online chess server link.
+
+  * 1.1.3.1.2 The profile page should show the followers and followings of the profile owner.
+    * 1.1.3.1.2.1 Users shall be able to see the followers of the profile owner.
+    * 1.1.3.1.2.2 Users shall be able to see how many people follow the profile owner.
+    * 1.1.3.1.2.3 Users shall be able to see the people whom the profile owner follows.
+    * 1.1.3.1.2.4 Users shall be able to see how many people the profile owner follows.
+   
+* 1.1.3.2 Users shall be able to see a profile page.
+  * 1.1.3.2.1 Users shall be able to see the information about the profile owner.
+   
 ### 1.2 System Requirements
+
+* 1.2.1 Search Requirements
+
+* 1.2.2 Feed Requirements
 
 ## 2. Non-functional Requirements
 <!--- we can ask for further info about how to decide limitations (i.e. Is this okay?: The system shall return the search result under 1 sec --->
 
 <!--- 3. Additional notes for future (will be deleted) --->
 
-<!--- The name "user" may be changed --->
+<!--- The name "registered user" may be changed with "chessmate" --->
