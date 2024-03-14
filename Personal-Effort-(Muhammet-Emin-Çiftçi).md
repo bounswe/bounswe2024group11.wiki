@@ -1,19 +1,37 @@
 ## Week 1: February 13 - February 19
 
-| Task | Type | Time Taken |
-| :-------- | :-----:  | -----: |
-| Participated in the group meeting.| Meeting | 90 min | 
-| Created my first issue and self-assigned.| Good First Issue | 5 min | 
-| Created a bio page for myself.| Documentation | 20 min | 
-| Documented the important points mentioned in the meeting #1.| Documentation | 30 min | 
-| Studied Git commands and watched "Git For Ages 4 And Up" on YouTube.| Research | 150 min | 
-| Made contributions to sidebar creation in wiki.| Documentation | 30 min | 
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :-----: | -----: | -----: |
+| Participated in the group meeting.| Meeting | 90 min | 90 min | 
+| Created my first issue and self-assigned.| Good First Issue | 5 min | 5 min | 
+| Created a bio page for myself.| Documentation | 10 min | 20 min | 
+| Documented the important points mentioned in the meeting #1.| Documentation | 15 min | 30 min | 
+| Studied Git commands and watched "Git For Ages 4 And Up" on YouTube.| Research | 150 min | 150 min | 
+| Made contributions to sidebar creation in wiki.| Documentation | 20 min | 30 min | 
 
 ## Week 2: February 20 - February 26
 
-| Task | Type | Time Taken |
-| :-------- | :-----:  | -----: |
-| Created the meeting notes template.| Documentation | 120 min | 
-| Documented the important points mentioned in the meeting #2. | Documentation | 30 min | 
-| Made a research about [Home Assistant - Core](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research). | Research | 90 min | 
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :-----:  | -----: | -----: |
+| Created the meeting notes template.| Documentation | 45 min | 120 min | 
+| Documented the important points mentioned in the meeting #2. | Documentation | 30 min | 30 min | 
+| Made a research about [Home Assistant - Core](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research). | Research | 60 min | 90 min | 
+
+## Week 3: February 27 - March 4
+
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :-----:  | -----: | -----: |
+| Had a discussion about the first assignment given by [Suzan Üsküdarlı](https://github.com/suzan-uskudarli) with the group.| Meeting | 90 min | 120 min | 
+
+## Week 4: March 5 - March 11
+
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :-----:  | -----: | -----: |
+| Determined the criteria of domain evaluation with [Mücahit](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC)| Research | 45 min | 60 min | 
+
+## Week 5: March 12 - March 18
+
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :-----:  | -----: | -----: |
+| TBD | x | x min | x min | 
 
