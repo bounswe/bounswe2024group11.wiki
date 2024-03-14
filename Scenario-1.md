@@ -2,13 +2,13 @@
 
 ![image](https://github.com/bounswe/bounswe2024group11/assets/128148248/b6bf6a37-a098-4ad4-b3e5-9f3b1e7a9e08)
 
-Beth Harmon plays chess regularly, she has a hectic job schedule, and her mailbox is always full. She plays chess on her phone while she is on a break. But she does not many have friends or colleauges playing chess and she wants to meet new people who plays chess. In fact she has only one friend who is interested in chess. Beth has just heard that there is a new social chess app from her friend. She has not decided yet to register this platform because previously registered some other websites which requires email address and received spam emails. So she wants to be sure that she likes the app.
+Beth Harmon plays chess regularly, she has a hectic job schedule, and her mailbox is always full. She plays chess on her phone while she is on a break. But she does not many have friends or colleagues playing chess and she wants to meet new people who play chess. In fact, she has only one friend who is interested in chess. Beth has just heard that there is a new social chess app from her friend. She has not decided yet to register on this platform because previously registered some other websites that require email addresses and received spam emails. So she wants to be sure that she likes the app.
 
 ## Goals ## 
 
 - Beth wants to see if there is any interesting content on this platform.
 
-- She wants to find her friends posts and people who liked the post so that she can meet new people who also likes playing chess.
+- She wants to find her friend's posts and people who liked the posts so that she can meet new people who also like playing chess.
 
 - If likes the app, she wants to register.
 
@@ -20,9 +20,9 @@ Beth Harmon plays chess regularly, she has a hectic job schedule, and her mailbo
 
 - Beth opens the app and searches for a post of her friend. 
 
-- After browsing the search results, she finally founds a post of her friend's.
+- After browsing the search results, she finally found a post of her friend's.
 
-- Then Beth wonders who else liked the post and sees also one of her colleauges using this app.
+- Then Beth wonders who else liked the post and sees also one of her colleagues using this app.
 
 - After spending some time on the app, she is satisfied and she registers to the platform providing a password, a username, and an email.
 
