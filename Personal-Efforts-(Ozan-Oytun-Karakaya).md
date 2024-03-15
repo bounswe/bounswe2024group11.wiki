@@ -31,3 +31,13 @@
 | Prepared a list of example domains for project  | General, Research   | 1.5 hours     | 1 hour
 | Made research about swagger and APIs | Research   | 30 minutes | 15 minutes
 | Participated to group meeting | General | 2 hours | 1 hour
+
+
+## Week 5: 12 - 18 March
+| Task                                                      | Type      | Time Taken | Estimated Time |
+|-----------------------------------------------------------|-----------|------------|----------------|
+| Participated to group meeting  | General   | 2 hours     | 1 hour
+| Listed my list of researched domains for project in meeting | General   | 30 minutes | 20 minutes
+| Created first ideas for requirements and project posts | General | 1 hour | 30 minutes
+| Reviewed requirements, scenarios and mock-ups         | Repo | On process  |  45 minutes
+| Created contact with TA to ask necessary questions for Milestone 1 | General | 20 minutes | 10 minutes
