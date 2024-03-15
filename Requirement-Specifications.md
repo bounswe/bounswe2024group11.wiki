@@ -138,11 +138,51 @@
 <details>
   <summary>2.3.1 Availability</summary>
 
- * 2.2.1.1 The system must have a specified level of system availability, including uptime targets and acceptable downtime for maintenance and upgrades.
+ * 2.3.1.1 The system should have a specified level of system availability, including uptime targets and acceptable downtime for maintenance and upgrades.
 
 </details>
 
+<details>
+  <summary>2.3.2 Fault Tolerance</summary>
+
+ * 2.3.2.1 The system should have measures to remain operational in the event of hardware failures, software errors, or network disruptions.
+</details>
+
+<details>
+  <summary>2.3.3 Disaster Recovery</summary>
+
+ * 2.3.3.1 The system should have a plan for recovering the system and data in the event of catastrophic failures, including backup and restore procedures, failover mechanisms, and data replication strategies.
+</details>
+
 ### 2.4 Security Requirements
+
+<details>
+  <summary>2.4.1 Authentication</summary>
+
+ * 2.4.1.1 The system should implement secure authentication mechanisms, such as password-based authentication, multi-factor authentication (MFA), or single sign-on (SSO), to verify the identities of users accessing the system.
+
+</details>
+
+<details>
+  <summary>2.4.2 Authorization</summary>
+
+ * 2.4.2.1 The system should have control policies and permissions to restrict users' actions and data access based on their roles, privileges, and responsibilities.
+
+</details>
+
+<details>
+  <summary>2.4.3 Secure Communications</summary>
+
+ * 2.4.3.1 The system should have secured communication channels between system components, including HTTPS for web communications, SSH for secure shell access, and VPN for remote access.(bu maddeyi çıkarabiliriz çok gerekli olduğundan emin değilim)
+
+</details>
+
+
+<details>
+  <summary>2.4.4 User Privacy</summary>
+
+ * 2.4.4.1 The system should protect user privacy and personal data, including compliance with data protection regulations such as GDPR, HIPAA, or CCPA.
+</details>
 
 ### 2.5 Compatibility Requirements
 
@@ -151,5 +191,6 @@
 
 
 <!--- 3. Additional notes for future (will be deleted) --->
+tüm non-functional maddelere should koydum default olarak önerilere göre shall yapabiliriz 
 
 <!--- The name "registered user" may be changed with "chessmate" --->
