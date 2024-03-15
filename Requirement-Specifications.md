@@ -99,9 +99,48 @@
 <!--- we can ask for further info about how to decide limitations (i.e. Is this okay?: The system shall return the search result under 1 sec --->
 ### 2.1 Performance Requirements
 
+  
+  
+<details>
+  <summary>2.1.1 Response Time</summary>
+
+ * 2.1.1.1 The system should have a maximum amount of time to load and render completely in user's browser.
+ * 2.1.1.2 The system should have a maximum amount of time for searching queries.
+
+</details>
+<details>
+  <summary>2.1.2 Resource Utilization</summary>
+
+ * 2.1.2.1 The system should have a threshold level for CPU Utilization, ensuring that CPU resources are efficiently utilized.
+ * 2.1.2.2 The system should have a threshold level for memory Utilization, ensuring that memory resources are efficiently utilized.
+
+</details>
+
 ### 2.2 Scalability Requirements
 
+  
+<details>
+  <summary>2.2.1 Horizontal Scalability</summary>
+
+ * 2.2.1.1 The system should scale out by adding additional servers, instances, or nodes to accommodate increasing user loads while maintaining performance.
+
+</details>
+
+<details>
+  <summary>2.2.2 Vertical Scalability</summary>
+
+ * 2.2.2.1 The system should allow individual components or resources to be upgraded or enhanced as needed to accommodate growing demands.
+
+</details>
+
 ### 2.3 Reliability Requirements
+
+<details>
+  <summary>2.3.1 Availability</summary>
+
+ * 2.2.1.1 The system must have a specified level of system availability, including uptime targets and acceptable downtime for maintenance and upgrades.
+
+</details>
 
 ### 2.4 Security Requirements
 
