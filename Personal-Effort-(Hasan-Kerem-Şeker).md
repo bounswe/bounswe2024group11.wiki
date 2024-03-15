@@ -16,3 +16,16 @@
 | Modified my repo on the research page to include more details   | Research | 30 minutes    |
 | Researched Github actions | Research | 45 minutes |
 | Updated Efforts Page according to the template | Repo | 20 minutes |
+
+## Week 3: 27 February-4 March
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Attended the group meeting about some progress | Meeting | 1 hour | 35 min |
+
+## Week 4: 5-11 March
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Attended the group meeting about the new assignment | Meeting | 1 hour | 70 minutes |
+| Researched about Semantic Search and Browsers | Research | 30 minutes  | 1 hour |
+| Documented the research | Documentation |30 minutes | 25 minutes |
+| Attended the group meeting about deciding on domain and requirements | Meeting  | 1 hour | 2 hours |
