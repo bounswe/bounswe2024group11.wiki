@@ -2,7 +2,7 @@
 
 ![image](https://github.com/bounswe/bounswe2024group11/assets/128148248/b6bf6a37-a098-4ad4-b3e5-9f3b1e7a9e08)
 
-Beth Harmon plays chess regularly, she has a hectic job schedule, and her mailbox is always full. She plays chess on her phone while she is on a break. But she does not many have friends or colleagues playing chess and she wants to meet new people who play chess. In fact, she has only one friend who is interested in chess. Beth has just heard that there is a new social chess app from her friend. She has not decided yet to register on this platform because previously registered some other websites that require email addresses and received spam emails. So she wants to be sure that she likes the app.
+Beth Harmon plays chess regularly, she has a hectic job schedule, and her mailbox is always full. She plays chess on her phone while she is on a break. But she does not have many friends or colleagues playing chess and she wants to meet new people who play chess. In fact, she has only one friend who is interested in chess. Beth has just heard that there is a new social chess app from her friend. She has not decided yet to register on this platform because previously registered some other websites that require email addresses and received spam emails. So she wants to be sure that she likes the app.
 
 ## Goals ## 
 
