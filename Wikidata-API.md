@@ -41,7 +41,7 @@ Some actions of the API can be rate limited.
 
 # Error Handling
 
-The Wikibase REST API throws informative error messages. For details visit [here.] (https://doc.wikimedia.org/Wikibase/master/js/rest-api/#/sitelinks/getSitelinks)
+The Wikibase REST API throws informative error messages. For details visit [here.](https://doc.wikimedia.org/Wikibase/master/js/rest-api/#/sitelinks/getSitelinks)
 
 > API users who have set the [bot flag](https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:Bots#The_%22bot%22_flag) and receive a 403 (rest-write-denied) error likely lack the [bot user right](https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:Bots#The_%22bot%22_user_right).
 
