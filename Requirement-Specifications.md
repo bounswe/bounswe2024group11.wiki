@@ -10,8 +10,8 @@
 ## 1. Functional Requirements
 
 ### 1.1 User Requirements
-
-#### 1.1.1 Login Requirements
+<details>
+  <summary>1.1.1 Login Requirements</summary>
 
 * 1.1.1.1 Users shall be able to register the system.
   * 1.1.1.1.1 Users should provide a unique username, email, and password for registration. 
@@ -20,8 +20,10 @@
   * 1.1.1.2.1 Registered users should provide their username and password for authentication.
 
 * 1.1.1.3 Registered users shall be able to log out from the system.
+</details>
 
-#### 1.1.2 Post Requirements
+<details>
+  <summary>1.1.2 Post Requirements</summary>
 
 * 1.1.2.1 Registered users shall be able to create posts.
   * 1.1.2.1.1 The post creator should provide a title and text to create the post.
@@ -46,8 +48,12 @@
 
 * 1.1.2.6 Registered users shall be able to delete their posts.
   * 1.1.2.6.1 Users should not be able to see a deleted post.
+</details>
 
-#### 1.1.3 Profile Requirements
+
+
+<details>
+  <summary>1.1.3 Profile Requirements</summary>
 
 * 1.1.3.1 Registered users should have a profile page.
   * 1.1.3.1.1 Registered users shall be able to edit their profile.
@@ -55,20 +61,35 @@
     * 1.1.3.1.1.2 Registered users shall be able to put up a biography.
     * 1.1.3.1.1.3 Registered users shall be able to put up an online chess server link.
 
-  * 1.1.3.1.2 The profile page should show the followers and followings of the profile owner.
-    * 1.1.3.1.2.1 Users shall be able to see the followers of the profile owner.
-    * 1.1.3.1.2.2 Users shall be able to see how many people follow the profile owner.
-    * 1.1.3.1.2.3 Users shall be able to see the people whom the profile owner follows.
-    * 1.1.3.1.2.4 Users shall be able to see how many people the profile owner follows.
+* 1.1.3.1.2 The profile page should show the followers and followings of the profile owner.
+  * 1.1.3.1.2.1 Users shall be able to see the followers of the profile owner.
+  * 1.1.3.1.2.2 Users shall be able to see how many people follow the profile owner.
+  * 1.1.3.1.2.3 Users shall be able to see the people whom the profile owner follows.
+  * 1.1.3.1.2.4 Users shall be able to see how many people the profile owner follows.
    
 * 1.1.3.2 Users shall be able to see a profile page.
   * 1.1.3.2.1 Users shall be able to see the information about the profile owner.
+
+</details>
+
+
    
 ### 1.2 System Requirements
+<details>
+  <summary>1.2.1 Searching and Browsing Requirements</summary>
 
-* 1.2.1 Search Requirements
+  * 1.2.1.1 The system shall implement semantic searching.
+  * 1.2.1.2 The system should implement basic searching. (is this required?)
+  * 1.2.1.3 The system shall provide browsing as a result of a search.
+  * 1.2.1.4 The system should allow users to sort the results. (is this possible? i think sorting does not make sense for search results)
+  * 1.2.1.5 The system should allow users to filter the results. (do we have to add according to what?)
 
-* 1.2.2 Feed Requirements
+</details>
+<details>
+  <summary>1.2.2 Feed Requirements</summary>
+
+  * 1.2.2.1 The system should provide a feed for all users. (is feed required? since it is a browsing project)
+</details>
 
 ## 2. Non-functional Requirements
 <!--- we can ask for further info about how to decide limitations (i.e. Is this okay?: The system shall return the search result under 1 sec --->
