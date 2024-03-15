@@ -104,8 +104,9 @@
 <details>
   <summary>2.1.1 Response Time</summary>
 
- * 2.1.1.1 The system should have a maximum amount of time to load and render completely in user's browser.
- * 2.1.1.2 The system should have a maximum amount of time for searching queries.
+ * 2.1.1.1 The system should have a maximum amount of time for the operations. 
+   * 2.1.1.1.2 The system should have a maximum amount of time to load and render completely in user's browser.
+   * 2.1.1.1.3 The system should have a maximum amount of time for searching queries.
 
 </details>
 <details>
@@ -186,7 +187,64 @@
 
 ### 2.5 Compatibility Requirements
 
-### 2.6 Documentation Requirements
+<details>
+  <summary>2.5.1 Platform Compatibility</summary>
+
+ * 2.5.1.1 The system should have compatibility with various operating systems. 
+</details>
+
+<details>
+  <summary>2.5.2 Browser Compatibility</summary>
+
+ * 2.5.2.1 The system should have compatibility with multiple web browsers. 
+</details>
+
+<details>
+  <summary>2.5.3 Mobile Compatibility</summary>
+
+ * 2.5.3.1 The system should have compatibility with different mobile devices. 
+</details>
+
+
+
+
+### 2.6 Documentation Requirements (bu bölüm çıkarılabilir)
+
+<details>
+  <summary>2.6.1 User Documentation</summary>
+
+ * 2.6.1.1 The system should have a user manual that assists users by showing how to use the system effectively.
+   * 2.6.1.1.1 User manual should have instructions.
+   * 2.6.1.1.2 User manual should have screenshots.
+   * 2.6.1.1.3 User manual should have examples.
+</details>
+
+<details>
+  <summary>2.6.2 Technical Documentation</summary>
+
+ * 2.6.2.1 The system should have a technical manual that explains its architecture.
+   * 2.6.2.1.1 Technical manual should have design decisions.
+   * 2.6.2.1.2 Technical manual should have components.
+   * 2.6.2.1.3 Technical manual should have dependencies.
+</details>
+
+<details>
+  <summary>2.6.3 Maintenance Documentation</summary>
+
+ * 2.6.3.1 The system should have maintenance manual to guide developers.
+   * 2.6.3.1.1 Maintenance manual should have maintenance procedures.
+   * 2.6.3.1.2 Maintenance manual should have support contact information.
+</details>
+
+<details>
+  <summary>2.6.4 Release Notes</summary>
+
+ * 2.6.4.1 The system should have release notes to guide users.
+   * 2.6.4.1.1 Release notes should have new features.
+   * 2.6.4.1.2 Release notes should have bug fixes.
+   * 2.6.4.1.3 Release notes should have version numbers.
+   * 2.6.4.1.4 Release notes should have release dates.
+</details>
 
 
 
