@@ -72,6 +72,19 @@
 
 ## 2. Non-functional Requirements
 <!--- we can ask for further info about how to decide limitations (i.e. Is this okay?: The system shall return the search result under 1 sec --->
+### 2.1 Performance Requirements
+
+### 2.2 Scalability Requirements
+
+### 2.3 Reliability Requirements
+
+### 2.4 Security Requirements
+
+### 2.5 Compatibility Requirements
+
+### 2.6 Documentation Requirements
+
+
 
 <!--- 3. Additional notes for future (will be deleted) --->
 
