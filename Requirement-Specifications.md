@@ -11,23 +11,28 @@
 
 ### 1.1 User Requirements
 <details>
-  <summary>1.1.1 Login Requirements</summary>
+  <summary>1.1.1 Authentication Requirements</summary>
 
 * 1.1.1.1 Users shall be able to register the system.
-  * 1.1.1.1.1 Users should provide a unique username, email, and password for registration. 
+  * 1.1.1.1.1 Users shall provide a unique username, email, and password for registration. 
+  * 1.1.1.1.2 Users should be able to provide additional personal information mentioned in 1.1.3.1.1.
 
 * 1.1.1.2 Registered users shall be able to log in to the system.
-  * 1.1.1.2.1 Registered users should provide their username and password for authentication.
+  * 1.1.1.2.1 Registered users shall provide their username and password for authentication.
 
-* 1.1.1.3 Registered users shall be able to log out from the system.
+* 1.1.1.3 Registered users shall be able to reset their passwords.
+
+* 1.1.1.4 Registered users shall be able to delete their accounts.
+
+* 1.1.1.5 Registered users shall be able to log out from the system.
 </details>
 
 <details>
   <summary>1.1.2 Post Requirements</summary>
 
 * 1.1.2.1 Registered users shall be able to create posts.
-  * 1.1.2.1.1 The post creator should provide a title and text to create the post.
-  * 1.1.2.1.2 The post creator shall be able to provide an image or video for the post.
+  * 1.1.2.1.1 The post creator shall provide a title and text to create the post.
+  * 1.1.2.1.2 The post creator should be able to provide an image for the post.
   * 1.1.2.1.3 Users shall be able to see the post.
   * 1.1.2.1.4 Users shall be able to see the creator of the post.
 
@@ -55,13 +60,12 @@
 <details>
   <summary>1.1.3 Profile Requirements</summary>
 
-* 1.1.3.1 Registered users should have a profile page.
+* 1.1.3.1 Registered users shall have a profile page.
   * 1.1.3.1.1 Registered users shall be able to edit their profile.
     * 1.1.3.1.1.1 Registered users shall be able to put up a profile picture.
     * 1.1.3.1.1.2 Registered users shall be able to put up a biography.
-    * 1.1.3.1.1.3 Registered users shall be able to put up an online chess server link.
 
-* 1.1.3.1.2 The profile page should show the followers and followings of the profile owner.
+* 1.1.3.1.2 The profile page shall show the followers and followings of the profile owner.
   * 1.1.3.1.2.1 Users shall be able to see the followers of the profile owner.
   * 1.1.3.1.2.2 Users shall be able to see how many people follow the profile owner.
   * 1.1.3.1.2.3 Users shall be able to see the people whom the profile owner follows.
