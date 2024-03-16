@@ -2,13 +2,19 @@
 
 ![image](https://github.com/bounswe/bounswe2024group11/assets/128148248/808de193-8216-4ee8-9811-0981de021411)
 
-Hasan Yıldırım is a 20-year-old student at a university. After spending some time to find his free time activity, he found that chess is a great option. He is eager to learn more about chess and wants to be more professional. Also, he thinks that learning from others is fun. He wants to follow chess grandmasters so that he can learn from their experiences and follow what is going on in their lives. Unfortunately, some of the users he follows are inactive, therefore he wants to unfollow them in order to keep track of the people that he is following. Some of the posts that he sees contain unfamiliar terms and he wants to look up those terms.
+Hasan Yıldırım is a 20-year-old student at a university. After spending some time to find his free time activity, he is fascinated by the world of comics. Hasan dreams of building a thriving community where comics fans can come together to share their passion and celebrate their favorite heroes and villains. Having a great profile page which attarcts vast amount of user is the most crucial thing to start. He wants to create a profile page so that the users can see the information about him. He is eager to expand his community by following other users and seeing the followers and followings of the profile owners. While the community he formed becomes popular, he notices that some of the users are inactive and did not share a post for a long time. 
 
 ## Goals ## 
 
-- Hasan wants to follow Grandmasters' account and unfollow inactive users.
+- He wants to have a profile page.
 
-- He wants to search through the platform to learn new things about chess.
+- Hasan wants to follow users and see their followers and followings to expand the community.
+
+- He wants users to see his profile page and related information about him.
+
+- He wants to unfollow inactive users to keep his community up to date.
+
+- He wants to reset his password when he forgets.
 
 ## Pre-conditions ## 
 
@@ -18,16 +24,16 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 
 ## Scenario ## 
 
-- Hasan searches for Hikaru Nakamura, Magnus Carlsen, and Garry Kasparov to follow them.
+- He creates a profile page.
 
-- While he was checking the list of who he follows, he noticed that some of them did not share anything for a long time. He does not want to follow them anymore so he unfollows them.
+- Then he follows some users.
 
-- He sees a post of Magnus Carlsen and he wrote about Sicilian defense. Hasan does not know what Sicilian defense is and quickly searches for it using the search utility of the app. 
+- After that he checks the followers of the people whom he follows.
+
+- He unfollows inactive users.
+
+- He did not log in to his account for a while and he forgot his password so he reset his password.
 
 ## Acceptance Criteria ##  
 
-- 1.1.2.1 Registered users shall be able to do anything a guest can do except 1.1.1.1
-- 1.1.2.2 Registered users shall be able to log in to the system by providing their username and password.
-- 1.1.2.8 Registered users shall be able to follow another registered user.
-- 1.1.2.9 Registered users shall be able to see a following list that consists of those they follow.
-- 1.1.2.10 Registered users shall be able to unfollow a registered user from his following list.
+
