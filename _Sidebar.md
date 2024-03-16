@@ -18,7 +18,7 @@
 - [Yunus Kağan Aydın](https://github.com/bounswe/bounswe2024group11/wiki/Yunus-Ka%C4%9Fan-Ayd%C4%B1n)
 
 - [Team Members](https://github.com/bounswe/bounswe2024group11/wiki/Team-Members)
-- [Personal Mails](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Mails)
+- [Mail Addresses](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Mails)
 
 ## 📆 Meeting Notes
 
