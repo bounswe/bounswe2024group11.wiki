@@ -11,8 +11,6 @@
 - unlumucaht@gmail.com
 - yunuskaganaydin@gmail.com
 
-### Comma-separated
-
 ```
 evleksizumitcan@gmail.com,
 emrekilic1010@gmail.com,
@@ -38,8 +36,6 @@ yunuskaganaydin@gmail.com,
 - hasan.seker@std.bogazici.edu.tr
 - mucahit.unlu@std.bogazici.edu.tr
 - yunus.aydin@std.bogazici.edu.tr
-
-### Comma-separated
 
 ```
 umit.evleksiz@std.bogazici.edu.tr,
