@@ -33,4 +33,4 @@ Kaito Tanaka is 33 years old manga artist. He began drawing his own manga as soo
 - 1.1.2.1 Registered users shall be able to create posts.
 - 1.1.2.2 Registered users shall be able to like a post.
 - 1.1.2.3 Registered users shall be able to comment on a post.
-- 1.1.3.1.2 The profile page shall show the followers and followings of the profile owner.
+- **1.1.3.1.2 The profile page shall show the followers and followings of the profile owner.**
