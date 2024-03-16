@@ -98,7 +98,7 @@
 <details>
   <summary>1.2.3 Enhancing the User Experience</summary>
   
-  * 1.2.3.1 The system shall utilize Wikidata API to provide information.
+  * 1.2.3.1 The system shall utilize Wikidata API to provide information such as biography of a hero.
 </details>
 
 <details>
@@ -106,7 +106,7 @@
 
   * 1.2.4.1 The system shall store each user's username, email, and password information.
   * 1.2.4.2 The system shall only allow a username that is not used before upon registration.
-  * 1.2.4.3 The system shall remove the user's information from the database when a user deletes his account. (?)
+  * 1.2.4.3 The system shall remove the user's information from the database entirely when a user deletes his account. (?)
   * 1.2.4.4 The system shall prevent unauthorized usage when a user logs out.
   * 1.2.4.5 The system shall hash users' password information.
 </details>
@@ -115,7 +115,7 @@
   <summary>1.2.5 Post Requirements</summary>
 
   * 1.2.5.1 The system shall remove the post if a user deletes his post.
-  * 1.2.5.2 The system should remove author's username from the post if a user discharges himself from his post.
+  * 1.2.5.2 The system should remove author's username from the post if a user disassociates himself from his post.
   * 1.2.5.3 The system should update the post if a user edits his post.
   
 </details>
