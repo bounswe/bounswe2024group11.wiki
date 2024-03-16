@@ -26,6 +26,6 @@ Jack Green is a retired teacher and he is 65 years old. To him, the most importa
 
 - After that, he found some comics. He saved them to print them later.
 
-- When he finds enough comics, he logs out when he is done.
+- When he finds enough comics, he logs out.
 
 ## Acceptance Criteria ##  
