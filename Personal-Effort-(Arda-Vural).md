@@ -15,15 +15,19 @@
 ## Week 2: February 20 - February 26
 
 | Task | Type | Time Taken |
-| :-------- | :-----:  | -----: |
+| :-------- | :-----:  | :-----: |
 | Participated in the group meeting.| Meeting| 2 hours |
 | Updated Researched Wiki in the right way.| Research | 20 mins |
 
 ## Week 3: February 27 - March 4
+
+| Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
 | Asked questions and took a feedback about project. | Research | 30 mins |
 
 ## Week 4: March 5 - March 11
+
+| Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
 | Participated in the group meeting.| Meeting| 2 hours |
 | Participated a discussion on the task with M.Emin Arayıcı | Meeting| 1 hour |
