@@ -33,4 +33,11 @@
 | Participated in the second group meeting                  | General   | 2 hours     | 1 hour         |
 | Researched requirements elicitation questions             | Research  | 30 minutes  | 30 minutes |
 | Read my teammates' research pages                         | Research | 30 minutes | 30 minutes |
- 
+
+## Week 5: 12-18 March
+| Task                                                      | Type      | Time Taken | Estimated Time |
+|-----------------------------------------------------------|-----------|------------|----------------|
+| Prepared system requirements                              | Repo      | 2 hours    | 1 hour        |
+| Prepared the glossary for requirements                    | Repo      | 30 minutes |    30 minutes  |
+| Reviewed user requirements                                | Repo      | 30 minutes |    30 minutes  |
+| Reviewed nonfunctional requirements                       | Repo      | 30 minutes |    30 minutes  |
