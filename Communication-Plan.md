@@ -10,4 +10,4 @@ Members are encouraged to meet in person with each other and feel free to discus
 
 > An example spontaneous meeting: Member A and Member B meet in the CMPE Lounge to discuss Milestone #1 and do some clean-up in the repository wiki
 
-# Communication Medi
+# Communication Media
