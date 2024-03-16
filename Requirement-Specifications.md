@@ -111,6 +111,15 @@
   * 1.2.4.5 The system shall hash users' password information.
 </details>
 
+<details>
+  <summary>1.2.5 Post Requirements</summary>
+
+  * 1.2.5.1 The system shall remove the post if a user deletes his post.
+  * 1.2.5.2 The system should remove author's username from the post if a user discharges himself from his post.
+  * 1.2.5.3 The system should update the post if a user edits his post.
+  
+</details>
+
 ## 2. Non-functional Requirements
 <!--- we can ask for further info about how to decide limitations (i.e. Is this okay?: The system shall return the search result under 1 sec --->
 ### 2.1 Performance Requirements
