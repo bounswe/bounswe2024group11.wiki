@@ -19,18 +19,17 @@ Kaito Tanaka is 33 years old manga artist. He began drawing his own manga as soo
 
 ## Scenario ## 
 
-- Kaito just started his new manga and he wants to get insight into some creative content. He follows a new artist and observes his latest story.
+- He follows a new artist to get some inspiration.
 
-- He sees a post of this artist and likes it and makes a comment. Then the artist answers his comment. This answer inspires him for the first part of his manga.
+- He sees a post of this artist and likes it.
 
-- After working on the first part, he creates a post about the characters and first chapter of his new manga and shares it. Many people like his post.
+- He makes a comment. 
 
-- To encourage other manga artists, he likes their posts back and makes comments on them to give advice. 
+- Then the artist answers his comment. This answer inspires him for the first part of his manga.
+
+- After working on the first part, he creates a post about the characters and first chapter of his new manga and posts it. 
+
+- To encourage other manga artists, he likes their posts back.
 
 ## Acceptance Criteria ##  
 
-- 1.1.1.1 Users shall be able to register the system.
-- 1.1.2.1 Registered users shall be able to create posts.
-- 1.1.2.2 Registered users shall be able to like a post.
-- 1.1.2.3 Registered users shall be able to comment on a post.
-- **1.1.3.1.2 The profile page shall show the followers and followings of the profile owner.**
