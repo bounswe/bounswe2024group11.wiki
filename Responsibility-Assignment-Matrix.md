@@ -15,4 +15,4 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Task       | Arda Vural | Ceydanur Şen | Emre Kılıç | Hasan Kerem Şeker | Muhammed Emin Arayıcı | Muhammet Emin Çiftçi | Mücahit Erdoğan Ünlü | Ozan Oytun Karakaya | Ümit Can Evleksiz | Yunus Kağan Aydın |
 |------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Initials | AV | CŞ | EK | HKŞ | MEA | MEÇ | MEÜ  | OOK | ÜCE | YKA | 
-| Create RAM table | ⬜ | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟥  | ⬜ | ⬜ | ⬜ | 
+| Create RAM table | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥  | ⬜ | ⬜ | ⬜ | 
