@@ -53,6 +53,7 @@
 | 3  | Brainstorming about mockups and determining them by the new domain. | Muhammed Emin Arayıcı - Ümitcan Evleksiz   | 17 March, 12:00 | ⬜️   |
 | 4  | Documenting the meeting notes #7  | Yunus Kağan Aydın   | 15 March, 23:59 | ✅   |
 | 5  | Creating an issue on Learning SparSQL for querying Wikidata  | Ümitcan Evleksiz   | 15 March, 23:59 | ✅   | 
+| 6  | Brainstorming about the project planning.  | Arda Vural - Muhammet Emin Çiftçi - Ozan Karakaya  | 16 March, 23:59 | ⬜️   | 
 
 ##  📝 Additional Notes
 
