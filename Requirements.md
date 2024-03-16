@@ -1,4 +1,4 @@
-## Glossary
+## 📗 Glossary
 <!--- at the end, alphabetically sort --->
 * __User:__ A person who uses the application or website. Can be registered or unregistered.
 * __Guest user:__ A user who uses the application or website without logging in to the system.
@@ -14,7 +14,7 @@ a like counter, a list of people that liked the post.
 * __Block:__ When a registered user blocks another registered user, blocked user will no longer see posts of the blocker.
 * __Feed:__ A list of posts that is presented to a user.
 
-## 1. Functional Requirements
+## 🧱 1. Functional Requirements
 
 ### 1.1 User Requirements
 <details>
@@ -127,7 +127,7 @@ a like counter, a list of people that liked the post.
 
 
 
-## 2. Non-functional Requirements
+## ✨ 2. Non-functional Requirements
 <!--- We can ask for further info about how to decide limitations (i.e. Is this okay?: The system shall return the search result under 1 sec --->
 ### 2.1 Performance Requirements
   
