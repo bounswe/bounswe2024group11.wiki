@@ -31,4 +31,15 @@
 | Researched about Semantic Search and Browsers | Research | 30 min |
 | Documented the research | Documentation | 25 min |
 | Attended the group meeting about deciding on domain and requirements | Meeting | 120 min |
+| Documented my personal effort | Documentation | 15 min |
+
+## Week 5: 12-18 March
+| Task | Type | Time Taken |
+| :-------- | :-----:  | -----: |
+| Attended the group meeting about the requirements | Meeting | 120 min |
+| Organized a meeting with Kutay Altintas and asked the elicitation questions | Meeting | 70 min |
+| Attended the group meeting after elicitation to discuss the answers with the group | Meeting | 60 min |
+| Identified user requirements and documented them | Documentation | 200 min | 
+| Reviewed other requirements and scenarios and discussed with other teams | 60 min |
+
 
