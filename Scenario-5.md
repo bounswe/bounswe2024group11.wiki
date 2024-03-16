@@ -17,14 +17,9 @@ Jeff Albertson (also known as Comic Book Guy in Simpsons), is the owner of a com
 
 ## Scenario ## 
 
-- After reading a comic book, he is disgraced by the major plot hole in the book and he quickly scrambles a criticism to share on the platform.
-- After posting it, he sees there are many typos in the post because he wrote it hastily. So he edits the post to fix typos.
-- Many people comment under his post saying that they liked the post and he is simply wrong. This made Jeff angry and he started to write comments on other people's posts which also indicates that their taste is bland and they should not post anything anymore. 
-- His actions lead to garner much hatred toward him. Being unable to handle the hatred he deletes his post.
+- After reading a comic book, he quickly posts a criticism on the platform.
+- After posting it, he sees there are many typos in the post. So he edits the post to fix typos.
+- Then he writes comments on the other users post.
+- After a while, he changes his mind about his previous post so he deletes it.  
 
 ## Acceptance Criteria ##  
-
-- 1.1.2.1 Registered users shall be able to create posts.
-- 1.1.2.3 Registered users shall be able to comment on a post.
-- 1.1.2.5 Registered users shall be able to edit their posts.
-- 1.1.2.6 Registered users shall be able to delete their posts.
