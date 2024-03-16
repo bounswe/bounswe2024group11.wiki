@@ -4,9 +4,9 @@
 * Registered user: A user who is registered and uses the application or website as logged in.
 * Username: A unique string that identifies the registered user.
 * Password: A string that is used by the user to authenticate the system.
-* Post:
-* Follow:
-* Following list:
+* Account: An instance associated with the user when a user registers to the system.
+* Post: 
+* Follow: A user-to-user interaction 
 ## 1. Functional Requirements
 
 ### 1.1 User Requirements
@@ -63,17 +63,24 @@
 <details>
   <summary> 1.1.3 User Interaction Requirements </summary>
 
-* 1.1.3.1 Registered users shall be able to follow other registered users.
-  * 1.1.4.2.1 Users shall be able to see the followers of a registered user.
-  * 1.1.4.2.2 Users shall be able to see how many people follow a registered user.
-  * 1.1.4.2.3 Users shall be able to see the people whom a registered user follows.
-  * 1.1.4.2.4 Users shall be able to see how many people a registered user follows.
+* 1.1.3.1 User-to-User Interactions
+  * 1.1.3.1.1 Registered users shall be able to follow other registered users.
+    * 1.1.3.2.1.1 Users shall be able to see the followers of a registered user.
+    * 1.1.3.2.1.2 Users shall be able to see how many people follow a registered user.
+    * 1.1.3.2.1.3 Users shall be able to see the people whom a registered user follows.
+    * 1.1.3.2.1.4 Users shall be able to see how many people a registered user follows.
 
-* 1.1.3.2 Registered users shall be able to mute other registered users.
-  * 1.1.3.2.1 Registered users should not be able to see muted users' posts in search results.
+  * 1.1.3.1.2 Registered users shall be able to mute other registered users.
+    * 1.1.3.1.2.1 Registered users should not be able to see muted users' posts in search results.
 
-* 1.1.3.3 Registered users shall be able to block other registered users.
-  * 1.1.3.3.1 Registered users who have been blocked by another user should not be able to see the posts whose author is the blocker.
+  * 1.1.3.1.3 Registered users shall be able to block other registered users.
+    * 1.1.3.1.3.1 Registered users who have been blocked by another user should not be able to see the posts whose author is the blocker.
+
+  * 1.1.3.1.4 Registered users shall be able to unfollow a followed registered user.
+
+* 1.1.3.2 User-to-System Interactions
+  * 1.1.3.2.1 Users shall be able to search in the posts.
+    * 1.1.3.2.1.1 Users shall be able to sort the results by most liked or most recent.
 
 </details>
 
