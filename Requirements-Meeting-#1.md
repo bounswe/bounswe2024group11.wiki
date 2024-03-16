@@ -6,7 +6,7 @@
 
 | 📆 Date       | 📍 Location    | ⏰ Time  | ⌛ Duration  |
 |---------------|----------------|----------|-------------|
-| Mar 16, 2024  | Discord    | 15:30    | 60 minutes  |
+| Mar 16, 2024  | Discord    | 16:00    | 30 minutes  |
 
 ## 🧑🏼‍💻 Participants
 
