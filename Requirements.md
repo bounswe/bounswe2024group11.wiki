@@ -1,12 +1,16 @@
 ## Glossary
-* User: A person who uses the application or website. Can be registered or not registered.
-* Guest user: A user who uses the application or website without logging in to the system.
-* Registered user: A user who is registered and uses the application or website as logged in.
-* Username: A unique string that identifies the registered user.
-* Password: A string that is used by the user to authenticate the system.
-* Account: An instance associated with the user when a user registers to the system.
-* Post: 
-* Follow: A user-to-user interaction 
+
+* __User:__ A person who uses the application or website. Can be registered or not registered.
+* __Guest user:__ A user who uses the application or website without logging in to the system.
+* __Registered user:__ A user who is registered and uses the application or website as logged in.
+* __Username:__ A unique string that identifies the registered user.
+* __Password:__ A string that is used by the user to authenticate the system.
+* __Account:__ An instance associated with the user when a user registers to the system.
+* __Post:__ An instance that has a title, a text, an image (optionally), a publication and an edit date and an author. 
+* __Author:__ A registered user and the writer of a post. The author can disassociate himself from his post. (bu aşağıdan kaldırılmış?)
+* __Profile:__ The page where a registered user's username, biography, photo, registration date is presented.
+
+* __Follow:__ A user-to-user interaction  
 ## 1. Functional Requirements
 
 ### 1.1 User Requirements
