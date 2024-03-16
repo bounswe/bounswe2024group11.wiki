@@ -143,8 +143,10 @@ TensorFlow is an end-to-end open source platform for machine learning. It has a 
 TensorFlow provides stable Python and C++ APIs, as well as a non-guaranteed backward compatible API for other languages.
 
 ### Comments
-* Tensorflow repo has very descriptive and helpful labels for its issues and PRs.
-* It also has guidelines and how to install procedures.
+* Tensorflow repo has very descriptive and easy to understand labels for its issues and PRs, which helps you to easily find what you are looking for.
+* Tensorflow also has guidelines that is very straightforward and helpful that teaches how to install procedures.
+* It has also contribution guidelines If you want to contribute to TensorFlow, which makes a reliable and consistent process.
+* It has no wiki, which may be a negative aspect but at least it has some necessary information that we may need in the readme part.
 * This repo also shares resources and courses to learn how to use tensorflow properly. Having plenty of resources makes it easy to learn.
 
 > Arda Vural
