@@ -133,7 +133,7 @@
   <summary>2.1.1 Response Time</summary>
 
  * 2.1.1.1 The system should have a maximum amount of time for the operations. 
-   * 2.1.1.1.2 The system should load and render completely in the user's browser in at most 3 seconds.
+   * 2.1.1.1.2 The system should respond in at most 3 seconds.
    * 2.1.1.1.3 The system should search queries in at most 5 seconds.
 
 </details>
@@ -145,63 +145,77 @@
 
 </details>
 
-### 2.3 Reliability Requirements
+### 2.2 Reliability Requirements
 
 <details>
-  <summary>2.3.1 Availability</summary>
+  <summary>2.2.1 Availability</summary>
 
- * 2.3.1.1 The system should have a specified level of availability, including uptime targets and acceptable downtime for maintenance and upgrades.
+ * 2.2.1.1 The system should have a specified level of availability, including uptime targets and acceptable downtime for maintenance and upgrades.
 
 </details>
 
 <details>
-  <summary>2.3.2 Disaster Recovery</summary>
+  <summary>2.2.2 Disaster Recovery</summary>
 
- * 2.3.2.1 The system should have a plan for recovering the system and data in the event of catastrophic failures, including backup and restore procedures, failover mechanisms, and data replication strategies.
+ * 2.2.2.1 The system should have a plan for recovering the system and data in the event of catastrophic failures, including backup and restore procedures, failover mechanisms, and data replication strategies.
 </details>
 
-### 2.4 Security Requirements
+### 2.3 Security Requirements
 
 <details>
-  <summary>2.4.1 Authentication</summary>
+  <summary>2.3.1 Authentication</summary>
 
- * 2.4.1.1 The system should implement secure authentication mechanisms, such as password-based authentication.
-
-</details>
-
-<details>
-  <summary>2.4.2 Authorization</summary>
-
- * 2.4.2.1 The system should have control policies and permissions to restrict users' actions and data access based on their roles, privileges, and responsibilities.
+ * 2.3.1.1 The system should implement password-based authentication.
 
 </details>
 
 <details>
-  <summary>2.4.3 Secure Communications</summary>
+  <summary>2.3.2 Authorization</summary>
 
- * 2.4.3.1 The system should have secured communication channels between system components, including HTTPS for web communications, SSH for secure shell access, and VPN for remote access.(bu maddeyi çıkarabiliriz çok gerekli olduğundan emin değilim)
+ * 2.3.2.1 The system should have control policies and permissions to restrict users' actions and data access based on their roles, privileges, and responsibilities.
+
+</details>
+
+<details>
+  <summary>2.3.3 Secure Communications</summary>
+
+ * 2.3.3.1 The system should be encyrpted and secured by HTTPS protocol.
 
 </details>
 
 
 <details>
-  <summary>2.4.4 User Privacy</summary>
+  <summary>2.3.4 User Privacy</summary>
 
- * 2.4.4.1 The system should protect user privacy and personal data, including compliance with data protection regulations such as GDPR, HIPAA, or CCPA.
+ * 2.3.4.1 The system should have terms of use and privacy policy.
 </details>
 
-### 2.5 Compatibility Requirements
+### 2.4 Compatibility Requirements
 
 <details>
-  <summary>2.5.1 Browser Compatibility</summary>
+  <summary>2.4.1 Browser Compatibility</summary>
 
- * 2.5.1.1 The system should support Chrome version 124.0.6356.6 or later.
+ * 2.4.1.1 The system should support Chrome version 124.0.6356.6 or later.
 </details>
 
 <details>
-  <summary>2.5.2 Mobile Compatibility</summary>
+  <summary>2.4.2 Mobile Compatibility</summary>
 
- * 2.5.3.2 The system should support Android version 14 or later. 
+ * 2.4.2.1 The system should support Android version 14 or later. 
+</details>
+
+### 2.5 General Constraints
+
+<details>
+  <summary>2.5.1 Photo Size Constraint</summary>
+
+ * 2.5.1.1 The system should allow photos that has at most 1 mb size.
+</details>
+
+<details>
+  <summary>2.5.2 Character Length Constraint</summary>
+
+ * 2.5.2.1 The system should allow posts that has maximum character length of 1000.  
 </details>
 
 
