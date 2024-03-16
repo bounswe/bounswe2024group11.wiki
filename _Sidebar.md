@@ -11,7 +11,7 @@
 
 ## ⏳ Status
 
-Metawork 👽
+💎 Requirements + Project Planning
 
 ## 🧑🏼‍💻 Contributors
 
