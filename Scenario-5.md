@@ -1,29 +1,30 @@
 ## Persona and Story ## 
 
-![image](https://github.com/bounswe/bounswe2024group11/assets/128148248/3395f09a-3ab7-4580-bf6f-d378205e1c56)
+![image](https://github.com/bounswe/bounswe2024group11/assets/95296467/1893f96d-a13b-4240-85a8-2bd92b2a2082)
 
-
-Jane Geller is a 26-year-old musician. She plays piano for an orchestra and she is very talented. Also, she is a keen chess player from a young age and had a lot of chances to play in some tournaments. However, most of her friends are musicians who are not interested in chess. Jane wants to meet some other people not just to play chess but also to expand her social circle. To achieve this, she wants to learn when and where the most recent chess events take place. She generally meets people using the chess platform by following them. Then she meets some of her followers face to face.
+Jeff Albertson (also known as Comic Book Guy in Simpsons), is the owner of a comic book store and he is a stereotypical middle-aged comic book collector. He is renowned for his distinctive accent, disagreeable personality, and his catchphrase, "Worst [-] ever!". He holds a master's degree in folklore and mythology. He translated The Lord of the Rings into Klingon as part of his thesis. Moreover, he has a degree in chemical engineering, has an IQ of 170, and is a member of a high-IQ society. He is very overweight and has long hair, which he always keeps tied in a ponytail. He has many criticisms about most of the comics. Some view his criticisms as trivial because he obsesses about minuscule details but he believes that those people are not smart enough to understand the complexities and details of comics. Jeff needs a space to vent his opinions so this platform is the perfect place for him. Despite being a genius, he sometimes makes mistakes in his posts. He wants to edit those mistakes before anyone sees them. This mistake can be small as a typo. If the mistake is huge and no editing can salvage the post, he has to delete the post.  
 
 ## Goals ## 
 
-- She wants to follow new people to meet them.
-- She wants to search, see, and save the posts about the most recent chess events
+- He wants to share his criticism about comics through his posts.
+- He wants to edit anything wrong in his posts.
+- He wants to delete his post if it contains too many mistakes.
+- He wants to comment on other posts to share his opinion.
 
 ## Pre-conditions ## 
 
-- Jane has registered on the platform and she is logged in.
+- Jeff has registered on the platform and he is logged in.
 
 ## Scenario ## 
 
-- After playing piano at a concert, she came back home to relieve the stress of the work by spending some time reading posts about chess.
-- While reading those posts, she found an interesting post and followed the writer. Then the writer followed back her.
-- After a while, she saw a post about a new tournament and saved it. Also, she invited the guy she recently followed to meet and have a fun time together.
+- After reading a comic book, he is disgraced by the major plot hole in the book and he quickly scrambles a criticism to share on the platform.
+- After posting it, he sees there are many typos in the post because he wrote it hastily. So he edits the post to fix typos.
+- Many people comment under his post saying that they liked the post and he is simply wrong. This made Jeff angry and he started to write comments on other people's posts which also indicates that their taste is bland and they should not post anything anymore. 
+- His actions lead to garner much hatred toward him. Being unable to handle the hatred he deletes his post.
 
 ## Acceptance Criteria ##  
 
-- 1.1.2.1 Registered users shall be able to do anything a guest can do except 1.1.1.1
-- 1.1.2.2 Registered users shall be able to log in to the system by providing their username and password.
-- 1.1.2.6 Registered users shall be able to bookmark a post.
-- 1.1.2.8 Registered users shall be able to follow another registered user.
-- 1.1.2.9 Registered users shall be able to see a following list that consists of those they follow.
+- 1.1.2.1 Registered users shall be able to create posts.
+- 1.1.2.3 Registered users shall be able to comment on a post.
+- 1.1.2.5 Registered users shall be able to edit their posts.
+- 1.1.2.6 Registered users shall be able to delete their posts.
