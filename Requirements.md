@@ -143,8 +143,8 @@ a like counter, a list of people that liked the post.
 <details>
   <summary>2.1.2 Resource Utilization</summary>
 
- * 2.1.2.1 The system should have a threshold level for CPU Utilization, ensuring that CPU resources are efficiently utilized.
- * 2.1.2.2 The system should have a threshold level for memory Utilization, ensuring that memory resources are efficiently utilized.
+ * 2.1.2.1 The system should use at most 30% of CPU for CPU Utilization, ensuring that CPU resources are efficiently utilized.
+ * 2.1.2.2 The system should use at most 30% of memory for memory Utilization, ensuring that memory resources are efficiently utilized.
 
 </details>
 
