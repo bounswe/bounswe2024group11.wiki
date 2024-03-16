@@ -27,7 +27,7 @@ Kaito Tanaka is 33 years old manga artist. He began drawing his own manga as soo
 
 - Then the artist answers his comment. This answer inspires him for the first part of his manga.
 
-- After working on the first part, he creates a post about the characters and first chapter of his new manga and posts it. 
+- After working on the first part, he creates a post about the characters and the first chapter of his new manga and posts it. 
 
 - To encourage other manga artists, he likes their posts back.
 
