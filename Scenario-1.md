@@ -24,7 +24,7 @@ Emily Brown reads comics regularly, she has a hectic job schedule, and her mailb
 
 - After browsing the search results, she finally found a post of her friend's.
 
-- Then Emily wonders who else liked the post and sees also one of her colleagues using this app.
+- Then Emily wonders who else liked the post and sees also one of her liked the post.
 
 - After spending some time on the app, she is satisfied and she registers to the platform providing a password, a username, and an email.
 
