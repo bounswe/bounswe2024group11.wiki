@@ -11,11 +11,11 @@
 
 ### 1.1 User Requirements
 <details>
-  <summary>1.1.1 Authentication Requirements</summary>
+  <summary>1.1.1 Account Requirements</summary>
 
 * 1.1.1.1 Users shall be able to register the system.
   * 1.1.1.1.1 Users shall provide a unique username, email, and password for registration. 
-  * 1.1.1.1.2 Users should be able to provide additional personal information mentioned in 1.1.3.1.1. (should this be in authentication?)
+  * 1.1.1.1.2 Users should be able to provide additional personal information for their profile mentioned in 1.1.1.6. (should this be in authentication?)
 
 * 1.1.1.2 Registered users shall be able to log in to the system.
   * 1.1.1.2.1 Registered users shall provide their username and password for authentication.
@@ -25,6 +25,11 @@
 * 1.1.1.4 Registered users shall be able to delete their accounts.
 
 * 1.1.1.5 Registered users shall be able to log out from the system.
+
+* 1.1.1.6 Registered users shall have a profile page.
+  * 1.1.1.6.1 Registered users shall be able to edit their profile.
+  * 1.1.1.6.2 Registered users shall be able to put up a profile picture.
+  * 1.1.1.6.3 Registered users shall be able to put up a biography.
 </details>
 
 <details>
@@ -55,24 +60,30 @@
   * 1.1.2.6.1 Users should not be able to see a deleted post.
 </details>
 
+<details>
+  <summary> 1.1.3 User Interaction Requirements </summary>
 
+* 1.1.3.1 Registered users shall be able to follow other registered users.
+  * 1.1.4.2.1 Users shall be able to see the followers of a registered user.
+  * 1.1.4.2.2 Users shall be able to see how many people follow a registered user.
+  * 1.1.4.2.3 Users shall be able to see the people whom a registered user follows.
+  * 1.1.4.2.4 Users shall be able to see how many people a registered user follows.
+
+* 1.1.3.2 Registered users shall be able to mute other registered users.
+  * 1.1.3.2.1 Registered users should not be able to see muted users' posts in search results.
+
+* 1.1.3.3 Registered users shall be able to block other registered users.
+  * 1.1.3.3.1 Registered users who have been blocked by another user should not be able to see the posts whose author is the blocker.
+
+</details>
 
 <details>
-  <summary>1.1.3 Profile Requirements</summary>
+  <summary>1.1.4 Profile Requirements</summary>
 
-* 1.1.3.1 Registered users shall have a profile page.
-  * 1.1.3.1.1 Registered users shall be able to edit their profile.
-    * 1.1.3.1.1.1 Registered users shall be able to put up a profile picture.
-    * 1.1.3.1.1.2 Registered users shall be able to put up a biography.
 
-* 1.1.3.1.2 The profile page shall show the followers and followings of the profile owner.
-  * 1.1.3.1.2.1 Users shall be able to see the followers of the profile owner.
-  * 1.1.3.1.2.2 Users shall be able to see how many people follow the profile owner.
-  * 1.1.3.1.2.3 Users shall be able to see the people whom the profile owner follows.
-  * 1.1.3.1.2.4 Users shall be able to see how many people the profile owner follows.
-   
-* 1.1.3.2 Users shall be able to see a profile page.
-  * 1.1.3.2.1 Users shall be able to see the information about the profile owner.
+
+* 1.1.4.2 The profile page shall show the followers and followings of the profile owner.
+
 
 </details>
 
