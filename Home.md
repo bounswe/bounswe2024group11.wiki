@@ -42,6 +42,7 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 ## 📚 Resources
 
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
+- [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
 - [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 
 ## 🔎 Research
