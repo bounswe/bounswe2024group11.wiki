@@ -1,32 +1,36 @@
 ## Persona and Story ## 
 
-![image](https://github.com/bounswe/bounswe2024group11/assets/128148248/6bf4eb9b-b655-45bc-bf87-b690cab86737)
+![image](https://github.com/bounswe/bounswe2024group11/assets/128148248/04bf6633-1efb-4c0e-9290-2b7952807713)
 
-Magnus Carlsen is 33 years old. He is a Norwegian chess grandmaster. He is a five-time World Chess Champion, the reigning five-time World Rapid Chess Champion, the reigning seven-time World Blitz Chess Champion, and the reigning Chess World Cup Champion. He had an arduous journey to being World Chess Champion and he knows the hardships that new chess players face. So, he wants to encourage beginners in their journey to mastery by liking and commenting on their posts. Furthermore, he wants to share his insights and his most recent achievements. He is just registered to be a member of this great platform.
+
+Kaito Tanaka is 33 years old manga artist. He began drawing his own manga as soon as he could hold a pencil, and his talent quickly became apparent. After some time, however, he struggles to find new ideas for his next manga. By connecting with fellow artists, he tries to expand his view and brainstorm about the stories. Also, he wants to share his work with a wider audience. He desires to get recognition for his talents both as an artist and as a storyteller, and hopes that by attracting more readers he can earn a living from his art. Having passed through similar hardships in his artistic journey, he is keen to encourage new manga artists by liking and commenting on their posts.
 
 ## Goals ## 
 
-- Magnus wants to share his insight and latest achievements through his posts.
+- Kaito wants to share his insight and latest achievements through his posts.
 
-- He wants to like and comment on the other users' posts.
+- Kaito wants to like and comment on the other users' posts.
+
+- Kaito wants to follow other users.
 
 ## Pre-conditions ## 
 
-- Magnus has registered on the platform and is yet to log in.
+- Kaito has registered on the platform and logged in.
 
 ## Scenario ## 
 
-- Magnus just won the latest tournament and he is eager to share his victory. He logs in using his password and username.
+- Kaito just started his new manga and he wants to get insight into some creative content. He follows a new artist and observes his latest story.
 
-- He creates a post about how he won the tournament and shares it. Many people like his post.
+- He sees a post of this artist and likes it and makes a comment. Then the artist answers his comment. This answer inspires him for the first part of his manga.
 
-- To encourage other chess players, he likes their posts back and makes comments on them to give advice. 
+- After working on the first part, he creates a post about the characters and first chapter of his new manga and shares it. Many people like his post.
+
+- To encourage other manga artists, he likes their posts back and makes comments on them to give advice. 
 
 ## Acceptance Criteria ##  
 
-- 1.1.2.1 Registered users shall be able to do anything a guest can do except 1.1.1.1
-- 1.1.2.2 Registered users shall be able to log in to the system by providing their username and password.
-- 1.1.2.4 Registered users shall be able to write a text document.
-- 1.1.2.5 Registered users shall be able to submit a text document to the system.
-- 1.1.2.7 Registered users shall be able to like a post
-- **1.1.2.11 Registered users shall be able to make comments on the posts.**
+- 1.1.1.1 Users shall be able to register the system.
+- 1.1.2.1 Registered users shall be able to create posts.
+- 1.1.2.2 Registered users shall be able to like a post.
+- 1.1.2.3 Registered users shall be able to comment on a post.
+- 1.1.3.1.2 The profile page shall show the followers and followings of the profile owner.
