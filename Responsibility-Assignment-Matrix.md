@@ -16,3 +16,6 @@ This page contains our Responsibility Assignment Matrix with five different role
 |------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Initials | AV | CŞ | EK | HKŞ | MEA | MEÇ | MEÜ  | OOK | ÜCE | YKA | 
 | Create RAM table | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥  | ⬜ | ⬜ | ⬜ | 
+| Define system requirements | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 🟥  | ⬜ | ⬜ | ⬜ | 
+| Define user requirements | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 🟩  | ⬜ | ⬜ | ⬜ | 
+| Define nonfunctional requirements | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 🟩  | ⬜ | ⬜ | 🟥 | 
