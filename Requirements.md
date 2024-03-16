@@ -129,8 +129,8 @@
   <summary>2.1.1 Response Time</summary>
 
  * 2.1.1.1 The system should have a maximum amount of time for the operations. 
-   * 2.1.1.1.2 The system should have a maximum amount of time to load and render completely in the user's browser.
-   * 2.1.1.1.3 The system should have a maximum amount of time for searching queries.
+   * 2.1.1.1.2 The system should load and render completely in the user's browser in at most 3 seconds.
+   * 2.1.1.1.3 The system should search queries in at most 5 seconds.
 
 </details>
 <details>
@@ -138,23 +138,6 @@
 
  * 2.1.2.1 The system should have a threshold level for CPU Utilization, ensuring that CPU resources are efficiently utilized.
  * 2.1.2.2 The system should have a threshold level for memory Utilization, ensuring that memory resources are efficiently utilized.
-
-</details>
-
-### 2.2 Scalability Requirements
-
-  
-<details>
-  <summary>2.2.1 Horizontal Scalability</summary>
-
- * 2.2.1.1 The system should scale out by adding additional servers, instances, or nodes to accommodate increasing user loads while maintaining performance.
-
-</details>
-
-<details>
-  <summary>2.2.2 Vertical Scalability</summary>
-
- * 2.2.2.1 The system should allow individual components or resources to be upgraded or enhanced as needed to accommodate growing demands.
 
 </details>
 
@@ -184,7 +167,7 @@
 <details>
   <summary>2.4.1 Authentication</summary>
 
- * 2.4.1.1 The system should implement secure authentication mechanisms, such as password-based authentication, multi-factor authentication (MFA), or single sign-on (SSO), to verify the identities of users accessing the system.
+ * 2.4.1.1 The system should implement secure authentication mechanisms, such as password-based authentication.
 
 </details>
 
@@ -212,62 +195,15 @@
 ### 2.5 Compatibility Requirements
 
 <details>
-  <summary>2.5.1 Platform Compatibility</summary>
+  <summary>2.5.1 Browser Compatibility</summary>
 
- * 2.5.1.1 The system should have compatibility with various operating systems. 
+ * 2.5.1.1 The system should support Chrome version 124.0.6356.6 or later.
 </details>
 
 <details>
-  <summary>2.5.2 Browser Compatibility</summary>
+  <summary>2.5.2 Mobile Compatibility</summary>
 
- * 2.5.2.1 The system should have compatibility with multiple web browsers. 
-</details>
-
-<details>
-  <summary>2.5.3 Mobile Compatibility</summary>
-
- * 2.5.3.1 The system should have compatibility with different mobile devices. 
-</details>
-
-
-
-
-### 2.6 Documentation Requirements (bu bölüm çıkarılabilir)
-
-<details>
-  <summary>2.6.1 User Documentation</summary>
-
- * 2.6.1.1 The system should have a user manual that shows how to use the system effectively.
-   * 2.6.1.1.1 User manual should have instructions.
-   * 2.6.1.1.2 User manual should have screenshots.
-   * 2.6.1.1.3 User manual should have examples.
-</details>
-
-<details>
-  <summary>2.6.2 Technical Documentation</summary>
-
- * 2.6.2.1 The system should have a technical manual that explains its architecture.
-   * 2.6.2.1.1 Technical manual should have design decisions.
-   * 2.6.2.1.2 Technical manual should have components.
-   * 2.6.2.1.3 Technical manual should have dependencies.
-</details>
-
-<details>
-  <summary>2.6.3 Maintenance Documentation</summary>
-
- * 2.6.3.1 The system should have a maintenance manual to guide developers.
-   * 2.6.3.1.1 The maintenance manual should have maintenance procedures.
-   * 2.6.3.1.2 The maintenance manual should have support contact information.
-</details>
-
-<details>
-  <summary>2.6.4 Release Notes</summary>
-
- * 2.6.4.1 The system should have release notes to guide users.
-   * 2.6.4.1.1 Release notes should have new features.
-   * 2.6.4.1.2 Release notes should have bug fixes.
-   * 2.6.4.1.3 Release notes should have version numbers.
-   * 2.6.4.1.4 Release notes should have release dates.
+ * 2.5.3.2 The system should support Android version 14 or later. 
 </details>
 
 
