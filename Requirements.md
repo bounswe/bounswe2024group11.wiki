@@ -1,5 +1,5 @@
 ## Glossary
-<!--- change creator and writer to author --->
+<!--- at the end, alphabetically sort --->
 * __User:__ A person who uses the application or website. Can be registered or unregistered.
 * __Guest user:__ A user who uses the application or website without logging in to the system.
 * __Registered user:__ A user who is registered and uses the application or website as logged in.
@@ -14,7 +14,6 @@ a like counter, a list of people that liked the post.
 * __Block:__ When a registered user blocks another registered user, blocked user will no longer see posts of the blocker.
 * __Feed:__ A list of posts that is presented to a user.
 
-* __Follow:__ A user-to-user interaction  
 ## 1. Functional Requirements
 
 ### 1.1 User Requirements
