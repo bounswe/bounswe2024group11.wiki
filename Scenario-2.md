@@ -22,7 +22,7 @@ Jack Green is a retired teacher and he is 65 years old. To him, the most importa
 
 - Jack logs in to his account providing his username and password.
 
-- He searches new comics to show his grandson.
+- He searches for new comics to show his grandson.
 
 - After that, he found some comics. He saved them to print them later.
 
