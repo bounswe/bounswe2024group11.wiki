@@ -120,6 +120,16 @@
   
 </details>
 
+<details>
+  <summary>1.2.6 Web and Mobile API</summary>
+
+  * 1.2.6.1 The system shall provide an API that will be used by Web clients. 
+  * 1.2.6.2 The system shall provide an API that will be used by Mobile clients.  
+  
+</details>
+
+
+
 ## 2. Non-functional Requirements
 <!--- we can ask for further info about how to decide limitations (i.e. Is this okay?: The system shall return the search result under 1 sec --->
 ### 2.1 Performance Requirements
