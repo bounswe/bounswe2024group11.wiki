@@ -29,10 +29,10 @@
 
 | Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
-| Participated in the group meeting.| Meeting| 2 hours |
-| Participated a discussion on the task with M.Emin Arayıcı | Meeting| 1 hour |
-| Researched Wikidata API from different sources | 3 hours |
-| Documented Wikidata API and added some tutorials, sources to look at later with M.Emin Arayıcı |
+| Participated in the group meeting.| Meeting | 2 hours |
+| Participated a discussion on the task with M.Emin Arayıcı | Meeting | 1 hour |
+| Researched Wikidata API from different sources | Research | 3 hours | 
+| Documented Wikidata API and added some tutorials, sources to look at later with M.Emin Arayıcı | Documentation | 30 mins |
 
 
 
