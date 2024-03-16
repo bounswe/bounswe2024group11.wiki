@@ -28,13 +28,7 @@ Emily Brown reads comics regularly, she has a hectic job schedule, and her mailb
 
 - After spending some time on the app, she is satisfied and she registers to the platform providing a password, a username, and an email.
 
-- She sees that she can easily delete her account if she wants. Since she is content with this platform, she doesn't delete her account.
+- She sees that she can easily delete her account if she wants.
 
 ## Acceptance Criteria ##  
-- 1.1.1.1 Users shall be able to register the system.
-- 1.1.1.2 Registered users shall be able to log in to the system.
-- 1.1.1.4 Registered users shall be able to delete their accounts.
-- 1.1.2.2.2 Users shall be able to see who liked the post.
-- 1.1.1.2 Guests shall be able to search for posts.
-- 1.1.1.3 Guests shall be able to browse the results after searching.
-- 1.1.1.4 Guests shall be able to see the writer of a post.
+
