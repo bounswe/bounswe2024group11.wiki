@@ -43,6 +43,7 @@ Metawork 👽
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
 - [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 - [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
+- [Questions for Requirement Elicitation](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation)
 - Scenarios
      - [Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1)
      - [Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2)
