@@ -13,12 +13,9 @@
 <details>
   <summary>1.1.1 Account Requirements</summary>
 
-* 1.1.1.1 Users shall be able to register the system.
-  * 1.1.1.1.1 Users shall provide a unique username, email, and password for registration. 
-  * 1.1.1.1.2 Users should be able to provide additional personal information for their profile mentioned in 1.1.1.6. (should this be in authentication?)
+* 1.1.1.1 Users shall be able to register the system by providing username, email, and password.
 
-* 1.1.1.2 Registered users shall be able to log in to the system.
-  * 1.1.1.2.1 Registered users shall provide their username and password for authentication.
+* 1.1.1.2 Registered users shall be able to log in to the system by providing username and password.
 
 * 1.1.1.3 Registered users shall be able to reset their passwords.
 
@@ -38,8 +35,7 @@
 * 1.1.2.1 Registered users shall be able to create posts.
   * 1.1.2.1.1 The post creator shall provide a title and text to create the post.
   * 1.1.2.1.2 The post creator should be able to provide an image for the post.
-  * 1.1.2.1.3 Users shall be able to see the post.
-  * 1.1.2.1.4 Users shall be able to see the creator of the post.
+  * 1.1.2.1.3 Users shall be able to see the creator of the post.
 
 * 1.1.2.2 Registered users shall be able to like a post.
   * 1.1.2.2.1 Users shall be able to see how many people have liked the post.
@@ -80,7 +76,8 @@
 
 * 1.1.3.2 User-to-System Interactions
   * 1.1.3.2.1 Users shall be able to search in the posts.
-    * 1.1.3.2.1.1 Users shall be able to sort the results by most liked or most recent.
+    * 1.1.3.2.1.1 Users should be able to sort the results by most liked or most recent.
+    * 1.1.3.2.1.2 Users should be able to filter the results according to the posts' writers and date of posting.
 
 </details>
 
@@ -90,10 +87,7 @@
   <summary>1.2.1 Searching and Browsing Requirements</summary>
 
   * 1.2.1.1 The system shall implement semantic searching.
-  * 1.2.1.2 The system should implement basic searching. (is this required?)
-  * 1.2.1.3 The system shall provide browsing as a result of a search.
-  * 1.2.1.4 The system should allow users to sort the results by most liked or most recent.
-  * 1.2.1.5 The system should allow users to filter the results according to the posts' writers and date of posting.
+  * 1.2.1.2 The system shall return posts as a result of a search.
 
 </details>
 <details>
