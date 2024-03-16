@@ -31,7 +31,7 @@ yunuskaganaydin@gmail.com
 - arda.vural@std.bogazici.edu.tr
 - ceyda.sen@std.bogazici.edu.tr
 - muhammed.arayici@std.bogazici.edu.tr
-- muhammed.ciftci@std.bogazici.edu.tr
+- muhammet.ciftci@std.bogazici.edu.tr
 - ozan.karakaya@std.bogazici.edu.tr
 - hasan.seker@std.bogazici.edu.tr
 - mucahit.unlu@std.bogazici.edu.tr
