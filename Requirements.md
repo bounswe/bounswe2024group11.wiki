@@ -120,15 +120,15 @@ a like counter, a list of people that liked the post.
 <details>
   <summary>1.2.6 Web and Mobile API</summary>
 
-  * 1.2.6.1 The system shall provide an API that will be used by Web clients. 
-  * 1.2.6.2 The system shall provide an API that will be used by Mobile clients.  
+  * 1.2.6.1 The system shall provide an API that Web clients will consume. 
+  * 1.2.6.2 The system shall provide an API that Mobile clients will consume.  
   
 </details>
 
 
 
 ## 2. Non-functional Requirements
-<!--- we can ask for further info about how to decide limitations (i.e. Is this okay?: The system shall return the search result under 1 sec --->
+<!--- We can ask for further info about how to decide limitations (i.e. Is this okay?: The system shall return the search result under 1 sec --->
 ### 2.1 Performance Requirements
   
   
@@ -182,7 +182,7 @@ a like counter, a list of people that liked the post.
 <details>
   <summary>2.3.3 Secure Communications</summary>
 
- * 2.3.3.1 The system should be encyrpted and secured by HTTPS protocol.
+ * 2.3.3.1 The system should be encrypted and secured by HTTPS protocol.
 
 </details>
 
@@ -190,7 +190,7 @@ a like counter, a list of people that liked the post.
 <details>
   <summary>2.3.4 User Privacy</summary>
 
- * 2.3.4.1 The users should accept terms of use and privacy policy upon registration.
+ * 2.3.4.1 The users should accept the terms of use and privacy policy upon registration.
 </details>
 
 ### 2.4 Compatibility Requirements
@@ -212,13 +212,13 @@ a like counter, a list of people that liked the post.
 <details>
   <summary>2.5.1 Photo Size Constraint</summary>
 
- * 2.5.1.1 The system should allow photos that has at most 1 mb size.
+ * 2.5.1.1 The system should allow photos of a maximum size of 1MB.
 </details>
 
 <details>
   <summary>2.5.2 Character Length Constraint</summary>
 
- * 2.5.2.1 The system should allow posts that has maximum character length of 1000.  
+ * 2.5.2.1 The system should accommodate posts up to 1000 characters in length.  
 </details>
 
 
