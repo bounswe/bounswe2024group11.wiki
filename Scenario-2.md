@@ -22,16 +22,10 @@ Jack Green is a retired teacher and he is 65 years old. To him, the most importa
 
 - Jack logs in to his account providing his username and password.
 
-- He finds new comics to show his grandson but he is not sure if his grandson will like them. He uses semantic search to get more information about them.
+- He searches new comics to show his grandson.
 
-- After that, he decided his grandson may like those comics so he saved them to print them later.
+- After that, he found some comics. He saved them to print them later.
 
-- When he finds enough comics, he gets those comics printed. He logs out when he is done because this computer is not his personal computer.
+- When he finds enough comics, he logs out when he is done.
 
 ## Acceptance Criteria ##  
-
-- 1.1.2.1 Registered users shall be able to do anything a guest can do except 1.1.1.1
-- 1.1.2.2 Registered users shall be able to log in to the system by providing their username and password.
-- 1.1.2.3 Registered users shall be able to log out from the system.
-- 1.2.1.1 The system shall implement semantic searching.
-- 1.2.1.3 The system shall provide browsing as a result of a search.
