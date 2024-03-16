@@ -21,7 +21,7 @@ meminciftci41@gmail.com,
 ozank018@gmail.com,
 sekerhasan164@gmail.com,
 unlumucaht@gmail.com,
-yunuskaganaydin@gmail.com,
+yunuskaganaydin@gmail.com
 ```
 
 ## Bogazici Mails
