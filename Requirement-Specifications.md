@@ -15,7 +15,7 @@
 
 * 1.1.1.1 Users shall be able to register the system.
   * 1.1.1.1.1 Users shall provide a unique username, email, and password for registration. 
-  * 1.1.1.1.2 Users should be able to provide additional personal information mentioned in 1.1.3.1.1.
+  * 1.1.1.1.2 Users should be able to provide additional personal information mentioned in 1.1.3.1.1. (should this be in authentication?)
 
 * 1.1.1.2 Registered users shall be able to log in to the system.
   * 1.1.1.2.1 Registered users shall provide their username and password for authentication.
@@ -93,6 +93,22 @@
   <summary>1.2.2 Feed Requirements</summary>
 
   * 1.2.2.1 The system should provide a feed for all users. (is feed required? since it is a browsing project)
+</details>
+
+<details>
+  <summary>1.2.3 Enhancing the User Experience</summary>
+  
+  * 1.2.3.1 The system shall utilize Wikidata API to provide information.
+</details>
+
+<details>
+  <summary>1.2.4 Authentication Requirements</summary>
+
+  * 1.2.4.1 The system shall store each user's username, email, and password information.
+  * 1.2.4.2 The system shall only allow a username that is not used before upon registration.
+  * 1.2.4.3 The system shall remove the user's information from the database when a user deletes his account. (?)
+  * 1.2.4.4 The system shall prevent unauthorized usage when a user logs out.
+  * 1.2.4.5 The system shall hash users' password information.
 </details>
 
 ## 2. Non-functional Requirements
