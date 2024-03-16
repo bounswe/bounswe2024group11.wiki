@@ -7,12 +7,12 @@
 * __Password:__ A string that is used by the user to authenticate the system.
 * __Account:__ An instance associated with the user when a user registers to the system.
 * __Post:__ An instance that has a title, a text, an image (optionally), a publication and an edit date, an author, a comment section, 
-a like counter, a list of people that liked the post. 
+like counter, a list of people that liked the post. 
 * __Author:__ A registered user and the creator of a post. The author can disassociate himself from his post. (bu aşağıdan kaldırılmış? koyunca buradan silelim)
-* __Profile:__ The page where a registered user's username, biography, profile picture, registration date, following list, follower list is presented.
-* __Mute:__ When a registered user mutes another registered user, he will no longer see posts of muted user.
-* __Block:__ When a registered user blocks another registered user, blocked user will no longer see posts of the blocker.
-* __Feed:__ A list of posts that is presented to a user.
+* __Profile:__ The page where a registered user's username, biography, profile picture, registration date, following list, and follower list are presented.
+* __Mute:__ When a registered user mutes another registered user, he will no longer see posts of the muted user.
+* __Block:__ When a registered user blocks another registered user, the blocked user will no longer see posts of the blocker.
+* __Feed:__ A list of posts presented to a user.
 
 ## 🧱 1. Functional Requirements
 
@@ -20,7 +20,7 @@ a like counter, a list of people that liked the post.
 <details>
   <summary>1.1.1 Account Requirements</summary>
 
-* 1.1.1.1 Users shall be able to register the system by providing username, email, and password.
+* 1.1.1.1 Users shall be able to register the system by providing a username, email, and password.
 
 * 1.1.1.2 Registered users shall be able to log in to the system by providing username and password.
 
