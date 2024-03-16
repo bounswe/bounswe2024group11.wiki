@@ -84,17 +84,6 @@
 
 </details>
 
-<details>
-  <summary>1.1.4 Profile Requirements</summary>
-
-
-
-* 1.1.4.2 The profile page shall show the followers and followings of the profile owner.
-
-
-</details>
-
-
    
 ### 1.2 System Requirements
 <details>
