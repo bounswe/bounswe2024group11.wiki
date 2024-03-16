@@ -88,19 +88,18 @@
 
   * 1.2.1.1 The system shall implement semantic searching.
   * 1.2.1.2 The system shall return posts as a result of a search.
+  * 1.2.1.3 The system shall use Wikidata API to provide additional metadata information.
 
 </details>
 <details>
   <summary>1.2.2 Feed Requirements</summary>
 
-  * 1.2.2.1 The system should provide a feed for all users. (is feed required? since it is a browsing project)
+  * 1.2.2.1 The system should provide a feed for users.
+    * 1.2.2.1.1 The system should show recently published posts to guest users.
+    * 1.2.2.1.2 The system should show recently published posts of registered user's followings to the registered user.
+
 </details>
 
-<details>
-  <summary>1.2.3 Enhancing the User Experience</summary>
-  
-  * 1.2.3.1 The system shall utilize Wikidata API to provide information such as metadata of a hero.
-</details>
 
 <details>
   <summary>1.2.4 Authentication Requirements</summary>
@@ -108,17 +107,7 @@
   * 1.2.4.1 The system shall store each user's username, email, and password information.
   * 1.2.4.2 The system shall only allow a username that is not used before upon registration.
   * 1.2.4.3 The system shall remove the user's information when a user deletes his account. 
-  * 1.2.4.4 The system shall prevent unauthorized usage when a user logs out.
-  * 1.2.4.5 The system shall hash users' password information.
-</details>
-
-<details>
-  <summary>1.2.5 Post Requirements</summary>
-
-  * 1.2.5.1 The system shall remove the post if a user deletes his post.
-  * 1.2.5.2 The system should remove the author's username from the post if a user disassociates himself from his post.
-  * 1.2.5.3 The system should update the post if a user edits his post.
-  
+  * 1.2.4.4 The system shall hash users' authentication information.
 </details>
 
 <details>
@@ -134,7 +123,6 @@
 ## 2. Non-functional Requirements
 <!--- we can ask for further info about how to decide limitations (i.e. Is this okay?: The system shall return the search result under 1 sec --->
 ### 2.1 Performance Requirements
-
   
   
 <details>
