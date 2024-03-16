@@ -1,14 +1,18 @@
 ## Glossary
-
-* __User:__ A person who uses the application or website. Can be registered or not registered.
+<!--- change creator and writer to author --->
+* __User:__ A person who uses the application or website. Can be registered or unregistered.
 * __Guest user:__ A user who uses the application or website without logging in to the system.
 * __Registered user:__ A user who is registered and uses the application or website as logged in.
 * __Username:__ A unique string that identifies the registered user.
 * __Password:__ A string that is used by the user to authenticate the system.
 * __Account:__ An instance associated with the user when a user registers to the system.
-* __Post:__ An instance that has a title, a text, an image (optionally), a publication and an edit date and an author. 
-* __Author:__ A registered user and the writer of a post. The author can disassociate himself from his post. (bu aşağıdan kaldırılmış?)
-* __Profile:__ The page where a registered user's username, biography, photo, registration date is presented.
+* __Post:__ An instance that has a title, a text, an image (optionally), a publication and an edit date, an author, a comment section, 
+a like counter, a list of people that liked the post. 
+* __Author:__ A registered user and the creator of a post. The author can disassociate himself from his post. (bu aşağıdan kaldırılmış? koyunca buradan silelim)
+* __Profile:__ The page where a registered user's username, biography, profile picture, registration date, following list, follower list is presented.
+* __Mute:__ When a registered user mutes another registered user, he will no longer see posts of muted user.
+* __Block:__ When a registered user blocks another registered user, blocked user will no longer see posts of the blocker.
+* __Feed:__ A list of posts that is presented to a user.
 
 * __Follow:__ A user-to-user interaction  
 ## 1. Functional Requirements
@@ -37,9 +41,9 @@
   <summary>1.1.2 Post Requirements</summary>
 
 * 1.1.2.1 Registered users shall be able to create posts.
-  * 1.1.2.1.1 The post creator shall provide a title and text to create the post.
-  * 1.1.2.1.2 The post creator should be able to provide an image for the post.
-  * 1.1.2.1.3 Users shall be able to see the creator of the post.
+  * 1.1.2.1.1 The post author shall provide a title and text to create the post.
+  * 1.1.2.1.2 The post author should be able to provide an image for the post.
+  * 1.1.2.1.3 Users shall be able to see the author of the post.
 
 * 1.1.2.2 Registered users shall be able to like a post.
   * 1.1.2.2.1 Users shall be able to see how many people have liked the post.
@@ -81,7 +85,7 @@
 * 1.1.3.2 User-to-System Interactions
   * 1.1.3.2.1 Users shall be able to search in the posts.
     * 1.1.3.2.1.1 Users should be able to sort the results by most liked or most recent.
-    * 1.1.3.2.1.2 Users should be able to filter the results according to the posts' writers and date of posting.
+    * 1.1.3.2.1.2 Users should be able to filter the results according to the posts' authors and date of posting.
 
 </details>
 
