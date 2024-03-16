@@ -2,7 +2,7 @@
 
 ![image](https://github.com/bounswe/bounswe2024group11/assets/128148248/808de193-8216-4ee8-9811-0981de021411)
 
-Hasan Yıldırım is a 20-year-old student at a university. After spending some time to find his free time activity, he is fascinated by the world of comics. Hasan dreams of building a thriving community where comics fans can come together to share their passion and celebrate their favorite heroes and villains. Having a great profile page which attarcts vast amount of user is the most crucial thing to start. He wants to create a profile page so that the users can see the information about him. He is eager to expand his community by following other users and seeing the followers and followings of the profile owners. While the community he formed becomes popular, he notices that some of the users are inactive and did not share a post for a long time. 
+Hasan Yıldırım is a 20-year-old student at a university. After spending some time to find his free time activity, he is fascinated by the world of comics. Hasan dreams of building a thriving community where comics fans can come together to share their passion and celebrate their favorite heroes and villains. Having a great profile page that attracts a vast amount of users is the most crucial thing to start. He wants to create a profile page so that the users can see the information about him. He is eager to expand his community by following other users and seeing the followers and followings of the profile owners. While the community he formed became popular, he noticed that some of the users were inactive and did not share a post for a long time. So he wants to unfollow them. 
 
 ## Goals ## 
 
