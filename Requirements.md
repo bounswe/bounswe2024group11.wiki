@@ -191,7 +191,7 @@ a like counter, a list of people that liked the post.
 <details>
   <summary>2.3.4 User Privacy</summary>
 
- * 2.3.4.1 The system should have terms of use and privacy policy.
+ * 2.3.4.1 The users should accept terms of use and privacy policy upon registration.
 </details>
 
 ### 2.4 Compatibility Requirements
