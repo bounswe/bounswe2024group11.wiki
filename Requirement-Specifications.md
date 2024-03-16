@@ -86,7 +86,7 @@
   * 1.2.1.2 The system should implement basic searching. (is this required?)
   * 1.2.1.3 The system shall provide browsing as a result of a search.
   * 1.2.1.4 The system should allow users to sort the results. (is this possible? i think sorting does not make sense for search results)
-  * 1.2.1.5 The system should allow users to filter the results. (do we have to add according to what?)
+  * 1.2.1.5 The system should allow users to filter the results according to the writers of posts and date of being posted.
 
 </details>
 <details>
