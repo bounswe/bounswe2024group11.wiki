@@ -41,3 +41,4 @@
 | Prepared the glossary for requirements                    | Repo      | 30 minutes |    30 minutes  |
 | Reviewed user requirements                                | Repo      | 30 minutes |    30 minutes  |
 | Reviewed nonfunctional requirements                       | Repo      | 30 minutes |    30 minutes  |
+| Created RAM table                                          | Repo, Research | 30 minutes | 30 minutes |
