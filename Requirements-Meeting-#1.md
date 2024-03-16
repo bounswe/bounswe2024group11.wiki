@@ -26,7 +26,7 @@
 
 |   | Objective          |
 |---|--------------------|
-| 1 | Revising nonfunctional requirements.      |
+| 1 | Revising the requirements. |
 
 
 ## 📌 Action Items
