@@ -85,8 +85,8 @@
   * 1.2.1.1 The system shall implement semantic searching.
   * 1.2.1.2 The system should implement basic searching. (is this required?)
   * 1.2.1.3 The system shall provide browsing as a result of a search.
-  * 1.2.1.4 The system should allow users to sort the results. (is this possible? i think sorting does not make sense for search results)
-  * 1.2.1.5 The system should allow users to filter the results according to the writers of posts and date of being posted.
+  * 1.2.1.4 The system should allow users to sort the results by most liked or most recent.
+  * 1.2.1.5 The system should allow users to filter the results according to the posts' writers and date of posting.
 
 </details>
 <details>
@@ -98,7 +98,7 @@
 <details>
   <summary>1.2.3 Enhancing the User Experience</summary>
   
-  * 1.2.3.1 The system shall utilize Wikidata API to provide information such as biography of a hero.
+  * 1.2.3.1 The system shall utilize Wikidata API to provide information such as metadata of a hero.
 </details>
 
 <details>
@@ -106,7 +106,7 @@
 
   * 1.2.4.1 The system shall store each user's username, email, and password information.
   * 1.2.4.2 The system shall only allow a username that is not used before upon registration.
-  * 1.2.4.3 The system shall remove the user's information from the database entirely when a user deletes his account. (?)
+  * 1.2.4.3 The system shall remove the user's information when a user deletes his account. 
   * 1.2.4.4 The system shall prevent unauthorized usage when a user logs out.
   * 1.2.4.5 The system shall hash users' password information.
 </details>
@@ -115,7 +115,7 @@
   <summary>1.2.5 Post Requirements</summary>
 
   * 1.2.5.1 The system shall remove the post if a user deletes his post.
-  * 1.2.5.2 The system should remove author's username from the post if a user disassociates himself from his post.
+  * 1.2.5.2 The system should remove the author's username from the post if a user disassociates himself from his post.
   * 1.2.5.3 The system should update the post if a user edits his post.
   
 </details>
@@ -140,7 +140,7 @@
   <summary>2.1.1 Response Time</summary>
 
  * 2.1.1.1 The system should have a maximum amount of time for the operations. 
-   * 2.1.1.1.2 The system should have a maximum amount of time to load and render completely in user's browser.
+   * 2.1.1.1.2 The system should have a maximum amount of time to load and render completely in the user's browser.
    * 2.1.1.1.3 The system should have a maximum amount of time for searching queries.
 
 </details>
@@ -174,7 +174,7 @@
 <details>
   <summary>2.3.1 Availability</summary>
 
- * 2.3.1.1 The system should have a specified level of system availability, including uptime targets and acceptable downtime for maintenance and upgrades.
+ * 2.3.1.1 The system should have a specified level of availability, including uptime targets and acceptable downtime for maintenance and upgrades.
 
 </details>
 
@@ -248,7 +248,7 @@
 <details>
   <summary>2.6.1 User Documentation</summary>
 
- * 2.6.1.1 The system should have a user manual that assists users by showing how to use the system effectively.
+ * 2.6.1.1 The system should have a user manual that shows how to use the system effectively.
    * 2.6.1.1.1 User manual should have instructions.
    * 2.6.1.1.2 User manual should have screenshots.
    * 2.6.1.1.3 User manual should have examples.
@@ -266,9 +266,9 @@
 <details>
   <summary>2.6.3 Maintenance Documentation</summary>
 
- * 2.6.3.1 The system should have maintenance manual to guide developers.
-   * 2.6.3.1.1 Maintenance manual should have maintenance procedures.
-   * 2.6.3.1.2 Maintenance manual should have support contact information.
+ * 2.6.3.1 The system should have a maintenance manual to guide developers.
+   * 2.6.3.1.1 The maintenance manual should have maintenance procedures.
+   * 2.6.3.1.2 The maintenance manual should have support contact information.
 </details>
 
 <details>
@@ -284,6 +284,4 @@
 
 
 <!--- 3. Additional notes for future (will be deleted) --->
-tüm non-functional maddelere should koydum default olarak önerilere göre shall yapabiliriz 
-
-<!--- The name "registered user" may be changed with "chessmate" --->
+<!--- tüm non-functional maddelere should koydum default olarak önerilere göre shall yapabiliriz --->
