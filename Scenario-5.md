@@ -19,13 +19,11 @@ Jeff Albertson (also known as Comic Book Guy in Simpsons), is the owner of a com
 
 ## Scenario ## 
 
-- After reading a comic book, he quickly posts a criticism on the platform.
+- After reading a comic book, he quickly posts a criticism on the platform which is a text post.
 - After posting it, he sees there are many typos in the post. So he edits the post to fix typos.
-- Then he writes comments on the other users' posts.
-- He mutes a registered user.
-- He blocks another registered user.
-- After a while, he changes his mind about his previous post so he deletes it.  
-
+- He sees a comment under his post.
+- After a while, he changes his mind about his post so he deletes it.  
+<!--- Then he writes comments on the other users' posts. - He mutes a registered user. - He blocks another registered user.-->
 ## Acceptance Criteria ##  
 
 - 1.1.2.1 Registered users shall be able to create posts.
