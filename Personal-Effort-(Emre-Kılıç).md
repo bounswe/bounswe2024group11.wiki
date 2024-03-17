@@ -37,9 +37,13 @@
 | Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
 | Attended the group meeting about the requirements | Meeting | 120 min |
+| Defined and documented the elicitation questions | Documentation | 30 min |
 | Organized a meeting with Kutay Altintas and asked the elicitation questions | Meeting | 70 min |
 | Attended the group meeting after elicitation to discuss the answers with the group | Meeting | 60 min |
 | Identified user requirements and documented them | Documentation | 200 min | 
 | Reviewed other requirements and scenarios and discussed with other teams | Documentation & Meeting | 60 min |
+| Updated the RAM according to my personal efforts | Documentation | |
+
+
 
 
