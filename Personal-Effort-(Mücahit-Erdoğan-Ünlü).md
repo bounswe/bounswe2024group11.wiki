@@ -1,39 +1,37 @@
 ## Week 1: 13-19 February
 | Task                                                      | Type      | Time Taken |
 |-----------------------------------------------------------|-----------|------------|
-| Created my first issue and self-assigned                  | Good first issue      | 10 minutes |
-| Created my bio page                                      | Repo      | 1 hour     |
+| Created my first issue and self-assigned. Can be seen at [link](https://github.com/bounswe/bounswe2024group11/issues/16)  | Good first issue      | 10 minutes |
+| Created my bio page. Can be seen at [link](https://github.com/bounswe/bounswe2024group11/issues/16)   | Repo      | 1 hour     |
 | Explored some repositories (keras and tf) on Github      | Research, Repo      | 1.5 hours |
-| Studied Git and watched "Git For Ages 4 And Up" on Youtube  | Research      | 2 hours |
-| Prepared a Git Tutorial page                        | Research, Repo    | 1 hours |
+| Studied Git and watched "Git For Ages 4 And Up" on Youtube. Prepared a Git Tutorial. The tutorial can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Git-Tutorial)  | Research, Repo      | 3 hours |
 
 
 ## Week 2: 20-26 February
 | Task                                                      | Type      | Time Taken | Estimated Time |
 |-----------------------------------------------------------|-----------|------------|----------------|
-| Updated my personal efforts page according to the new template | Repo   | 10 minutes | 10 minutes |
-| Added contact info to my bio page                         | Repo   | 10 minutes | 10 minutes |
-| Added my repo research to the research page               | Research | 20 minutes | 10 minutes |
+| Updated my personal efforts page according to the new template. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC)) | Repo   | 10 minutes | 10 minutes |
+| Added contact info to my bio page. My bio page can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC)                         | Repo   | 10 minutes | 10 minutes |
+| Researched Sherlock repository and added my evaluation to the research page. My evaluation can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research#-sherlock)               | Research | 20 minutes | 10 minutes |
 
 ## Week 3: 27 Feb-4 March
 | Task                                                      | Type      | Time Taken | Estimated Time |
 |-----------------------------------------------------------|-----------|------------|----------------|
-| Designed and shared weekly meeting poll                   | General   | 10 minutes | 10 minutes     |
-| Participated in the PS                                    | General   | 1 hour     | 1 hour         |
-| Researched Wikidata                                       | Research  | 30 minutes | 1 hour         |
+| Designed and shared weekly meeting poll. New communication plan can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)                   | General   | 10 minutes | 10 minutes     |
+| Learned Wikidata                                       | Research  | 30 minutes | 1 hour         |
 
 ## Week 4: 5-11 March
 | Task                                                      | Type      | Time Taken | Estimated Time |
 |-----------------------------------------------------------|-----------|------------|----------------|
-| Determined domain selection criteria with my pair         | General   | 1 hour     | 1 hour         |
-| Researched requirements elicitation questions             | Research  | 30 minutes  | 30 minutes |
+| Determined domain selection criteria with Muhammet Emin Çiftçi. The document can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)         | General   | 1 hour     | 1 hour         |
+| Researched about requirements elicitation questions             | Research  | 30 minutes  | 30 minutes |
 | Read my teammates' research pages                         | Research | 30 minutes | 30 minutes |
 
 ## Week 5: 12-18 March
 | Task                                                      | Type      | Time Taken | Estimated Time |
 |-----------------------------------------------------------|-----------|------------|----------------|
-| Prepared system requirements                              | Repo      | 2 hours    | 1 hour        |
-| Prepared the glossary for requirements                    | Repo      | 30 minutes |    30 minutes  |
-| Reviewed user requirements                                | Repo      | 30 minutes |    30 minutes  |
-| Reviewed nonfunctional requirements                       | Repo      | 30 minutes |    30 minutes  |
-| Created RAM table                                          | Repo, Research | 30 minutes | 30 minutes |
+| Prepared system requirements. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#12-system-requirements)                              | Repo      | 2 hours    | 1 hour        |
+| Prepared the glossary for requirements It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#-glossary)                   | Repo      | 30 minutes |    30 minutes  |
+| Reviewed user requirements at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#11-user-requirements)                                | Repo      | 30 minutes |    30 minutes  |
+| Reviewed nonfunctional requirements at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#-2-non-functional-requirements)                      | Repo      | 30 minutes |    30 minutes  |
+| Created RAM table. The table can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)                                          | Repo, Research | 30 minutes | 30 minutes |
