@@ -12,6 +12,25 @@ As a group of 10 passionate people, we are building a Github repository to grasp
 
 Currently, we are doing the "metawork", where we build rather an infrastructure for what's coming up the next semester.
 
+
+<p align="center"> <img width="240" alt="Footer" src="https://i.ibb.co/NZZRX1C/Zenith.png"> <p>
+
+<img width="16" alt="Footer" src="https://i.ibb.co/NZZRX1C/Zenith.png"> 
+Zenith is a social media platform about comics where you can post,comment, learn new information and get inspiration by proffesionals and the ones who are interested in. Zenith's main domain is comics and it aims to bring people, who wants to discuss and share, together.
+
+📈 We are aiming to be easy to use and friendly. We believe that our project is going to be a big part of the community and the market thanks to our welcoming, friendly point of view and need-satisfying features. 
+
+🧾[Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) of Zenith that explicitly shows what can be done in our app.
+
+📱[Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens) of Zenith App.
+
+🎭[User Scenarios](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1) of Zenith App. (More scenarios can be reached from the sidebar or resources section.) 
+
+📅[Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan) of Zenith App. Project plan of Zenith can be accessed as Gantt Chart and Network Chart from the corresponding section. Plan is predictively designed and close processes are detailed. We are currently close to the Milestone 1.
+
+
+
+
 ## 🧑🏼‍💻 Contributors
 
 | Name                   | Bio                                                                                 | Efforts           |
@@ -48,6 +67,11 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 - [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 - [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)
 - [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
+- [Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1)
+- [Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2)
+- [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3)
+- [Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4)
+- [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)
 
 ## 🔎 Research
 
@@ -56,3 +80,4 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 - [Well Designed Documented API](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's)
 - [Semantic Search](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search)
 - [Wikidata API](https://github.com/bounswe/bounswe2024group11/wiki/WikiData-API)
+- [SPARQL Research](https://github.com/bounswe/bounswe2024group11/wiki/SPARQL)
