@@ -44,11 +44,17 @@ Jack Green is a retired teacher and he is 65 years old. To him, the most importa
 
 ### Log-in
 
+- Jack logs in to his account providing his username and password.
+
 <img width="1440" alt="Log In" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/559115c7-35eb-4970-9233-400f7529ddf5">
 
 ---
 
 ### Search & Bookmark
+
+- He searches for new comics to show his grandson.
+
+- After that, he found some comics. He bookmarks them to print them later.
 
 <img width="1440" alt="Search   Bookmark" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/8bc34e95-03a6-4708-a306-a11d6978826b">
 
@@ -56,11 +62,15 @@ Jack Green is a retired teacher and he is 65 years old. To him, the most importa
 
 ### Bookmark
 
+- He bookmarks more comics.
+
 <img width="1440" alt="Bookmark" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/cc800518-1a20-48cc-89c8-6783be256e41">
 
 ---
 
 ### Log Out
+
+- When he finds enough comics, he logs out.
 
 <img width="1440" alt="Log Out" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/306dc67d-936f-4292-9e1a-5fed980341e2">
 
