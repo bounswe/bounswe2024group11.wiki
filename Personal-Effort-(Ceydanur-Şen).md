@@ -4,29 +4,24 @@
 
 | Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
-|Participated in the group meeting | General | 1.5 hours | <!-- Copy this part for all entries -->
-|Created my first issue and self-assigned | Good first issue | 15 minutes |
-|Created a bio page for myself| Repo | 40 minutes |
-|Researched some repository on GitHub | Research | 40 minutes |
-|Studied Git commands and watched "Git For Ages 4 And Up" on YouTube| Research | 3 hours |
-|Prepared a Resources page for further use | Repo | 45 minutes |
-|Participated in PS | General | 1 hour | 1 hour |
+| Created my first issue and self-assigned. Issue can be seen here [#23](https://github.com/bounswe/bounswe2024group11/issues/23). | Good first issue | 15 minutes |
+|Created a bio page for myself. [My bio page](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)| Repo | 40 minutes |
+|Researched some repository on GitHub and documented my favorite one. Can be seen [here](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research).  | Research | 40 minutes |
+|Studied Git commands and watched "Git For Ages 4 And Up" on YouTube. [link](https://www.youtube.com/watch?v=1ffBJ4sVUb4&ab_channel=HackersOnBoard)| Research | 3 hours |
+|Prepared a Resources page for further use. Resources page can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Resources) | Repo | 45 minutes |
 
 ## Week 2: (20-26 February)
 
 | Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
-|Participated in the group meeting | General | 30 minutes | <!-- Copy this part for all entries -->
 |Modified my repo on the research page to include more details| Research | 1 hour |
 |Updated Efforts Page according to the template | Repo | 30 minutes |
-|Participated in PS | General | 1 hour | 1 hour |
 
 ## Week 3: (27 Feb-4 March)
 
 | Task | Type | Estimated Time| Time Taken |
 | :-------- | :-----:  | :-----:  |-----: |
 |Participated in the group meeting | General | 1 hour | 1 hour | <!-- Copy this part for all entries -->
-|Participated in PS| General | 1 hour | 1 hour |
 |Researched Wikidata and Responsibility Assignment Matrix | Research | 1 hour | 1.5 hour |
 
 ## Week 4: (5 -11 March)
