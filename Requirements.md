@@ -83,7 +83,7 @@ like counter, a list of people that liked the post.
   * 1.1.3.1.4 Registered users shall be able to unfollow a followed registered user.
 
 * 1.1.3.2 User-to-System Interactions
-  * 1.1.3.2.1 Users shall be able to search in the posts.
+  * 1.1.3.2.1 Users shall be able to search for posts.
     * 1.1.3.2.1.1 Users should be able to sort the results by most liked or most recent.
     * 1.1.3.2.1.2 Users should be able to filter the results according to the posts' authors and date of posting.
 
