@@ -39,7 +39,7 @@
 |----|------------|-------------|-----------|-------|
 | 1  | Adding requirement elicitation related questions | Emre Kılıç   | 16 March, 23:59 | ⬜️   |
 | [#2](https://github.com/bounswe/bounswe2024group11/issues/74)  | Completing the glossary | Mücahit Erdoğan Ünlü   | 16 March, 23:59 | ✅   |
-| 3  | Updating the nonfunctional requirements | Yunus Kağan Aydın   | 16 March, 23:59 | ⬜️   |
+| 3  | Updating the nonfunctional requirements | Yunus Kağan Aydın   | 16 March, 23:59 | ✅   |
 
 
 ##  📝 Additional Notes
