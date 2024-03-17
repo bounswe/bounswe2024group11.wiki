@@ -13,7 +13,6 @@ As a group of 10 passionate people, we are building a Github repository to grasp
 Currently, we are doing the "metawork", where we build rather an infrastructure for what's coming up the next semester.
 
 ## 🧑🏼‍💻 Contributors
-- [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
 
 | Name                   | Bio                                                                                 | Efforts           |
 |------------------------|-------------------------------------------------------------------------------------|-------------------|
@@ -27,6 +26,8 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 | Ozan Oytun Karakaya    | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Ozan-Oytun-Karakaya) | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Efforts-(Ozan-Oytun-Karakaya))  |
 | Ümit Can Evleksiz      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/%C3%9Cmit-Can-Evleksiz) | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(%C3%9Cmit-Can-Evleksiz))  |
 | Yunus Kağan Aydın      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Yunus-Ka%C4%9Fan-Ayd%C4%B1n) | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Yunus-Ka%C4%9Fan-Ayd%C4%B1n))  |
+
+👉 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
 
 ## 📆 Meeting Notes
 
