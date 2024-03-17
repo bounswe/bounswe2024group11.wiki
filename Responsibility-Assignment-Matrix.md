@@ -28,3 +28,4 @@ This page contains our Responsibility Assignment Matrix with five different role
 |------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Create RAM table | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
 | Define requirements for the project | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  🟨  | ⬜ | ⬜ |   🟨 | 
+| Construct project plan | 🟨 | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | 🟨| ⬜ |   ⬜ | 
