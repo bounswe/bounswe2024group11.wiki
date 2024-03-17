@@ -26,6 +26,10 @@ This page contains our Responsibility Assignment Matrix with five different role
 ## Responsibility Assignment Matrix
 | Initials | AV | CŞ | EK | HKŞ | MEA | MEÇ | MEÜ  | OOK | ÜCE | YKA | 
 |------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+| Research and evaluate a github repo |🟨 | 🟨 |🟨 | 🟨 |🟨 | 🟨 |🟨 | 🟨 |🟨 | 🟨 |
+| Create a Git Tutorial | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
 | Create RAM table | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
+| Determine the domain selection criteria | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Define requirements for the project | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  🟨  | ⬜ | ⬜ |   🟨 | 
 | Construct project plan | 🟨 | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | 🟨| ⬜ |   ⬜ | 
+
