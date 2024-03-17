@@ -35,7 +35,7 @@ yunuskaganaydin@gmail.com
 - ozan.karakaya@std.bogazici.edu.tr
 - hasan.seker@std.bogazici.edu.tr
 - mucahit.unlu@std.bogazici.edu.tr
-- yunus.aydin@std.bogazici.edu.tr
+- yunus.aydin1@std.bogazici.edu.tr
 
 ```
 umit.evleksiz@std.bogazici.edu.tr,
@@ -47,5 +47,5 @@ muhammed.ciftci@std.bogazici.edu.tr,
 ozan.karakaya@std.bogazici.edu.tr,
 hasan.seker@std.bogazici.edu.tr,
 mucahit.unlu@std.bogazici.edu.tr,
-yunus.aydin@std.bogazici.edu.tr
+yunus.aydin1@std.bogazici.edu.tr
 ```
