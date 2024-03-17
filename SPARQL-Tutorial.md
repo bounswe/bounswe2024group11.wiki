@@ -1,0 +1,52 @@
+## What is SPARQL?
+
+SPARQL (SPARQL Protocol and RDF Query Language) is a query language and protocol used for querying data stored in the Resource Description Framework (RDF) format. RDF is a data model for representing information in the form of subject-predicate-object triples, which are often visualized as directed graphs.
+
+## Wikidata vs SPARQL
+
+Wikidata is a knowledge database. It contains millions of statements, such as “the capital of Canada is Ottawa”, or “the Mona Lisa is painted in oil paint on poplar wood”, or “gold has a melting point of 1,064.18 degrees Celsius”.
+
+SPARQL is a language to formulate questions (queries) for knowledge databases. With the right database, a SPARQL query could answer questions like “[what is the most popular tonality in music?](https://twitter.com/WikidataFacts/status/707636944495353857)” or “[which character was portrayed by the most actors?](https://twitter.com/cdrini/status/720485653654462465)” or “[what’s the distribution of blood types?](https://twitter.com/WikidataFacts/status/722831311337951233)” or “[which authors’ works entered the public domain this year?](https://twitter.com/WikidataFacts/status/729073302652735488)”.
+
+
+## Use Cases of SPARQL:
+
+1. **Semantic Web:** SPARQL is fundamental to the Semantic Web, enabling users to query and retrieve data across distributed, heterogeneous datasets on the web.
+  
+2. **Linked Data:** SPARQL facilitates querying data from interconnected datasets adhering to the principles of Linked Data, allowing for seamless integration and interoperability.
+  
+3. **Data Integration:** It's used for integrating data from multiple sources, especially when dealing with diverse schemas and data formats.
+
+4. **Knowledge Graphs:** SPARQL is essential for querying knowledge graphs, enabling complex queries across large knowledge repositories.
+
+5. **Data Analysis:** It's used for querying and analyzing RDF data, enabling users to extract meaningful insights from structured data.
+
+## Importance of SPARQL:
+
+1. **Semantic Interoperability:** SPARQL promotes semantic interoperability by enabling queries across disparate datasets using a common query language.
+
+2. **Flexibility:** It offers powerful capabilities for querying RDF data, including pattern matching, aggregation, filtering, and inference.
+
+3. **Standardization:** SPARQL is a W3C standard, ensuring its widespread adoption and interoperability across different platforms and systems.
+
+4. **Semantic Web Development:** SPARQL is crucial for developing applications and services that leverage the Semantic Web paradigm, enabling intelligent data retrieval and processing.
+
+## Basic SPARQL Queries:
+
+```sparql
+# Retrieve all triples in the RDF dataset
+SELECT ?subject ?predicate ?object
+WHERE {
+  ?subject ?predicate ?object
+}
+```
+
+## How We Can Use
+
+- [Fictional Characters Query Template](https://www.wikidata.org/wiki/Template:Generic_queries_for_fictional_characters)
+- [Authors Query Template](https://www.wikidata.org/wiki/Template:Generic_queries_for_authors)
+
+## WQDS
+
+[WDQS](https://query.wikidata.org/), the [Wikidata Query Service](https://query.wikidata.org/), brings WikiData and SPARQL together: 
+You enter a SPARQL query, it runs it against Wikidata’s dataset and shows you the result.
