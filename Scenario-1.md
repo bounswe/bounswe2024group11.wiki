@@ -34,12 +34,12 @@ Emily Brown reads comics regularly, she has a hectic job schedule, and her mailb
 
 - 1.1.1.1 Users shall be able to register the system by providing a username, email, and password.
 
-- 1.1.2.1.3 Users shall be able to see the author of the post.
+- 1.1.1.4 Registered users shall be able to delete their accounts.
 
-- 1.1.3.2.1 Users shall be able to search in the posts.
+- 1.1.2.1.3 Users shall be able to see the author of the post.
 
 - 1.1.2.2.1 Users shall be able to see how many people have liked the post.
 
 - 1.1.2.2.2 Users shall be able to see who liked the post.
 
-- 1.1.2.6 Registered users shall be able to delete their posts.
+- 1.1.3.2.1 Users shall be able to search in the posts.
