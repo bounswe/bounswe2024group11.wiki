@@ -10,7 +10,7 @@ In any case, find the essential info below though 👇
 
 Currently, we are in the process of planning the software development process and assessing the way to implement the requirements we have settled on.
 
-<p align="center"> <img width="240" alt="Footer" src="https://i.ibb.co/NZZRX1C/Zenith.png"> <p>
+<p align="center"> <img width="120" alt="Footer" src="https://i.ibb.co/NZZRX1C/Zenith.png"> <p>
 
 <img width="16" alt="Logo" src="https://i.ibb.co/NZZRX1C/Zenith.png"> 
 Zenith is a social media platform about comics where you can post,comment, learn new information and get inspiration by proffesionals and the ones who are interested in. Zenith's main domain is comics and it aims to bring people, who wants to discuss and share, together.
