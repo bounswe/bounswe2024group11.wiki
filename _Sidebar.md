@@ -17,8 +17,11 @@
 - [Ümit Can Evleksiz](https://github.com/bounswe/bounswe2024group11/wiki/%C3%9Cmit-Can-Evleksiz)
 - [Yunus Kağan Aydın](https://github.com/bounswe/bounswe2024group11/wiki/Yunus-Ka%C4%9Fan-Ayd%C4%B1n)
 
+## 🧑🏼‍💻 Team
+
 - [Team Members](https://github.com/bounswe/bounswe2024group11/wiki/Team-Members)
 - [Mail Addresses](https://github.com/bounswe/bounswe2024group11/wiki/Member-Mail-Adresses)
+- [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
 
 ## 📆 Meeting Notes
 
