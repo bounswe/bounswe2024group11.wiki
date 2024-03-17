@@ -13,6 +13,7 @@ As a group of 10 passionate people, we are building a Github repository to grasp
 Currently, we are doing the "metawork", where we build rather an infrastructure for what's coming up the next semester.
 
 ## 🧑🏼‍💻 Contributors
+- [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
 
 | Name                   | Bio                                                                                 | Efforts           |
 |------------------------|-------------------------------------------------------------------------------------|-------------------|
@@ -43,7 +44,6 @@ Currently, we are doing the "metawork", where we build rather an infrastructure 
 ## 📚 Resources
 
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
-- [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
 - [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 - [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)
 - [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
