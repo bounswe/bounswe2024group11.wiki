@@ -23,16 +23,21 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 - He follows some inactive users who have not shared anything for a long time.
 
 ## Scenario ## 
+- He edits his profile page.
 
-- He creates a profile page.
+- Then he checks his followers. He sees that he does not follow all his followers.
 
-- Then he follows some users.
+- He follows his followers.
 
-- After that he checks the followers of the people whom he follows.
+<!--- After that he checks the followers of the people whom he follows.-->
 
-- He unfollows inactive users.
+- After that, he checks his following list. He notices one of the users in the list is inactive.
 
-- He did not log in to his account for a while and he forgot his password so he reset his password.
+- He clicks that user's profile.
+
+- He unfollows that inactive users.
+
+<!--- He did not log in to his account for a while and he forgot his password so he reset his password.-->
 
 ## Acceptance Criteria ##  
 
