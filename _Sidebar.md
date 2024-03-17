@@ -41,6 +41,7 @@
 
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
+- [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)
 - [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 - [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
 - [Questions for Requirement Elicitation](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation)
