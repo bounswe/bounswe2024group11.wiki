@@ -13,6 +13,7 @@ like counter, a list of people that liked the post.
 * __Mute:__ When a registered user mutes another registered user, he will no longer see posts of the muted user.
 * __Block:__ When a registered user blocks another registered user, the blocked user will no longer see posts of the blocker.
 * __Feed:__ A list of posts presented to a user.
+* __Metadata Information:__ Information about a topic, a character, etc. that is available on Wikidata.
 
 ## 🧱 1. Functional Requirements
 
