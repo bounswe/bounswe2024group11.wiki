@@ -2,7 +2,8 @@
 
 ## ⏳ Status
 
-💎 Project Planning
+<img width="28" align="center" alt="Logo" src="https://i.ibb.co/NZZRX1C/Zenith.png"> `Project Planning: Zenith App`
+
 
 ## 🧑🏼‍💻 Team
 
