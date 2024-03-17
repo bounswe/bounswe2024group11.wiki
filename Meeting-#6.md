@@ -61,7 +61,7 @@
 ##  📝 Additional Notes
 
 | Other Notes|
-|--------------------|
+|:--------------------|
 |We have decided on meeting more frequently on each week so that we will be aware of each others' progress.|
 
 <!-- Provide any additional information if needed -->
