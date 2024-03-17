@@ -1,3 +1,5 @@
+![115792721](https://github.com/bounswe/bounswe2024group11/assets/115792721/0f0150ff-38c5-494d-9b98-46d6b3922089)
+
 ## Information 
 I am a Junior Computer Engineering student at Boğaziçi University.
 ## Skills
