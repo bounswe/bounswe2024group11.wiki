@@ -97,6 +97,8 @@ like counter, a list of people that liked the post.
   * 1.2.1.1 The system shall implement semantic searching.
   * 1.2.1.2 The system shall return posts as a result of a search.
   * 1.2.1.3 The system shall use Wikidata API to provide additional metadata information.
+  * 1.2.1.4 The system should allow the results to be sorted by most liked or most recent.
+  * 1.2.1.5 The system should allow the results to be filtered according to authors and publication date
 
 </details>
 <details>
