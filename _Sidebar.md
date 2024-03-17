@@ -22,6 +22,7 @@
 - [Team Members](https://github.com/bounswe/bounswe2024group11/wiki/Team-Members)
 - [Mail Addresses](https://github.com/bounswe/bounswe2024group11/wiki/Member-Mail-Adresses)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
+- [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)
 
 ## 📆 Meeting Notes
 
