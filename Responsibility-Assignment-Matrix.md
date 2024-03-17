@@ -24,11 +24,11 @@ This page contains our Responsibility Assignment Matrix with five different role
 * YKA: Yunus Kağan Aydın
 
 ## Responsibility Assignment Matrix
-| Initials | AV | CŞ | EK | HKŞ | MEA | MEÇ | MEÜ  | OOK | ÜCE | YKA | 
-|------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Research and evaluate a github repo |🟨 | 🟨 |🟨 | 🟨 |🟨 | 🟨 |🟨 | 🟨 |🟨 | 🟨 |
-| Create a Git Tutorial | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
-| Create RAM table | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
+| Initials                                                           | AV  | CŞ  | EK  | HKŞ | MEA | MEÇ | MEÜ | OOK | ÜCE | YKA | 
+|--------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+| Research and evaluate a GitHub repo | 🟨  | 🟨  |🟨 | 🟨 |🟨 | 🟨 |🟨 | 🟨 |🟨 | 🟨 |
+| Create a Git Tutorial | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 🟨 | 🟨 | 
+| Create RAM table | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 🟨 | 🟨 | 
 | Determine the domain selection criteria | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Search & list feasible domains to select for project | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | 🟨 | ⬜ | 
 | Define requirement elicitation questions | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
@@ -37,6 +37,10 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Construct project plan | 🟨 | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | 🟨| ⬜ |   ⬜ | 
 | Document the meeting notes | ⬜ | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | ⬜| ⬜ |   🟨 |
 | Document the research of Well Designed Documented API's | ⬜ | 🟨 | ⬜|  ⬜| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ |   🟨 |  
-| Create Scenarios | ⬜ | 🟨 | 🟩|  🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
+| Create Scenarios | ⬜ | 🟨 | 🟩 |  🟨| ⬜ | ⬜ |  ⬜ | ⬜| 🟩 | ⬜ | 
 | Research and Document Semantic Search | ⬜ | ⬜ | 🟨|  🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
 | Create a resource page | ⬜ | 🟨 | ⬜| ⬜ | ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
+| Create UI mockups | 🟩 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ |  ⬜ | ⬜ | 🟥 | ⬜ | 
+| Keep home page and sidebar up to date | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |  ⬜ | ⬜ | 🟥 | ⬜ | 
+| Keep project repository (readme, templates, etc.) up to date | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Research SPARQL | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 
