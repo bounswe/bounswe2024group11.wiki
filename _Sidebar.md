@@ -44,12 +44,13 @@
 - [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 - [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
 - [Questions for Requirement Elicitation](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation)
-- Scenarios
-     - [Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1)
-     - [Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2)
-     - [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3)
-     - [Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4)
-     - [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)
+- [Screen Mockups](https://github.com/bounswe/bounswe2024group11/wiki/Screen-Mockups)
+- [Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1)
+- [Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2)
+- [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3)
+- [Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4)
+- [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)
+
 
 ## 🔎 Research
 
