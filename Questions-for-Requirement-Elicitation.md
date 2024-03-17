@@ -1,16 +1,27 @@
-- Consider sub-domains of chess
 
-- What types of users are there?
+### Account
 
-- What are the responsibilities of each user group?
+- Can users authenticate using another source like a Google account etc?
 
-- Can users interact with each other?
+- Can users have a hidden account (followers only)?
+
+- Can users change their privacy settings? Can they change the visibility of their information or posts?
+
+- Can users block or mute another user?
+
+- Can users message each other directly?
+
+- Can users change their passwords?
+
+- Will users have a forgot password option in case?
+
+- Can users delete their accounts? What will happen to their posts if the account is deleted?
+
+- Can users report another user or their posts?
+
+### Posts
 
 - What are the users going to share in posts?
-
-- What is the logic of the search?
-
-- What is the app!!!!
 
 - Can users share posts with pictures or videos?
 
@@ -18,22 +29,39 @@
 
 - Can users see trending posts?
 
-- What are the primary objectives of the software project?
-Who are the primary stakeholders involved in this project?
-What are the specific needs and requirements of each stakeholder?
+- Can users use hashtags for indexing their posts in order to contribute to semantic searching?
 
-- Can users authenticate using another source like a Google account etc?
+- Can users delete or disassociate from their posts? 
 
-- Can users change their passwords?
+### Searching
 
-- Can users comment on some posts?
+- What is the logic of the search? Can users search in the posts or the searching will return browsing results?
 
-- What is the purpose of the semantic browsing? Should it be searching for the posts which are posted before or is semantic browsing only related to the WikiData API?
+- Can users search for other profiles?
 
-- Can users block another user?
+- What is the purpose of the semantic browsing? Should it be searching for the posts posted before or is semantic browsing only related to the WikiData API?
 
-- Can users have a hidden account (followers only)?
+- Where will the WikiData API be used?
 
-- Can users message each other directly?
+- Will the search only be semantic? Can it be a basic text search?
 
-- Can we add some non functional limitations (mostly performance related)
+### Miscellaneous
+
+- What type of personal information do we need to store?
+
+- Do we need to delete all the data if the users delete their accounts?
+
+- What posts does the feed page show? For registered users can it be the posts only the users' followings?
+
+
+
+
+
+
+
+
+
+
+
+
+
