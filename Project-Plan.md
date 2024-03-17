@@ -42,6 +42,6 @@
 
 
 # Milestone 1 - 18.03.2024
-      After Requirement Specification and Reviews, the first milestone shall be done and delivered at 18.03.2024 because the reqiurements and details of the project will be decided and boundaries will be known after Requirement Specification.
+   After Requirement Specification and Reviews, the first milestone shall be done and delivered at 18.03.2024 because the reqiurements and details of the project will be decided and boundaries will be known after Requirement Specification.
   
 
