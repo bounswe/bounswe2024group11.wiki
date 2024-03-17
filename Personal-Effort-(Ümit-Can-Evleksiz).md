@@ -1,6 +1,6 @@
 ## Week 1: 13-19 February
 | Task                                                      | Type      | Time Taken |
-|-----------------------------------------------------------|-----------|------------|
+|:-----------------------------------------------------------|:-----------|:------------|
 | Participated in the group meeting                         | General   | 1.5 hour     |
 | Created my first issue and self-assigned                  | Good first issue      | 30 minutes |
 | Created my bio page                                      | Repo      | 1 hour     |
