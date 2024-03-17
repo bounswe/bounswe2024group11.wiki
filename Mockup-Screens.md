@@ -1,6 +1,3 @@
-
-
-
 ## Log in
 
 #### Desktop
