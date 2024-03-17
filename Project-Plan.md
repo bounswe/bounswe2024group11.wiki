@@ -1,7 +1,7 @@
 # Description 
-- This page displays how we planned to proceed throughout the development process of Zenith App.
+- This page displays how it is planned to proceed throughout the development process of Zenith App.
 
-- For project plan tracking, we decided to use ProjectLibre application and Github Projects feature together where general scheme and sub-tasks are displayed on ProjectLibre and issues related to sub-tasks are displayed at Github Projects.
+- For project plan tracking, ProjectLibre and Github Projects feature together where general scheme and sub-tasks are displayed on ProjectLibre and issues related to sub-tasks are displayed at Github Projects.
 
 - Necessary charts describing the process and general partition tasks of projects are listed and explained below.
 
@@ -13,12 +13,12 @@
 
 - Here general tasks are shown through the expected timeline of the project. It is important to note that partition of sub-tasks are not completed since details of those are not yet discussed and specified yet at the time of last editing period of this documentation. 
 - In order to catch expected deadlines required by CmpE352 course schedules, non-sequential tasks shall be executed in parallel and those tasks are displayed in Gantt Chart.
-- As an another important note, specified deadlines for tasks and overall project can show elastic behaviors as a result of CmpE352 Course's state of affairs throughout the semester. Therefore, as team, we decided to give more time than we estimate for some deadlines, especially for implementation task. 
+- As an another important note, specified deadlines for tasks and overall project can show elastic behaviors as a result of CmpE352 Course's state of affairs throughout the semester. Therefore, deadlines for tasks include possible error margins for latencies, especially for implementation task. 
 
 ## Network Chart
 <img width="1223" alt="Screenshot 2024-03-17 at 16 08 26" src="https://github.com/bounswe/bounswe2024group11/assets/101991332/8db68bd3-4992-45be-a921-c96b88a9e939">
 
-- In Network Chart, dependencies among the general tasks the team specified are displayed. 
+- In Network Chart, dependencies among the general are displayed. 
 - There are two review tasks associated with Requirement Specification task and Software Design task. Since reviews can be executed parallel with succeeding tasks, they don't create any sequential dependencies after completion dates.
 - Software Design and UI/UX tasks are not linked with sequential dependency since UI/UX Design task should start to be executed while Software Design task is in process as the team planned. 
 
