@@ -1,10 +1,10 @@
-## Persona and Story ## 
+## Persona and Story
 
 ![image](https://github.com/bounswe/bounswe2024group11/assets/128148248/808de193-8216-4ee8-9811-0981de021411)
 
 Hasan Yıldırım is a 20-year-old student at a university. After spending some time to find his free time activity, he is fascinated by the world of comics. Hasan dreams of building a thriving community where comics fans can come together to share their passion and celebrate their favorite heroes and villains. Having a great profile page that attracts a vast amount of users is the most crucial thing to start. He wants to create a profile page so that the users can see the information about him. He is eager to expand his community by following other users and seeing the followers and followings of the profile owners. While the community he formed became popular, he noticed that some of the users were inactive and did not share a post for a long time. So he wants to unfollow them. 
 
-## Goals ## 
+## Goals
 
 - He wants to have a profile page.
 
@@ -16,13 +16,13 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 
 - He wants to reset his password when he forgets.
 
-## Pre-conditions ## 
+## Pre-conditions
 
 - Hasan has registered on the platform and he is logged in.
 
 - He follows some inactive users who have not shared anything for a long time.
 
-## Scenario ## 
+## Scenario
 - He edits his profile page.
 
 - Then he checks his followers. He sees that he does not follow all his followers.
@@ -39,7 +39,7 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 
 <!--- He did not log in to his account for a while and he forgot his password so he reset his password.-->
 
-## Acceptance Criteria ##  
+## Acceptance Criteria
 
 - 1.1.1.3 Registered users shall be able to reset their passwords.
 
@@ -56,3 +56,29 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 - 1.1.3.2.1.4 Users shall be able to see how many people a registered user follows.
 
 - 1.1.3.1.4 Registered users shall be able to unfollow a followed registered user.
+
+## Mock-ups
+
+### Account Settings
+
+<img width="1440" alt="Account Settings" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/e3392807-003f-49c4-980b-257417430adb">
+
+---
+
+### See Followers & Follow
+
+<img width="1440" alt="See Followers   Follow" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/e276ac43-2b9e-4e28-8714-035a2b46014d">
+
+---
+
+### See Following
+
+<img width="1440" alt="See Following" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/f661dd44-f81c-486b-8b26-e7f60a8329d8">
+
+---
+
+### Profile & Unfollow
+
+<img width="1440" alt="Profile   Unfollow" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/0603ddae-8b20-4a3e-85b8-2dadd5e67011">
+
+---
