@@ -50,13 +50,13 @@ like counter, a list of people that liked the post.
 
 * 1.1.2.3 Registered users shall be able to comment on a post.
   * 1.1.2.3.1 Users shall be able to see the comments on the post.
-  * 1.1.2.3.2 Users shall be able to see how many people have commented on the post.
+  * 1.1.2.3.2 Users shall be able to see how many comments are there on the post.
   * 1.1.2.3.3 Registered users shall be able to reply to the comment.
 
 * 1.1.2.4 Registered users shall be able to bookmark a post.
-  * 1.1.2.4.1 Users shall be able to see how many people have bookmarked the post.
+  * 1.1.2.4.1 Users should be able to see how many people have bookmarked the post.
 
-* 1.1.2.5 Registered users shall be able to edit their posts.
+* 1.1.2.5 Registered users shall be able to edit their own posts.
   * 1.1.2.5.1 Users shall be able to see that the post is edited.
 
 * 1.1.2.6 Registered users shall be able to delete their posts.
@@ -68,10 +68,10 @@ like counter, a list of people that liked the post.
 
 * 1.1.3.1 User-to-User Interactions
   * 1.1.3.1.1 Registered users shall be able to follow other registered users.
-    * 1.1.3.2.1.1 Users shall be able to see the followers of a registered user.
-    * 1.1.3.2.1.2 Users shall be able to see how many people follow a registered user.
-    * 1.1.3.2.1.3 Users shall be able to see the people whom a registered user follows.
-    * 1.1.3.2.1.4 Users shall be able to see how many people a registered user follows.
+    * 1.1.3.1.1.1 Users shall be able to see the followers of a registered user.
+    * 1.1.3.1.1.2 Users shall be able to see how many people follow a registered user.
+    * 1.1.3.1.1.3 Users shall be able to see the people whom a registered user follows.
+    * 1.1.3.1.1.4 Users shall be able to see how many people a registered user follows.
 
   * 1.1.3.1.2 Registered users shall be able to mute other registered users.
     * 1.1.3.1.2.1 Registered users should not be able to see muted users' posts in search results.
@@ -103,25 +103,25 @@ like counter, a list of people that liked the post.
 
   * 1.2.2.1 The system should provide a feed for users.
     * 1.2.2.1.1 The system should show recently published posts to guest users.
-    * 1.2.2.1.2 The system should show recently published posts of registered user's followings to the registered user.
+    * 1.2.2.1.2 The system should show the registered user's followings' recently published posts to the registered user.
 
 </details>
 
 
 <details>
-  <summary>1.2.4 Authentication Requirements</summary>
+  <summary>1.2.3 Authentication Requirements</summary>
 
-  * 1.2.4.1 The system shall store each user's username, email, and password information.
-  * 1.2.4.2 The system shall only allow a username that is not used before upon registration.
-  * 1.2.4.3 The system shall remove the user's information when a user deletes his account. 
-  * 1.2.4.4 The system shall hash users' authentication information.
+  * 1.2.3.1 The system shall store each user's username, email, and password information.
+  * 1.2.3.2 The system shall only allow a username that is not used before upon registration.
+  * 1.2.3.3 The system shall remove the user's information when a user deletes his account. 
+  * 1.2.3.4 The system shall hash users' authentication information.
 </details>
 
 <details>
-  <summary>1.2.6 Web and Mobile API</summary>
+  <summary>1.2.4 Web and Mobile API</summary>
 
-  * 1.2.6.1 The system shall provide an API that Web clients will consume. 
-  * 1.2.6.2 The system shall provide an API that Mobile clients will consume.  
+  * 1.2.4.1 The system shall provide an API that Web clients will consume. 
+  * 1.2.4.2 The system shall provide an API that Mobile clients will consume.  
   
 </details>
 
@@ -135,9 +135,8 @@ like counter, a list of people that liked the post.
 <details>
   <summary>2.1.1 Response Time</summary>
 
- * 2.1.1.1 The system should have a maximum amount of time for the operations. 
-   * 2.1.1.1.2 The system should respond in at most 3 seconds.
-   * 2.1.1.1.3 The system should search queries in at most 5 seconds.
+ * 2.1.1.1 The system should respond in at most 3 seconds.
+ * 2.1.1.2 The system should search queries in at most 5 seconds.
 
 </details>
 <details>
