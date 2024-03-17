@@ -24,7 +24,7 @@ Emily Brown reads comics regularly, she has a hectic job schedule, and her mailb
 
 - After scrolling through the posts, she finally found a post of her friend's.
 
-- Then Emily wonders who else liked the post.
+- Then Emily wonders who liked the post.
 
 - And she sees that one of her friends liked the post.
 
@@ -53,11 +53,15 @@ Emily Brown reads comics regularly, she has a hectic job schedule, and her mailb
 
 ### Search posts as an unregistered user
 
+- Emily opens the app and searches for a post of her friend. 
+
 <img width="1440" alt="Search Posts as an Unregistered User" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/062778fc-eb51-4a03-8d21-5030fd88fa62">
 
 ---
 
 ### Scroll through posts
+
+- After scrolling through the posts, she finally found a post of her friend's.
 
 <img width="1440" alt="Scroll through posts" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/2fba5f57-e864-40e8-b9b8-8cae8b0d94fb">
 
@@ -65,17 +69,27 @@ Emily Brown reads comics regularly, she has a hectic job schedule, and her mailb
 
 ### Who Liked & Sees Another Friend
 
+- Then Emily wonders who liked the post.
+
+- And she sees that one of her friends liked the post.
+
 <img width="1440" alt="Who Liked   Sees another friend" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/ec6cef2f-de8c-4c53-ba74-5a147894b26b">
 
 ---
 
 ### Register
 
+- After spending some time on the app, she is satisfied and registers to the platform providing a password, a username, and an email.
+
 <img width="1440" alt="Register" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/a2ed91fe-34fd-484b-8246-5ad2e4b9f6e7">
 
 ---
 
 ### Account Settings & Delete Account
+
+- She opens her account settings page.
+
+- Emily sees that she can easily delete her account if she wants.
 
 <img width="1440" alt="Account Settings   Delete Account" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/5b406e2a-011e-41a1-85dd-548f7dd5c153">
 
