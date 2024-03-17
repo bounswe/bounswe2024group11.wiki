@@ -51,11 +51,11 @@
 
 |    | Action     | Responsible | Deadline  | State |
 |----|------------|-------------|-----------|-------|
-| 1  | Asking the questions talked about in the meeting to our TA, Kutay.  | Ozan Karakaya - Emre Kılıç    | 15 March, 23:59 | ✅   |
-| 2  | Reviewing and adding requirement elicitation related questions and requirement specifications.  | Mücahit Erdoğan Ünlü - Yunus Kağan Aydın - Emre Kılıç   | 15 March, 23:59| ✅   |
+| 1  | Asking the questions discussed about in the meeting to our TA, Kutay.  | Ozan Karakaya - Emre Kılıç    | 15 March, 23:59 | ✅   |
+| 2  | Reviewing and adding requirement elicitation-related questions and requirement specifications.  | Mücahit Erdoğan Ünlü - Yunus Kağan Aydın - Emre Kılıç   | 15 March, 23:59| ✅   |
 | 3  | Brainstorming about scenarios and determining them. | Ceydanur Şen - Hasan Kerem Şeker | 15 March, 23:59 | ⬜️   |
-| 4  | Brainstorming about mockups and determining them.  | Muhammed Emin Arayıcı - Ümitcan Evleksiz   | 15 March, 23:59 | ⬜️   |
-| 5  | Starting a milestone on the repository and do the planning.  | Muhammet Emin Çiftçi   | 15 March, 23:59 | ⬜️   | 
+| 4  | Brainstorming about mockups and determining them.  | Muhammed Emin Arayıcı - Ümit Can Evleksiz   | 15 March, 23:59 | ✅   |
+| 5  | Starting a milestone on the repository and doing the planning.  | Muhammet Emin Çiftçi   | 15 March, 23:59 | ⬜️   | 
 | 5  | Documenting the meeting notes #6  | Muhammet Emin Çiftçi   | 14 March, 23:59 | ✅   | 
 
 ##  📝 Additional Notes
