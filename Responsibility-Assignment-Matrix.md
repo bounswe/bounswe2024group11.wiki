@@ -1,7 +1,6 @@
-# Responsibility Assignment Matrix (RAM)
-
 ## Description
 This page contains our Responsibility Assignment Matrix with five different roles. It describes the team members' participation in various roles in completing tasks or deliverables throughout the semester. 
+
 ## Roles
 | Role       | Definition                                       |
 |------------|----------------------------------------------------------|
@@ -11,9 +10,21 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Reviewer 🟩 | Reviews and gives feedback to the contributors |
 | Not Contributed ⬜ | Did not participate in the task |
 
+### Initials
+
+* AV: Arda Vural
+* CŞ: Ceydanur Şen
+* EK: Emre Kılıç
+* HKŞ: Hasan Kerem Şeker
+* MEA: Muhammed Emin Arayıcı
+* MEÇ: Muhammet Emin Çiftçi
+* MEÜ: Mücahit Erdoğan Ünlü
+* OOK: Ozan Oytun Karakaya
+* ÜCE: Ümit Can Evleksiz
+* YKA: Yunus Kağan Aydın
+
 ## Responsibility Assignment Matrix
-| Task       | Arda Vural | Ceydanur Şen | Emre Kılıç | Hasan Kerem Şeker | Muhammed Emin Arayıcı | Muhammet Emin Çiftçi | Mücahit Erdoğan Ünlü | Ozan Oytun Karakaya | Ümit Can Evleksiz | Yunus Kağan Aydın |
-|------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Initials | AV | CŞ | EK | HKŞ | MEA | MEÇ | MEÜ  | OOK | ÜCE | YKA | 
+|------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Create RAM table | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
 | Define requirements for the project | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  🟨  | ⬜ | ⬜ |   🟨 | 
