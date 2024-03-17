@@ -46,12 +46,12 @@
 
 # Milestones
 ## Milestone 1 - 18.03.2024
-   After Requirement Specification and Reviews, the first milestone shall be done and delivered at 18.03.2024 because the requirements and details of the project will be decided and boundaries will be known after Requirement Specification.
+* After Requirement Specification and Reviews, the first milestone shall be done and delivered at 18.03.2024 because the requirements and details of the project will be decided and boundaries will be known after Requirement Specification.
 
 ## Milestone 2 - 05.04.2024
-   After Software Design and Reviews, the second milestone shall be reached at 05.04.2024 and design part of the software that will be used in the implementation of Zenith App shall be concluded.
+* After Software Design and Reviews, the second milestone shall be reached at 05.04.2024 and design part of the software that will be used in the implementation of Zenith App shall be concluded.
 
 ## Milestone 3 - 29.05.2024
-   After the Deployment of Zenith App, the project shall be successfully completed and the final milestone shall be reached. 
+* After the Deployment of Zenith App, the project shall be successfully completed and the final milestone shall be reached. 
   
 
