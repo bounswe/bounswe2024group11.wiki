@@ -1,9 +1,10 @@
 # BOUNSWE2024 - G11
 
+<img width="28" align="center" alt="Logo" src="https://i.ibb.co/NZZRX1C/Zenith.png"> `Zenith App`
+
 ## ⏳ Status
 
-<img width="28" align="center" alt="Logo" src="https://i.ibb.co/NZZRX1C/Zenith.png"> `Project Planning: Zenith App`
-
+**Project Planning**
 
 ## 🧑🏼‍💻 Team
 
