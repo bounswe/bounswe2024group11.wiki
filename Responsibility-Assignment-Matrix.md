@@ -31,8 +31,10 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Create RAM table | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
 | Determine the domain selection criteria | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Search & list feasible domains to select for project | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | 🟨 | ⬜ | 
-| Define requirements for the project | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  🟨  | ⬜ | ⬜ |   🟨 | 
+| Define requirements for the project | ⬜ | 🟩 | 🟨 | 🟩 | ⬜ | ⬜ |  🟨  | ⬜ | ⬜ |   🟨 | 
 | Construct project plan | 🟨 | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | 🟨| ⬜ |   ⬜ | 
 | Document the meeting notes | ⬜ | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | ⬜| ⬜ |   🟨 |
 | Document the research of Well Designed Documented API's | ⬜ | 🟨 | ⬜|  ⬜| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ |   🟨 |  
-
+| Create Scenarios | ⬜ | 🟨 | ⬜|  🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
+| Search and Document Semantic Search | ⬜ | ⬜ | ⬜|  🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
+| Create a resource page | ⬜ | 🟨 | ⬜| ⬜ | ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
