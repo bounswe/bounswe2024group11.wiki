@@ -67,7 +67,7 @@
 <img src="https://avatars.githubusercontent.com/u/101991332?s=400&u=3c5ab94be0bcfc8e8336aad2962f0b7589b312fa&v=4" width="240"/>
 </p>
 
-[🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Efforts-(Ozan-Oytun-Karakaya)) | [Github](https://www.github.com/ozankrkya) | [LinkedIn](https://www.linkedin.com/in/ozan-oytun-karakaya/)
+[🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Ozan-Oytun-Karakaya) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Efforts-(Ozan-Oytun-Karakaya)) | [Github](https://www.github.com/ozankrkya) | [LinkedIn](https://www.linkedin.com/in/ozan-oytun-karakaya/)
 |---|---|---|---|
 
 ### Ümit Can Evleksiz
