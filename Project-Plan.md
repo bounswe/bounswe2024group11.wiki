@@ -21,12 +21,16 @@
 
 # Tasks
 ## Requirement Specification
-* All project artifacts will be documented on the repository. 
-* Artifacts consist of scenarios, mockups, elicitation related questions, and overall requirements.
+* All project artifacts shall be documented on the repository. 
+* Artifacts will consist of scenarios, mockups, elicitation related questions, and overall requirements.
 ### Review of Requirement Specification
+* All requirement specifications that are determined before will be reviewed and further actions will be taken if necessary. (e.g. going back to the requirement specification step)
 ## Software Design
+* "What" part of the software design shall be decided and structure of the software that will be used to implement the project shall be made clear.
 ### Review of Requirement Specification
+* All requirement specifications that are determined before this step shall be reviewed and further actions will be taken if necessary. (e.g. going back to the requirement specification step)
 ## UI/UX Design
+* "What" part of the user interface(UI) and user experience(UX) design shall be decided.
 ## Implementation
  * Implementation of the design that we decide to do in Software and UI/UX Design process shall be done in the end of that process. 
  * Subtasks such as login implementation will be added to ProjectLibre when the design process ends and we get closer to implementation process.
