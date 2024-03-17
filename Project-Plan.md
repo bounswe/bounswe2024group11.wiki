@@ -9,6 +9,8 @@ Necessary charts describing the process and general partition tasks of projects 
 
 # Tasks
 ## Requirement Specification
+* All project artifacts will be documented on the repository. 
+* Artifacts consist of scenarios, mockups, elicitation related questions, and overall requirements.
 ### Review of Requirement Specification
 ## Software Design
 ### Review of Requirement Specification
