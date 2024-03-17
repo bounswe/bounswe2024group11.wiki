@@ -1,5 +1,6 @@
 
-![Png](https://github.com/bounswe/bounswe2024group11/assets/102807342/8da65441-470c-4978-b803-d878afea80ec)
+![Arda Vural](https://github.com/bounswe/bounswe2024group11/assets/102807342/ed28f2aa-dc02-4db6-945a-f8e632950c4f)
+
 
 ## About
 
