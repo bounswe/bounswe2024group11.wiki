@@ -1,21 +1,18 @@
-## Meetings
+### 📆 Set Meetings
 
-### Settled
-
-| Participants | Location    | Purpose       | Date/Time                           |
-|--------------|-------------|---------------|-------------------------------------|
-| Everyone     | Google Meet | Weekly Sync   | Wednesday 8 pm     |
-
-> This plan is subject to additions and modifications.
+| Participants | Location    | Purpose       | Date/Time                           | Example |
+|:--------------|:-------------|:---------------|:-------------------------------------|-----|
+| Everyone     | Google Meet | Weekly Sync   | Wednesday 8 pm  (formerly Saturday 8pm)    | [Meeting #6](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%236)  | 
 
 Members are encouraged to meet in person with each other and feel free to discuss parts of the project, just like squads in SWD teams. These meetings, despite not being specified above, will also be displayed in the Wiki.
 
-> An example spontaneous meeting: Member A and Member B meet in the CMPE Lounge to discuss Milestone #1 and do some clean-up in the repository wiki
+An example spontaneous meeting: Member A and Member B meet in the CMPE Lounge to discuss Milestone #1 and do some clean-up in the repository wiki.
 
-## Channels of Communication
+## 📣 Channels of Communication
 
 | Channel                | Purpose     | 
-|------------------------|-------------|
-| Whatsapp               |  |
-| Discord                |  |
-| Github Discussions     |  |
+|:-----------------------|:------------|
+| Google Meet.           | Weekly Sync Calls
+| Whatsapp               | Instant messaging, urgent Tasks to complete. Letting each other on our availability. |
+| Discord                | File sharing & hosting, spontaneous meetings |
+| Github                 | Ideas, Discussions, Lecture and PS Notes, File hosting |
