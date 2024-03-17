@@ -26,7 +26,7 @@ Zenith is a social media platform about comics where you can post,comment, learn
 
 🎭[User Scenarios](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1) of Zenith App. (More scenarios can be reached from the sidebar or resources section.) 
 
-📅[Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan) of Zenith App. Project plan of Zenith can be accessed as Gantt Chart and Network Chart from the corresponding section. Plan is predictively designed and close processes are detailed. We are currently close to the Milestone 1.
+📅[Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan) of Zenith App. Project plan of Zenith can be accessed as Gantt Chart and  Network Chart from the corresponding section. Plan is predictively designed and close processes are detailed. We are currently close to the Milestone 1.
 
 
 
