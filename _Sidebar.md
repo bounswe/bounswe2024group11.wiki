@@ -2,7 +2,7 @@
 
 ## ⏳ Status
 
-💎 Requirements + Project Planning
+💎 Project Planning
 
 ## 🧑🏼‍💻 Contributors
 
