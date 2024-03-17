@@ -45,5 +45,5 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Create UI mockups | 🟩 | 🟩 | ⬜ | ⬜ | 🟨 | ⬜ |  ⬜ | ⬜ | 🟥 | ⬜ | 
 | Keep home page and sidebar up to date | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |  ⬜ | 🟨 | 🟥 | ⬜ | 
 | Keep project repository (readme, templates, etc.) up to date | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ |
-| Get landing page up to date and add describe new features | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  ⬜ | 🟩 | ⬜ | ⬜ |  
+| Get landing page up to date and describe new features | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  ⬜ | 🟩 | ⬜ | ⬜ |  
 | Research SPARQL | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 
