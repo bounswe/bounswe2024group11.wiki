@@ -36,4 +36,18 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 
 ## Acceptance Criteria ##  
 
+- 1.1.1.3 Registered users shall be able to reset their passwords.
 
+- 1.1.1.6 Registered users shall have a profile page.
+
+- 1.1.3.1.1 Registered users shall be able to follow other registered users.
+
+- 1.1.3.2.1.1 Users shall be able to see the followers of a registered user.
+
+- 1.1.3.2.1.2 Users shall be able to see how many people follow a registered user.
+
+- 1.1.3.2.1.3 Users shall be able to see the people whom a registered user follows.
+
+- 1.1.3.2.1.4 Users shall be able to see how many people a registered user follows.
+
+- 1.1.3.1.4 Registered users shall be able to unfollow a followed registered user.
