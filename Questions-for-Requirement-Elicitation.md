@@ -4,34 +4,47 @@
 - Can users authenticate using another source like a Google account etc?
 
 - Can users have a hidden account (followers only)?
+  - No, it violates the motivation behind the information browser system.
 
 - Can users change their privacy settings? Can they change the visibility of their information or posts?
+  - Some personal information can be inherently hidden but posts should be visible to all users.
 
 - Can users block or mute another user?
+  - Yes, they can.
 
 - Can users message each other directly?
+  - No, it is not necessary to implement this kind of feature.
 
 - Can users change their passwords?
+  - Yes, they can.
 
 - Will users have a forgot password option in case?
+  - Yes, they will.
 
 - Can users delete their accounts? What will happen to their posts if the account is deleted?
+  - Yes, they can. The content of the post should be visible but it can be disassociated with the author.
 
 - Can users report another user or their posts?
 
 ### Posts
 
 - What are the users going to share in posts?
+  - They can post any content in a particular domain.
 
 - Can users share posts with pictures or videos?
+  - Yes, they can but do not have to. The video feature could be hard to implement so it can be removed.
 
 - Can users comment on the posts?
+  - Yes, they can.
 
 - Can users see trending posts?
+  - Yes, they can but the algorithm behind it does not have to be complicated.
 
 - Can users use hashtags for indexing their posts in order to contribute to semantic searching?
+  - Yes they can.
 
 - Can users delete or disassociate from their posts? 
+  - Yes, they can.
 
 ### Searching
 
