@@ -24,11 +24,15 @@ Emily Brown reads comics regularly, she has a hectic job schedule, and her mailb
 
 - After scrolling through the posts, she finally found a post of her friend's.
 
-- Then Emily wonders who else liked the post and sees that one of her friends liked the post.
+- Then Emily wonders who else liked the post.
+
+- And she sees that one of her friends liked the post.
 
 - After spending some time on the app, she is satisfied and registers to the platform providing a password, a username, and an email.
 
-- She opens her account settings page and sees that she can easily delete her account if she wants.
+- She opens her account settings page.
+
+- Emily sees that she can easily delete her account if she wants.
 
 ## Acceptance Criteria 
 
