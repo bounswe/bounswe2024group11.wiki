@@ -16,6 +16,11 @@ Necessary charts describing the process and general partition tasks of projects 
 ### Review of Requirement Specification
 ## UI/UX Design
 ## Implementation
+ * Implementation of the design that we decide to do in Software and UI/UX Design process shall be done in the end of that process. 
+ * Subtasks such as login implementation will be added to ProjectLibre when the design process ends and we get closer to implementation process.
 ## Tests & Bug Fix
+ * After the implementation process, the code and other materials shall be tested and the bugs that we encounter will be fixed and reviewed in order to prevent other potential problems.
 ## Deployment
+ * Potential security issues will be tested and fixed.
+ * Performance related problems will be found and if necessary, improvements should be done.
 
