@@ -32,11 +32,16 @@
 ## UI/UX Design
 * "What" part of the user interface(UI) and user experience(UX) design shall be decided.
 ## Implementation
- * Implementation of the design that we decide to do in Software and UI/UX Design process shall be done in the end of that process. 
- * Subtasks such as login implementation will be added to ProjectLibre when the design process ends and we get closer to implementation process.
+ * Implementation of the design that we decide to do in Software and UI/UX Design step shall be done in the end of this process. 
+ * Subtasks such as login implementation shall be added to ProjectLibre when the design process ends and we get closer to implementation process.
 ## Tests & Bug Fix
- * After the implementation process, the code and other materials shall be tested and the bugs that we encounter will be fixed and reviewed in order to prevent other potential problems.
+ * After the implementation process, the code and other materials shall be tested and the bugs that we encounter shall be fixed and reviewed in order to prevent other potential problems.
 ## Deployment
- * Potential security issues will be tested and fixed.
- * Performance related problems will be found and if necessary, improvements should be done.
+ * Potential security issues shall be tested and fixed.
+ * Performance related problems shall be found and if necessary, improvements should be done.
+
+
+# Milestone 1 - 18.03.2024
+      After Requirement Specification and Reviews, the first milestone shall be done and delivered at 18.03.2024 because the reqiurements and details of the project will be decided and boundaries will be known after Requirement Specification.
+  
 
