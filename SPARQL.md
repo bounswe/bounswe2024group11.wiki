@@ -31,7 +31,9 @@ SPARQL is a language to formulate questions (queries) for knowledge databases. W
 
 4. **Semantic Web Development:** SPARQL is crucial for developing applications and services that leverage the Semantic Web paradigm, enabling intelligent data retrieval and processing.
 
-## Basic SPARQL Queries:
+## SPARQL Queries:
+
+#### Basic Query Form
 
 ```sparql
 # Retrieve all triples in the RDF dataset
@@ -41,13 +43,24 @@ WHERE {
 }
 ```
 
-## How We Can Use
+#### Getting all fictional characters:
+```sparql
+SELECT ?character ?characterLabel ?description ?image
+WHERE {
+  ?character wdt:P31 wd:Q95074 ;    # instance of fictional character
+            schema:description ?description .
+  OPTIONAL { ?character wdt:P18 ?image . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+}
+```
 
-- [Fictional Characters Query Template](https://www.wikidata.org/wiki/Template:Generic_queries_for_fictional_characters)
-- [Authors Query Template](https://www.wikidata.org/wiki/Template:Generic_queries_for_authors)
-- [Example Wiki Redirect](https://www.wikidata.org/wiki/Q24521648)
+
+#### [Query Builder](https://query.wikidata.org/querybuilder/?uselang=en)
+#### [From an Example Response](https://www.wikidata.org/wiki/Q24521648)
+#### [Fictional Characters Query Template](https://www.wikidata.org/wiki/Template:Generic_queries_for_fictional_characters)
+#### [Authors Query Template](https://www.wikidata.org/wiki/Template:Generic_queries_for_authors)
 
 ## WQDS
 
-[WDQS](https://query.wikidata.org/), the [Wikidata Query Service](https://query.wikidata.org/), brings WikiData and SPARQL together: 
+[WDQS](https://query.wikidata.org/), the Wikidata Query Service, brings WikiData and SPARQL together: 
 You enter a SPARQL query, it runs it against Wikidata’s dataset and shows you the result.
