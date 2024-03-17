@@ -44,7 +44,7 @@
 - [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 - [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
 - [Questions for Requirement Elicitation](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation)
-- [Screen Mockups](https://github.com/bounswe/bounswe2024group11/wiki/Screen-Mockups)
+- [Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Screen-Mockups)
 - [Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1)
 - [Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2)
 - [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3)
