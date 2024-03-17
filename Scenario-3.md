@@ -23,11 +23,12 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 - He follows some inactive users who have not shared anything for a long time.
 
 ## Scenario
+
 - He edits his profile page.
 
 - Then he checks his followers. He sees that he does not follow all his followers.
 
-- He follows his followers.
+- He follows one of his followers.
 
 <!--- After that he checks the followers of the people whom he follows.-->
 
@@ -61,11 +62,17 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 
 ### Account Settings
 
+- He edits his profile page.
+
 <img width="1440" alt="Account Settings" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/e3392807-003f-49c4-980b-257417430adb">
 
 ---
 
 ### See Followers & Follow
+
+- Then he checks his followers. He sees that he does not follow all his followers.
+
+- He follows one of his followers.
 
 <img width="1440" alt="See Followers   Follow" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/e276ac43-2b9e-4e28-8714-035a2b46014d">
 
@@ -73,11 +80,17 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 
 ### See Following
 
+- After that, he checks his following list. He notices one of the users in the list is inactive.
+
 <img width="1440" alt="See Following" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/f661dd44-f81c-486b-8b26-e7f60a8329d8">
 
 ---
 
 ### Profile & Unfollow
+
+- He clicks that user's profile.
+
+- He unfollows that inactive users.
 
 <img width="1440" alt="Profile   Unfollow" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/0603ddae-8b20-4a3e-85b8-2dadd5e67011">
 
