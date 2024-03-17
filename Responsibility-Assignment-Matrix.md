@@ -4,11 +4,11 @@ This page contains our Responsibility Assignment Matrix with five different role
 ## Roles
 | Role       | Definition                                       |
 |------------|----------------------------------------------------------|
-| Lead   🟥   | Main responsible for the task |
-| Contributor 🟨 | Contributes to the task |
-| Moderator 🟦 | Moderates the task if it is going according to the plan |
-| Reviewer 🟩 | Reviews and gives feedback to the contributors |
-| Not Contributed ⬜ | Did not participate in the task |
+| 🟥 Lead      | Main responsible for the task |
+| 🟨 Contributor  | Contributes to the task |
+| 🟦 Moderator  | Moderates the task if it is going according to the plan |
+| 🟩 Reviewer  | Reviews and gives feedback to the contributors |
+| ⬜ Not Contributed  | Did not participate in the task |
 
 ### Initials
 
