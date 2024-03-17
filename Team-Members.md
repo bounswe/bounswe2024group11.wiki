@@ -46,7 +46,7 @@
 ### Muhammet Emin Çiftçi
 
 <p align="left">
-<img src="LINK" width="240"/>
+<img src="https://github.com/bounswe/bounswe2024group11/assets/115792721/cea3f8d2-fd07-4fe7-bcff-f9bc5693ae88" width="240"/>
 </p>
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Muhammet-Emin-%C3%87ift%C3%A7i)) | [Github](https://github.com/meminciftci) | [LinkedIn](https://www.linkedin.com/in/muhammet-emin-%C3%A7ift%C3%A7i-8a2b1b237/)
