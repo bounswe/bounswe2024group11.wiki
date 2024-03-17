@@ -41,3 +41,4 @@
 | Created first ideas for requirements and project posts | General | 1 hour | 30 minutes
 | Reviewed requirements, scenarios and mock-ups         | Repo | On process  |  45 minutes
 | Created contact with TA to ask necessary questions for Milestone 1 | General | 20 minutes | 10 minutes
+| Created project plan with my 2 team mates | General | 3 hours | 2 hours
