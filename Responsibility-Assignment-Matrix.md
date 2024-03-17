@@ -31,7 +31,7 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Create RAM table | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 🟨 | 🟨 | 
 | Determine the domain selection criteria | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Search & list feasible domains to select for project | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | 🟨 | ⬜ | 
-| Define requirement elicitation questions | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Define requirement elicitation questions | ⬜ | 🟩 | 🟥 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Organize a meeting with the staff and ask the questions | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Define requirements for the project | ⬜ | 🟩 | 🟨 | 🟩 | ⬜ | ⬜ |  🟨  | ⬜ | ⬜ |   🟨 | 
 | Construct project plan | 🟨 | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | 🟨| ⬜ |   ⬜ | 
@@ -40,7 +40,7 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Create Scenarios | ⬜ | 🟨 | 🟩 |  🟨| ⬜ | ⬜ |  ⬜ | ⬜| 🟩 | ⬜ | 
 | Research and Document Semantic Search | ⬜ | ⬜ | 🟨|  🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
 | Create a resource page | ⬜ | 🟨 | ⬜| ⬜ | ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
-| Create UI mockups | 🟩 | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ |  ⬜ | ⬜ | 🟥 | ⬜ | 
+| Create UI mockups | 🟩 | 🟩 | ⬜ | ⬜ | 🟨 | ⬜ |  ⬜ | ⬜ | 🟥 | ⬜ | 
 | Keep home page and sidebar up to date | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |  ⬜ | ⬜ | 🟥 | ⬜ | 
 | Keep project repository (readme, templates, etc.) up to date | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
 | Research SPARQL | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 
