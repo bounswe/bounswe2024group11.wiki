@@ -30,6 +30,7 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Create a Git Tutorial | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
 | Create RAM table | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | 
 | Determine the domain selection criteria | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | 
+| Search & list feasible domains to select for project | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | 🟨 | ⬜ | 
 | Define requirements for the project | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ |  🟨  | ⬜ | ⬜ |   🟨 | 
 | Construct project plan | 🟨 | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | 🟨| ⬜ |   ⬜ | 
 
