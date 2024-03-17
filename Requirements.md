@@ -111,10 +111,9 @@ like counter, a list of people that liked the post.
 <details>
   <summary>1.2.3 Authentication Requirements</summary>
 
-  * 1.2.3.1 The system shall store each user's username, email, and password information.
-  * 1.2.3.2 The system shall only allow a username that is not used before upon registration.
-  * 1.2.3.3 The system shall remove the user's information when a user deletes his account. 
-  * 1.2.3.4 The system shall hash users' authentication information.
+  * 1.2.3.1 The system shall only allow a username that is not used before upon registration.
+  * 1.2.3.2 The system shall remove the user's information when a user deletes his account. 
+  * 1.2.3.3 The system shall hash users' authentication information.
 </details>
 
 <details>
