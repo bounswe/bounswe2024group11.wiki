@@ -39,7 +39,7 @@
 | Participated to group meeting  | General   | 2 hours     | 1 hour
 | Listed my list of researched domains for project in meeting | General   | 30 minutes | 20 minutes
 | Created first ideas for requirements and project posts | General | 1 hour | 30 minutes
-| Reviewed requirements, scenarios and mock-ups         | Repo | On process  |  45 minutes
+| Reviewed requirements, scenarios and mock-ups         | Repo | 1.5 hours  |  45 minutes
 | Created contact with TA to ask necessary questions for Milestone 1 | General | 20 minutes | 10 minutes
-| Created project plan with my 2 team mates | General | 3 hours | 2 hours
-| Learned about SPARQL and its queries | Research | | 2 hours
+| Created project plan on Project Libre with [Muhammed Emin Çiftçi](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i) and [Arda Vural](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural) | General | 3 hours | 2 hours
+| Learned about [SPARQL](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial) and its queries | Research | 3 hours | 2 hours
