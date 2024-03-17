@@ -38,5 +38,5 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Document the meeting notes | ⬜ | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | ⬜| ⬜ |   🟨 |
 | Document the research of Well Designed Documented API's | ⬜ | 🟨 | ⬜|  ⬜| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ |   🟨 |  
 | Create Scenarios | ⬜ | 🟨 | 🟩|  🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
-| Research and Document Semantic Search | ⬜ | 🟨 | ⬜|  🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
+| Research and Document Semantic Search | ⬜ | ⬜ | 🟨|  🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
 | Create a resource page | ⬜ | 🟨 | ⬜| ⬜ | ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
