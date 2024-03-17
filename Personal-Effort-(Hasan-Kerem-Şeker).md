@@ -29,3 +29,13 @@
 | Researched about Semantic Search and Browsers | Research | 30 minutes  | 1 hour |
 | Documented the research | Documentation |30 minutes | 25 minutes |
 | Attended the group meeting about deciding on domain and requirements | Meeting  | 1 hour | 2 hours |
+
+## Week 4: 12-18 March
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Attended the group meeting | Meeting | 1 hour | 2 hours |
+| Attended the group meeting about domain change | Meeting | 1 hour | 1 hour |
+| Created scenarios for the previous topic (Chess) | Repo | 2 hours | 3 hours |
+| Created scenarios for the current topic (Comics) | Repo | 2 hours | 3 hours |
+| Gave feedback to the requirement elicitation and specification process | Documentation & Meeting | 30 minutes | 30 minutes |
+| Updated the RAM according to reflected my personal efforts | Documentation | 5 minutes | 5 minutes |
