@@ -45,6 +45,7 @@ WHERE {
 
 - [Fictional Characters Query Template](https://www.wikidata.org/wiki/Template:Generic_queries_for_fictional_characters)
 - [Authors Query Template](https://www.wikidata.org/wiki/Template:Generic_queries_for_authors)
+- [Example Wiki Redirect](https://www.wikidata.org/wiki/Q24521648)
 
 ## WQDS
 
