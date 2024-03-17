@@ -29,3 +29,11 @@ Jack Green is a retired teacher and he is 65 years old. To him, the most importa
 - When he finds enough comics, he logs out.
 
 ## Acceptance Criteria ##  
+
+- 1.1.1.2 Registered users shall be able to log in to the system by providing username and password.
+
+- 1.1.1.5 Registered users shall be able to log out from the system.
+
+- 1.1.2.4 Registered users shall be able to bookmark a post.
+
+- 1.1.3.2.1 Users shall be able to search in the posts.
