@@ -42,3 +42,4 @@
 | Reviewed requirements, scenarios and mock-ups         | Repo | On process  |  45 minutes
 | Created contact with TA to ask necessary questions for Milestone 1 | General | 20 minutes | 10 minutes
 | Created project plan with my 2 team mates | General | 3 hours | 2 hours
+| Learned about SPARQL and its queries | Research | | 2 hours
