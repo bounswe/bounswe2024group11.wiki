@@ -60,6 +60,7 @@
 - [Well Designed Documented API](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's)
 - [Semantic Search](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search)
 - [Wikidata API](https://github.com/bounswe/bounswe2024group11/wiki/WikiData-API)
+- [SPARQL Research](https://github.com/bounswe/bounswe2024group11/wiki/SPARQL-Research)
 
 ## 🗂️ Templates
 
