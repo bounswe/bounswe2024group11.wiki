@@ -48,7 +48,7 @@
 
 |    | Action     | Responsible | Deadline  | State |
 |----|------------|-------------|-----------|-------|
-| 1  | Reviewing and adding requirement elicitation related questions and requirement specifications by the new domain.  | Mücahit Erdoğan Ünlü - Yunus Kağan Aydın - Emre Kılıç   | 16 March, 12:00 | ⬜️   |
+| [1](https://github.com/bounswe/bounswe2024group11/issues/61)  | Reviewing and adding requirement elicitation related questions and requirement specifications by the new domain.  | Mücahit Erdoğan Ünlü - Yunus Kağan Aydın - Emre Kılıç   | 16 March, 12:00 | ✅   |
 | 2  | Brainstorming about scenarios and determining them by the new domain.  | Ceydanur Şen - Hasan Kerem Şeker | 16 March, 12:00 | ⬜️   |
 | 3  | Brainstorming about mockups and determining them by the new domain. | Muhammed Emin Arayıcı - Ümitcan Evleksiz   | 17 March, 12:00 | ⬜️   |
 | 4  | Documenting the meeting notes #7  | Yunus Kağan Aydın   | 15 March, 23:59 | ✅   |
