@@ -20,8 +20,11 @@ Jeff Albertson (also known as Comic Book Guy in Simpsons), is the owner of a com
 ## Scenario
 
 - After reading a comic book, he quickly posts a criticism on the platform which is a text post.
+
 - After posting it, he sees there are many typos in the post. So he edits the post to fix typos.
+
 - He sees a comment under his post.
+
 - After a while, he changes his mind about his post so he deletes it.  
 <!--- Then he writes comments on the other users' posts. - He mutes a registered user. - He blocks another registered user.-->
 
@@ -43,11 +46,15 @@ Jeff Albertson (also known as Comic Book Guy in Simpsons), is the owner of a com
 
 ### New Post (Text)
 
+- After reading a comic book, he quickly posts a criticism on the platform which is a text post.
+
 <img width="1440" alt="New Post (Text)" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/8b0a36d2-6632-49b2-9fbd-d91612101102">
 
 ---
 
 ### Edit
+
+- After posting it, he sees there are many typos in the post. So he edits the post to fix typos. 
 
 <img width="1440" alt="Edit-1" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/b629ffcc-e95b-4184-bf73-67630909e218">
 
@@ -57,11 +64,17 @@ Jeff Albertson (also known as Comic Book Guy in Simpsons), is the owner of a com
 
 ### See a Comment & Delete Post
 
+- He sees a comment under his post.
+
+- After a while, he changes his mind about his post so he deletes it. 
+
 <img width="1440" alt="See a Comment   Delete Post" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/67ebe5be-4966-4b9c-8592-64596837627a">
 
 --- 
 
 ### Delete Post
+
+- After a while, he changes his mind about his post so he deletes it. 
 
 <img width="1440" alt="Delete Post" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/a042d1a5-2ab1-4e3c-a1c3-84ad9c2ff5e7">
 
