@@ -48,7 +48,7 @@ Jeff Albertson (also known as Comic Book Guy in Simpsons), is the owner of a com
 
 - After reading a comic book, he quickly posts a criticism on the platform which is a text post.
 
-<img width="1440" alt="New Post (Text)" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/8b0a36d2-6632-49b2-9fbd-d91612101102">
+<img width="1440" alt="New Post (Text)" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/60508122-2089-4f81-b044-02dfe904d94c">
 
 ---
 
@@ -56,9 +56,9 @@ Jeff Albertson (also known as Comic Book Guy in Simpsons), is the owner of a com
 
 - After posting it, he sees there are many typos in the post. So he edits the post to fix typos. 
 
-<img width="1440" alt="Edit-1" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/b629ffcc-e95b-4184-bf73-67630909e218">
+<img width="1440" alt="Edit-1" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/5ceee4ca-ace5-4f7b-b23c-2aa941133e07">
 
-<img width="1440" alt="Edit" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/327a8c2e-745a-4bb4-a41f-0dff4c312ef0">
+<img width="1440" alt="Edit" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/79107646-1860-4833-b69d-38e372e35efa">
 
 ---
 
@@ -68,7 +68,7 @@ Jeff Albertson (also known as Comic Book Guy in Simpsons), is the owner of a com
 
 - After a while, he changes his mind about his post so he deletes it. 
 
-<img width="1440" alt="See a Comment   Delete Post" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/67ebe5be-4966-4b9c-8592-64596837627a">
+<img width="1440" alt="See a Comment   Delete Post" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/361d8181-4222-40dd-940b-9fba5f0c0820">
 
 --- 
 
@@ -76,6 +76,6 @@ Jeff Albertson (also known as Comic Book Guy in Simpsons), is the owner of a com
 
 - After a while, he changes his mind about his post so he deletes it. 
 
-<img width="1440" alt="Delete Post" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/a042d1a5-2ab1-4e3c-a1c3-84ad9c2ff5e7">
+<img width="1440" alt="Delete Post" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/27a0ffae-4491-4f0c-b104-2f8f226869c5">
 
 ---
