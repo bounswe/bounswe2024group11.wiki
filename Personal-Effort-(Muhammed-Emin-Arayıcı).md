@@ -13,13 +13,13 @@
 
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :----- | :---- | :----- |
-| Something | Research | 25 min | 25 min |
+| N/A | N/A | N/A | N/A |
 
 ## Week #3 February 27 - March 4
 
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :----- | :---- | :----- |
-| Something | Research | 25 min | 25 min |
+| N/A | N/A | N/A | N/A |
 
 ## Week #4 March 5 - March 11
 
