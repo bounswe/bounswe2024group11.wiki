@@ -4,7 +4,11 @@ This is the first milestone report for the `bounswe2024group11` team.
 It includes a summary of what we have done so far, our project plan in a detailed manner, work done by each team member, and the tools we have benefitted.  
 
 ## 1. Executive Summary
-
+  * We have decided our project domain as comics.
+  * We have prepared and asked some requirement elicitation questions.
+  * We have documented the requirements.
+  * We have created 5 different scenarios.
+  * We have created 
 ### 1.a) Summary & Status
 
 Currently, we have settled on the domain Comics. The elicitation questions are identified and requirements are specified. We created our scenarios and mock-ups.
