@@ -1,6 +1,8 @@
+# Responsibility Assignment Matrix
 ## Description
 This page contains our Responsibility Assignment Matrix with five different roles. It describes the team members' participation in various roles in completing tasks or deliverables throughout the semester. 
-
+## Discussion
+There is a current discussion going on about RAM, [#122](https://github.com/bounswe/bounswe2024group11/discussions/122). Comments are appreciated.
 ## Roles
 | Role       | Definition                                       |
 |------------|----------------------------------------------------------|
