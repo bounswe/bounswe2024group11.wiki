@@ -142,48 +142,48 @@ like counter, a list of people that liked the post.
 
 </details>
 
-### 2.3 Security Requirements
+### 2.2 Security Requirements
 
 <details>
-  <summary>2.3.1 Authentication</summary>
+  <summary>2.2.1 Authentication</summary>
 
- * 2.3.1.1 The system should implement password-based authentication.
+ * 2.2.1.1 The system should implement password-based authentication.
 
 </details>
 
 <details>
-  <summary>2.3.2 Authorization</summary>
+  <summary>2.2.2 Authorization</summary>
 
- * 2.3.2.1 The system should prevent unauthorized access to accounts.
+ * 2.2.2.1 The system should prevent unauthorized access to accounts.
 
 </details>
 
 <details>
-  <summary>2.3.3 Secure Communications</summary>
+  <summary>2.2.3 Secure Communications</summary>
 
- * 2.3.3.1 The system should be encrypted and secured by HTTPS protocol.
+ * 2.2.3.1 The system should be encrypted and secured by HTTPS protocol.
 
 </details>
 
 
 <details>
-  <summary>2.3.4 User Privacy</summary>
+  <summary>2.2.4 User Privacy</summary>
 
- * 2.3.4.1 The users should accept the terms of use and privacy policy upon registration.
+ * 2.2.4.1 The users should accept the terms of use and privacy policy upon registration.
 </details>
 
-### 2.4 Compatibility Requirements
+### 2.3 Compatibility Requirements
 
 <details>
-  <summary>2.4.1 Browser Compatibility</summary>
+  <summary>2.3.1 Browser Compatibility</summary>
 
- * 2.4.1.1 The system should support Chrome version 124.0.6356.6 or later.
+ * 2.3.1.1 The system should support Chrome version 124.0.6356.6 or later.
 </details>
 
 <details>
-  <summary>2.4.2 Mobile Compatibility</summary>
+  <summary>2.3.2 Mobile Compatibility</summary>
 
- * 2.4.2.1 The system should support Android version 14 or later. 
+ * 2.3.2.1 The system should support Android version 14 or later. 
 </details>
 
 <!--- 3. Additional notes for future (will be deleted) --->
