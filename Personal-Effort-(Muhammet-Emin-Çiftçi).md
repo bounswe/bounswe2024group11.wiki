@@ -33,5 +33,7 @@
 
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :-----:  | -----: | -----: |
-| TBD | x | x min | x min | 
+| Documented [meeting notes #6](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%236).| Documentation | 10 min | 10 min | 
+| Created [the first milestone](https://github.com/bounswe/bounswe2024group11/milestone/1). | Repository | 10 min | 30 min | 
+| Created [the project plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan) with [Ozan](https://github.com/bounswe/bounswe2024group11/wiki/Ozan-Oytun-Karakaya) and [Arda](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural). | Documentation | 120 min | 240 min | 
 
