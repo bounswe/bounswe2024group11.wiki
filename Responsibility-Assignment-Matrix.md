@@ -42,9 +42,9 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Research and Document Semantic Search | ⬜ | ⬜ | 🟨 | 🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
 | Research and Document Wikidata API | 🟨 | ⬜ | ⬜ | ⬜ | 🟨| ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
 | Create a helpful resources page (Git, Github, Commits, Versioning) | ⬜ | 🟨 | ⬜| ⬜ | ⬜ | ⬜ |  ⬜ | ⬜| 🟩 | ⬜ | 
-| Create UI mockups | 🟩 | 🟩 | ⬜ | ⬜ | 🟨 | ⬜ |  ⬜ | ⬜ | 🟥 | 🟩 | 
+| Create UI mockups | 🟩 | 🟩 | ⬜ | 🟩 | 🟨 | ⬜ |  ⬜ | ⬜ | 🟥 | 🟩 | 
 | Keep home page and sidebar up to date | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |  ⬜ | 🟨 | 🟥 | 🟩 | 
-| Keep project repository (readme, templates, etc.) up to date | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ |
+| Keep project repository (readme, templates, etc.) up to date | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ |
 | Get landing page up to date and describe new features | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  ⬜ | 🟩 | ⬜ | ⬜ |  
 | Research SPARQL | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 
 | Share lecture & PS notes (formerly Discord, now Github Discussions) | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
