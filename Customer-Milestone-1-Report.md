@@ -44,13 +44,15 @@ It includes a summary of what we have done so far, our project plan in a detaile
 
 ## 2. Project Plan
 
+### Description & Necessary Links
+
 We have created our project plan in ProjectLibre and displayed it in our [Wiki](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan).
 ProjectLibre file describing the project plan can be accessible via this [link](https://drive.google.com/file/d/1xleMHeXdIUpA67wxehXns0ixfnptn3kM/view?usp=drive_link).
 
 We have created our project plan by determining general tasks and distributing them throughout the 2 month period starting from Milestone 1 date.
 
-Workflow of our project plan can be summarized as:
-- Software Design -> UI / UX Design -> Implementation -> Tests & Bug Fixes -> Deployment
+### Workflow of Project Plan
+- **Software Design** --> **UI/UX Design** --> **Implementation** --> **Tests & Bug Fixes** --> **Deployment**
 
 Since **Implementation Task** is the most generalized and time-consuming one, we have also distributed it onto sub-tasks defined by our comprehensive work of requirement specification. 
 - It consists of two main sub-tasks: **User Requirements Implementation** and **System Requirements Implementation**.
@@ -58,6 +60,35 @@ Since **Implementation Task** is the most generalized and time-consuming one, we
 - In addition, **Non-Functional Requirements Implementation Task** is distributed on a time period starting from beginning of **Implementation Task** ending with the **Deployment Task** since *Security*, *Performance* and *Compatibility* related tasks will always be under our development scope of the project starting from **Implementation Task**.
 
 As it is stated above, *Gantt Chart* and *Network Chart* describing our project plan can be viewed using the links above in order to understand links between the tasks and parallel executions dates of them.
+
+### Task Explanations
+- **Milestone 1**: This task mostly covers **Requirement Specification** and creation of **Scenarios** and **Mock-Ups**.
+- **Software Design**: This task covers where team creates UML Diagrams for different aspects of the project such as *Use-Case*, *Class Diagrams*, *Sequantial Diagrams* for program behaviors. Here can be assessed as last point before development process starting with **UI/UX Design**, thus creating the **Milestone 2** specified by our team.
+- **Milestone 2**: As it is stated above, we want to place a milestone before starting any development related task including **UI/UX Design**, where we can evaluate our progression and take necessary actions if needed.
+- **UI/UX Design**: This task covers the process of creation of screens according the preceeding design steps that will constitute the overall application. It is important to note that first week of this task is conducted parallel with the last week of **Software Design**.
+- **Implementation**: This task covers the main implementation part of the project that are designed at preceeding steps. It is splitted into two sub-tasks which shall be executed parallel as it is stated above.
+    - **User Requirements Implementation**: This sub-task consists of three sub-sub-tasks which are:
+        -  **Account Requirements Implementation**.
+        -  **Post Requirements Implementation**.
+        -  **User Interaction Requirements Implementation**.
+    -  It is important to note that this three tasks have to be executed sequentially in this order since they are highly related.
+    - **System Requirements Implementation**: This sub-task, again, consists of three sub-sub-tasks which are:
+        - **Authentication Requirements Implementation**
+        - **Feed Requirements Implementation**
+        - **Searching & Browsing Requirements Implementation**.
+    - These tasks, again, shall be executed in a sequential manner since they are highly related in the stated order. However, each three sub-tasks of **User Requirements Implementation** and **Sytem Requirements Implementation** should be executed in parallel since it is highly convenient to do so in order to catch the deadlines. Parallel executions can be shown as:
+        - **Account Requirements Implementation** | **Authentication Requirements Implementation**
+        - **Post Requirements Implementation** | **Feed Requirements Implementation**
+        - **User Interaction Requirements Implementation** | **Searching & Browsing Requirements Implementation**
+- **Non-Functional Requirements Implementation**: This task covers the main three sub-tasks defined by our team as Non-Functional Requirements, which are:
+    - **Security Requirements Implementation**
+    - **Performance Requirements Implementation**
+    - **Compatibility Requirements Implementation**
+    - Whole process starting from **Implementation** until the end of the **Deployment** includes necessary *Security* related actions to be taken, thus it is provided with more time than other two sub-tasks.
+    -  **Performance Requirements Implementation** and **Compatibility Requirements Implementation** sub-tasks are assessed more relevant with the **Tests & Bug Fixes** and **Deployment** tasks, thus they are conducted parallel with those main tasks.
+-  **Tests & Bug Fixes**: After the completion of implementation, before releasing any form of the application, unit tests and compatibility related works should be handled in this period. As team, we have decided to allocate two weeks after **Implementation** for this task.
+-  **Deployment**: This task covers the work where the deployment process will take place after conducting **Tests & Bug Fixes**. Here can be thought as the part where the team will be focusing the *Security*, *Performance* and *Compatibility* related issues before releasing the application.
+-  **Milestone 3**: After completion of all development and releasing process, we have our deliverable as application where we wanted to place another milestone.
 
 ---
 
