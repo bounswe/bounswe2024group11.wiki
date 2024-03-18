@@ -44,7 +44,7 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Create a helpful resources page (Git, Github, Commits, Versioning) | ⬜ | 🟨 | ⬜| ⬜ | ⬜ | ⬜ |  ⬜ | ⬜| 🟩 | ⬜ | 
 | Create UI mockups | 🟩 | 🟩 | ⬜ | 🟩 | 🟨 | ⬜ |  ⬜ | ⬜ | 🟥 | 🟩 | 
 | Put UI mockups to scenario pages in a flow | ⬜ | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ |  ⬜ | ⬜ | 🟩 | ⬜ | 
-| Keep home page and sidebar up to date | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |  ⬜ | 🟨 | 🟥 | 🟩 | 
+| Keep home page and sidebar up to date | 🟩 | ⬜ | 🟨 | ⬜ | 🟩 | ⬜ |  ⬜ | 🟨 | 🟥 | 🟩 | 
 | Keep project repository (readme, templates, etc.) up to date | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ |
 | Get landing page up to date and describe new features | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  ⬜ | 🟩 | ⬜ | ⬜ |  
 | Research SPARQL | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 
