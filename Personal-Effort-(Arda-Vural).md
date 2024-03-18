@@ -44,6 +44,7 @@
 | Researched, learnt SPARQL and read tutorials about it. | Resarch| 2 hours | 2 hours |
 | UI Mockups are reviewed and feedbacks are given. Mockups can be accessed from [here](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens). | Review| 20 mins | 15 mins |
 | Updated and edited landing page of Wiki. It can be accessed from [here](https://github.com/bounswe/bounswe2024group11/wiki). | Repo | 30 mins |45 mins|
+| Updated my personal efforts according to new rules. | Repo | 45 mins | 45 mins|
 | Updated the RAM according to my personal efforts, which can be seen at [here](https://github.com/bounswe/bounswe2024group11/wiki). | Repo | 30 mins | 30 mins |
 
 
