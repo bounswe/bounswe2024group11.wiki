@@ -6,8 +6,8 @@
 
 ## Professional
 
-* I have been providing digital design services to agencies and products for 6 years, mastering icon, illustrations, and the user interfaces in the process, which will eventually make me as a design engineer.
-* I have been working as a web developer for more than 2 years. I have been involved in a variety of aspects of web, from design systems to landing pages, from email development to end-to-end product development. I am comfortable with using Typescript, React, Next, Remix, Astro, etc. Keen on trying different libraries and frameworks; examples include bun, Elysia, SolidJS, etc. I like discovering different kinds and levels of abstractions.
+* I have been providing digital design services to agencies and products for 6 years, mastering icons, illustrations, and the user interfaces in the process, which will eventually make me a design engineer.
+* I have been working as a web developer for more than 2 years. I have been involved in a variety of aspects of the web, from design systems to landing pages, from email development to end-to-end product development. I am comfortable using Typescript, React, Next, Remix, Astro, etc. Keen on trying different libraries and frameworks; examples include Bun, Elysia, SolidJS, etc. I like discovering different kinds and levels of abstractions.
 * I have familiarity with JS/TS, Python, Java, and C.
 
 ## Hobbies
