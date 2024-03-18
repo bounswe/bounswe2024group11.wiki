@@ -37,7 +37,7 @@
 | Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%236) about deciding on the domain and the requirements | Meeting | 120 min | 60 min |
 | Defined and documented the elicitation questions at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation) | Documentation | 60 min | 30 min |
 | Organized a meeting with Kutay Altintas and asked the elicitation questions | Meeting | 70 min | 60 min |
-| Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237
+| Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237)
  after elicitation to discuss the answers with the group | Meeting | 60 min | 60 min |
 | Identified user requirements and documented them at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) | Documentation | 200 min | 120 min |
 | Reviewed other requirements and scenarios and discussed with other teams at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements-Meeting-%231) | Documentation & Meeting | 60 min | 30 min |
