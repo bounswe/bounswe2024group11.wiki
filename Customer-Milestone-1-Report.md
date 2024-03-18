@@ -106,13 +106,21 @@ You can view each student's personal efforts page [here](https://github.com/boun
 ### Tools Used:
 
 - #### WhatsApp
+We used WhatsApp to do our spontaneous discussions, created polls or shared links.
 - #### Discord
+We used Discord to carry out our subgroup meetings. The topics of these subgroup meetings include creation of scenarios, elicitation of requirements, and creation of the project plan.
 - #### Google Drive
+We used Google Drive to share folders.
 - #### Google Meet
+We used Google Meet to do weekly meetings in which current tasks are assigned to subgroups. This meetings allow us to synchronize our progress.
 - #### GitHub
+Deliverables of the project are located on Github. It has issue with tasks, documentation of research, scenarios, mock-ups, plan and wiki. 
 - #### Project Libre
+It is used to create project plan.
 - #### Google Sheets
+We used Google Drive to save notes.
 - #### Figma
+It is used to create mock-ups.
 
 ### Workflow:
 Problem Occurrence → Create Issue → Assign Somone → Review 
