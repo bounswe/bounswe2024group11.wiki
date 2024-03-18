@@ -70,12 +70,6 @@ Jeff Albertson (also known as Comic Book Guy in Simpsons), is the owner of a com
 
 <img width="1440" alt="See a Comment   Delete Post" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/361d8181-4222-40dd-940b-9fba5f0c0820">
 
---- 
-
-### Delete Post
-
-- After a while, he changes his mind about his post so he deletes it. 
-
 <img width="1440" alt="Delete Post" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/27a0ffae-4491-4f0c-b104-2f8f226869c5">
 
 ---
