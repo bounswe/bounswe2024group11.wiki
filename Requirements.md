@@ -8,7 +8,7 @@
 * __Account:__ An instance associated with the user when a user registers to the system.
 * __Post:__ An instance that has a title, a text, an image (optionally), a publication and an edit date, an author, a comment section, 
 like counter, a list of people that liked the post. 
-* __Author:__ A registered user and the creator of a post. The author can disassociate himself from his post. (bu aşağıdan kaldırılmış? koyunca buradan silelim)
+* __Author:__ A registered user and the creator of a post.
 * __Profile:__ The page where a registered user's username, biography, profile picture, registration date, following list, and follower list are presented.
 * __Mute:__ When a registered user mutes another registered user, he will no longer see posts of the muted user.
 * __Block:__ When a registered user blocks another registered user, the blocked user will no longer see posts of the blocker.
@@ -62,6 +62,11 @@ like counter, a list of people that liked the post.
 
 * 1.1.2.6 Registered users should be able to delete their posts.
   * 1.1.2.6.1 Users should not be able to see a deleted post.
+
+* 1.1.2.7 Registered users should be able to disassociate themselves from their posts.
+  * 1.1.2.7.1 Users should not be able to see the post's author.
+
+
 </details>
 
 <details>
