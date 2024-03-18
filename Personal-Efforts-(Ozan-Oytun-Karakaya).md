@@ -41,3 +41,4 @@
 | Created contact with TA to ask necessary questions for [Milestone 1](https://github.com/bounswe/bounswe2024group11/milestone/1). | General | 20 minutes | 10 minutes
 | Created project plan on ProjectLibre with [Muhammed Emin Çiftçi](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i) and [Arda Vural](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural). | General | 3 hours | 2 hours
 | Documented our [project plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan) on our wiki page with [Muhammed Emin Çiftçi](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i) and [Arda Vural](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural). | Repo | 2 hours | 1 hour
+| Created my [RAM](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix) entries describing my own work. | Repo | 20 minutes | 15 minutes |
