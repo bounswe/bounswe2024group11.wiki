@@ -25,7 +25,9 @@
 
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :----- | :---- | :----- |
-| Something | Research | 25 min | 25 min |
+| Attended the group meeting for project overview and assignment distribution. This meeting was crucial for understanding the project's objectives, timeline, and individual responsibilities moving forward. | Meeting | 1 hour | 70 min |
+| Attended the group meeting for domain evaluation, contributing insights on potential challenges and opportunities in our domain options. The discussion helped refine our project scope and identify key areas for potential applications. | Meeting | 1 hour | 2 hours |
+| Researched the Wikidata API, including its functionalities, how to integrate it into our project, and its benefits for enhancing our application's data richness. This research was [documented](https://github.com/bounswe/bounswe2024group11/wiki/WikiData-API) and shared with the team for consideration in our development strategy. | Research | 3 hours | 3 hours |
 
 ## Week #5 March 12 - March 18
 
