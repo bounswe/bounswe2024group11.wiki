@@ -5,18 +5,21 @@
 
 - Necessary charts describing the process and general partition tasks of projects are listed and explained below.
 
+- You can find the ProjectLibre file of the project plan [here](https://drive.google.com/file/d/1xleMHeXdIUpA67wxehXns0ixfnptn3kM/view?usp=drive_link). 
+
 # Project Plan Scheme (Gantt Chart & Network Chart)
 
 ## Gantt Chart
 
-<img width="1442" alt="gannt chart" src="https://github.com/bounswe/bounswe2024group11/assets/115792721/54981a8d-1fed-4cf6-a66e-ce2bbd8b052b">
+<img width="1345" alt="Screenshot 2024-03-18 at 18 55 48" src="https://github.com/bounswe/bounswe2024group11/assets/101991332/f47658fd-9ebe-4184-8973-ad809a3fc746">
 
 - Here general tasks are shown through the expected timeline of the project. It is important to note that partition of sub-tasks are not completed since details of those are not yet discussed and specified yet at the time of last editing period of this documentation. 
 - In order to catch expected deadlines required by CmpE352 course schedules, non-sequential tasks shall be executed in parallel and those tasks are displayed in Gantt Chart.
 - As an another important note, specified deadlines for tasks and overall project can show elastic behaviors as a result of CmpE352 Course's state of affairs throughout the semester. Therefore, deadlines for tasks include possible error margins for latencies, especially for implementation task.  
 
 ## Network Chart
-<img width="1223" alt="network chart" src="https://github.com/bounswe/bounswe2024group11/assets/115792721/1fb1f22d-d673-4b09-8bc3-a85892d50e13">
+
+<img width="998" alt="Screenshot 2024-03-18 at 18 57 25" src="https://github.com/bounswe/bounswe2024group11/assets/101991332/9fb23b9c-855e-49f7-a9b7-d1acc6c70de5">
 
 - In Network Chart, dependencies among the general are displayed. 
 - There are two review tasks associated with Requirement Specification task and Software Design task. Since reviews can be executed parallel with succeeding tasks, they don't create any sequential dependencies after completion dates.
