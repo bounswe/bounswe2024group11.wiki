@@ -47,4 +47,4 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Keep project repository (readme, templates, etc.) up to date | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ |
 | Get landing page up to date and describe new features | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  ⬜ | 🟩 | ⬜ | ⬜ |  
 | Research SPARQL | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 
-| Share lecture & PS notes (formerly Discord, now) Github Discussions | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Share lecture & PS notes (formerly Discord, now Github Discussions) | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
