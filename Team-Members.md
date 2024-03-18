@@ -82,7 +82,7 @@
 ### Yunus Kağan Aydın
 
 <p align="left">
-<img src="LINK" width="240"/>
+<img src="https://media.licdn.com/dms/image/D4D03AQFKP1rsJDQICw/profile-displayphoto-shrink_800_800/0/1693076489295?e=1716422400&v=beta&t=Gooo5zH4YeExzTHBS6FHFIzMenLFUtI0JsuME9rOFAM" width="240"/>
 </p>
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Yunus-Ka%C4%9Fan-Ayd%C4%B1n) | [Github](https://github.com/yunuskaydin) | [LinkedIn](https://www.linkedin.com/in/yunus-kagan-aydin-b34063222/)
