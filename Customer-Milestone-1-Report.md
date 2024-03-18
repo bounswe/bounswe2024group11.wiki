@@ -68,6 +68,8 @@ You can view each student's personal efforts page [here](https://github.com/boun
 | Created five user scenarios([Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1) [Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2) [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3) [Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4) [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)) with Hasan Kerem Şeker|
 |Updated [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix) according to my [Personal Efforts Page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Ceydanur-%C5%9Een))|
 |Prepared a Resources page for further use. Resource page includes information about conventional commits, semantic versioning, and github doc issues. Resources page can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Helpful-Resources)|
+|Created a bio page for myself including my interests, skills and the contact information. [My bio page](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)|
+|Added my favorite repository to [link](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research) by explaining Github related features|
 
 <br>
 
