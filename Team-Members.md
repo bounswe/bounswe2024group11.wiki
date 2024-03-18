@@ -28,7 +28,7 @@
 ### Hasan Kerem Şeker
 
 <p align="left">
-<img src="LINK" width="240"/>
+<img src="https://github.com/bounswe/bounswe2024group11/assets/95296467/b1c27884-e6bc-4762-945f-3edbae48f027" width="240"/>
 </p>
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Hasan-Kerem-Şeker)) | [Github](https://github.com/hks1444) | [LinkedIn](https://www.linkedin.com/in/hasan-kerem-seker/)
