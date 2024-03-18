@@ -19,7 +19,7 @@
 ### Emre Kılıç
 
 <p align="left">
-<img src="https://private-user-images.githubusercontent.com/65127441/306053992-a5d5a2f1-10ad-460f-a567-1bb5394a3b1a.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTA2MTYwODEsIm5iZiI6MTcxMDYxNTc4MSwicGF0aCI6Ii82NTEyNzQ0MS8zMDYwNTM5OTItYTVkNWEyZjEtMTBhZC00NjBmLWE1NjctMWJiNTM5NGEzYjFhLmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMxNlQxOTAzMDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00OTJhODQ4YjUyODE5MGJkYjI0OWExNTUyNzZiNmY1YTk4MGI3ZmJlYTU2ZGUxYTMwNTEwMzk2ZDcxNmMzNTk3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.5QYBeEM_gvua4u_Q8cY4neThwA1qayUFEEtdl_1vqp4" width="240"/>
+<img src="https://github.com/bounswe/bounswe2024group11/assets/65127441/a5d5a2f1-10ad-460f-a567-1bb5394a3b1a" width="240"/>
 </p>
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Emre-Kılıç) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Emre-Kılıç)) | [Github](https://www.github.com/tenacke) | [LinkedIn](https://www.linkedin.com/in/emrekilic10/)
