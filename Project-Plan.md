@@ -36,13 +36,14 @@
 * "What" part of the user interface(UI) and user experience(UX) design shall be decided.
 ## Implementation
  * Implementation of the design that we decide to do in Software and UI/UX Design step shall be done in the end of this process. 
-  ### User Requiremens Implementation
-   * Accounts requirements, post requirements and user interaction requirements shall be implemented sequantially in that process.
-   * Smaller subtasks such as login implementation should be added to ProjectLibre when the design process ends and we get closer to implementation process.
-  ### System Requiremens Implementation
-   * Authentication requirements, feed requirements, searching and browsing requirements shall be implemented sequentially in that process.
-   * Smaller subtasks should be added to ProjectLibre when the design process ends and we get closer to implementation process.
- * User Requirements and System Requirements shall be implemented parallely and information exchange should be done.
+* ### User Requiremens Implementation
+  * Accounts requirements, post requirements and user interaction requirements shall be implemented sequantially in that process.
+  * Smaller subtasks such as login implementation should be added to ProjectLibre when the design process ends and we get closer to implementation process.
+* ### System Requiremens Implementation
+  * Authentication requirements, feed requirements, searching and browsing requirements shall be implemented sequentially in that process.
+  * Smaller subtasks should be added to ProjectLibre when the design process ends and we get closer to implementation process.
+ 
+* User Requirements and System Requirements shall be implemented parallely and information exchange should be done.
 ## Tests & Bug Fix
  * After the implementation process, the code and other materials shall be tested and the bugs that we encounter shall be fixed and reviewed in order to prevent other potential problems.
 ## Deployment
