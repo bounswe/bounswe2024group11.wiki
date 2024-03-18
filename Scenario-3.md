@@ -64,7 +64,7 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 
 - He edits his profile page.
 
-<img width="1440" alt="Account Settings" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/e3392807-003f-49c4-980b-257417430adb">
+<img width="1440" alt="Account Settings" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/60d8abbc-6cfa-4e57-afdb-d8730bb05c2a">
 
 ---
 
@@ -74,7 +74,7 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 
 - He follows one of his followers.
 
-<img width="1440" alt="See Followers   Follow" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/e276ac43-2b9e-4e28-8714-035a2b46014d">
+<img width="1440" alt="See Followers   Follow" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/b2cc9337-dbf0-48c1-b664-c8c29db8e10c">
 
 ---
 
@@ -82,7 +82,7 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 
 - After that, he checks his following list. He notices one of the users in the list is inactive.
 
-<img width="1440" alt="See Following" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/f661dd44-f81c-486b-8b26-e7f60a8329d8">
+<img width="1440" alt="See Following" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/1aca19a8-4585-4d3a-b154-e77e1fef9c13">
 
 ---
 
@@ -92,6 +92,6 @@ Hasan Yıldırım is a 20-year-old student at a university. After spending some 
 
 - He unfollows that inactive users.
 
-<img width="1440" alt="Profile   Unfollow" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/0603ddae-8b20-4a3e-85b8-2dadd5e67011">
+<img width="1440" alt="Profile   Unfollow" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/bd92b03c-fe93-487c-abdc-0c773e67ed2d">
 
 ---
