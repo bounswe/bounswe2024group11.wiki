@@ -26,23 +26,23 @@
 ## Week 4: 5-11 March
 | Task | Type | Time Taken | Estimated Time |
 | :-------- | :-----:  | :-----: | -----: |
-| Attended the group meeting about the new assignment | Meeting | 70 min | 60 min |
+| Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%235) about the new assignment | Meeting | 70 min | 60 min |
 | Arranged the next meeting about the finalization of the discussions | Organization | 10 min | 10 min |
-| Researched about Semantic Search and Browsers | Research | 30 min | 30 min |
-| Documented the research | Documentation | 25 min | 30 min |
-| Attended the group meeting about deciding on domain and requirements | Meeting | 120 min | 60 min |
+| Researched about Semantic Search and Browsers with Hasan Kerem at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search) | Research | 30 min | 30 min |
+| Documented the research with Hasan Kerem at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search) | Documentation | 25 min | 30 min |
 
 ## Week 5: 12-18 March
 | Task | Type | Time Taken | Estimated Time |
 | :-------- | :-----:  | :-----: | -----: |
-| Attended the group meeting about the requirements | Meeting | 120 min | 60 min |
-| Defined and documented the elicitation questions | Documentation | 60 min | 30 min |
+| Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%236) about deciding on the domain and the requirements | Meeting | 120 min | 60 min |
+| Defined and documented the elicitation questions at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation) | Documentation | 60 min | 30 min |
 | Organized a meeting with Kutay Altintas and asked the elicitation questions | Meeting | 70 min | 60 min |
-| Attended the group meeting after elicitation to discuss the answers with the group | Meeting | 60 min | 60 min |
-| Identified user requirements and documented them | Documentation | 200 min | 120 min |
-| Reviewed other requirements and scenarios and discussed with other teams | Documentation & Meeting | 60 min | 30 min |
-| Updated the RAM according to my personal efforts | Documentation | 20 min | 15 min |
-| Contributed the milestone report |
+| Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237
+ after elicitation to discuss the answers with the group | Meeting | 60 min | 60 min |
+| Identified user requirements and documented them at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) | Documentation | 200 min | 120 min |
+| Reviewed other requirements and scenarios and discussed with other teams at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements-Meeting-%231) | Documentation & Meeting | 60 min | 30 min |
+| Updated the [RAM](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix) according to my personal efforts | Documentation | 20 min | 15 min |
+| Contributed to the [milestone report](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report) by identifying the key points of the decisions and the summary part | | 40 min |
 
 
 
