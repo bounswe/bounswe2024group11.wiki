@@ -50,7 +50,7 @@ Kaito Tanaka is 33 years old manga artist. He began drawing his own manga as soo
 
 - He sees a post of an artist on his feed.
 
-<img width="1440" alt="Sees a Post in Feed" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/d29f0297-d9cf-41bc-9b80-c3b2ff7c066a">
+<img width="1440" alt="Sees a Post in Feed" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/6c93502d-e0cb-4bfb-b2ec-32295e5b126e">
 
 ---
 
@@ -60,10 +60,9 @@ Kaito Tanaka is 33 years old manga artist. He began drawing his own manga as soo
 
 - He comments on the post. 
 
-<img width="1440" alt="Like   Writing a Comment" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/cc2949d6-ff6d-4f1e-b824-346b9ed72b26">
+<img width="1440" alt="Like   Writing a Comment" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/7f1b3a33-7bde-40ba-8a2a-7dc7ab12d577">
 
-<img width="1440" alt="Comment" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/2d9515ae-1ed7-432f-976f-cd748c5e4a0a">
-
+<img width="1440" alt="Comment" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/891df5f2-0ec1-46d9-b29a-a00483f7d063">
 
 ---
 
@@ -71,7 +70,7 @@ Kaito Tanaka is 33 years old manga artist. He began drawing his own manga as soo
 
 - Then the artist answers his comment. This answer inspires him for the first part of his manga.
 
-<img width="1440" alt="Reply" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/129edb25-f38a-463e-91d1-30ff60acbbbb">
+<img width="1440" alt="Reply" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/ccffe376-8922-4454-b3f6-fee465b61620">
 
 ---
 
@@ -79,9 +78,8 @@ Kaito Tanaka is 33 years old manga artist. He began drawing his own manga as soo
 
 - After working on the first part, he creates a post about the characters and the first chapter of his new manga and posts it (He posts a new post with an image). 
 
-<img width="1440" alt="New Post (Image)" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/9382eef5-6582-461d-bdbc-83683c8e32fc">
+<img width="1440" alt="New Post (Image)" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/3c768c18-3fe5-4de1-b5d0-ca76fbb6201f">
 
-<img width="1440" alt="New Post (Image)-1" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/6e92dbd8-1134-4123-a863-48b033ff5778">
-
+<img width="1440" alt="New Post (Image)-1" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/45b38e25-06dc-4908-b5c6-b136df9a473a">
 
 ---
