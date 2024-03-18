@@ -33,16 +33,17 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Search & list feasible domains to select for project | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | 🟨 | ⬜ | 
 | Define requirement elicitation questions | ⬜ | 🟩 | 🟥 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | 
 | Organize a meeting with the staff and ask the questions | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Define requirements for the project | ⬜ | 🟩 | 🟨 | 🟩 | ⬜ | ⬜ |  🟨  | ⬜ | ⬜ |   🟨 | 
+| Define requirements for the project | ⬜ | 🟩 | 🟨 | 🟩 | 🟩 | ⬜ |  🟨  | ⬜ | ⬜ |   🟨 | 
 | Construct project plan | 🟨 | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | 🟨| ⬜ |   ⬜ | 
 | Document the meeting notes | ⬜ | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | ⬜| ⬜ |   🟨 |
 | Document the project plan | 🟨 | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | 🟨| ⬜ |   ⬜ | 
 | Document the research of Well Designed Documented API's | ⬜ | 🟨 | ⬜|  ⬜| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ |   🟨 |  
-| Create Scenarios | ⬜ | 🟨 | 🟩 |  🟨| ⬜ | ⬜ |  ⬜ | ⬜| 🟩 | 🟩 | 
+| Create Scenarios | ⬜ | 🟨 | 🟩 |  🟨| 🟩 | ⬜ |  ⬜ | ⬜| 🟩 | 🟩 | 
 | Research and Document Semantic Search | ⬜ | ⬜ | 🟨 | 🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
 | Research and Document Wikidata API | 🟨 | ⬜ | ⬜ | ⬜ | 🟨| ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
 | Create a helpful resources page (Git, Github, Commits, Versioning) | ⬜ | 🟨 | ⬜| ⬜ | ⬜ | ⬜ |  ⬜ | ⬜| 🟩 | ⬜ | 
 | Create UI mockups | 🟩 | 🟩 | ⬜ | 🟩 | 🟨 | ⬜ |  ⬜ | ⬜ | 🟥 | 🟩 | 
+| Put UI mockups to scenario pages in a flow | ⬜ | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ |  ⬜ | ⬜ | 🟩 | ⬜ | 
 | Keep home page and sidebar up to date | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |  ⬜ | 🟨 | 🟥 | 🟩 | 
 | Keep project repository (readme, templates, etc.) up to date | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ |
 | Get landing page up to date and describe new features | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  ⬜ | 🟩 | ⬜ | ⬜ |  
