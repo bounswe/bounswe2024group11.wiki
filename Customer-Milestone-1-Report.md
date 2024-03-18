@@ -4,14 +4,14 @@ This is the first milestone report for the `bounswe2024group11` team.
 It includes a summary of what we have done so far, our project plan in a detailed manner, work done by each team member, and the tools we have benefitted.  
 
 ## 1. Executive Summary
+
+### 1.a) Summary & Status
   * We have decided our project domain as comics.
-  * We have prepared and asked some requirement elicitation questions.
+  * We have prepared and asked some requirement elicitation questions in the meeting with the staff.
   * We have documented the requirements.
   * We have created 5 different scenarios.
-  * We have created 
-### 1.a) Summary & Status
-
-Currently, we have settled on the domain Comics. The elicitation questions are identified and requirements are specified. We created our scenarios and mock-ups.
+  * We have created the mock-up screens for each step in the scenarios.
+  * We have created a project plan.
 
 ### 1.b) Deliverables
 
@@ -21,11 +21,11 @@ Currently, we have settled on the domain Comics. The elicitation questions are i
 
 ### 1.c) Decisions
 
-- Simplicity of issue and issue templates. We want to be direct and succinct.
+- Simplicity of issues and issue templates. We want to be direct and succinct.
 - Weekly meetings on Google Meet, and subgroup meetings on Discord. Separation of concerns.
 - Comics over Chess: We have checked WikiData and changed our domain to Comics because of WikiData searchability, and content richness.
 - Only desktop flows: We used a mobile-first approach to designs so that our customers can easily extrapolate what they see in a desktop view to a mobile view.
-- Reviewer: We decided to assign at least one reviewer to further issues besides the assignees.
+- Reviewer: We decided to assign at least one reviewer to future issues besides the assignees.
 
 ### 1.d) Challenges met
 
@@ -55,52 +55,105 @@ You can view each student's personal efforts page [here](https://github.com/boun
 | Task |
 | Task |
 
+
+<br>
+
 | Ceydanur Şen |
 |:-----------------|
 | Task |
 | Task |
 
+<br>
+
 | Emre Kılıç |
 |:-----------------|
-| Task |
-| Task |
+| Researched about Semantic Search and documented with Hasan Kerem at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search) |
+| Defined the requirement elicitation questions. Can be seen at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation) |
+| Organized the meeting with Kutay Altintas and asked the elicitation questions. Documented the answers at the [elicitation](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation) page.  |
+| Specified the user requirements. Can be seen at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) |
+| Contributed to the milestone report in Executive Summary and Evaluation part. Can be seen at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report) |
+
+<br>
 
 | Hasan Kerem Şeker |
 |:-----------------|
-| Task |
-| Task |
+| Created my [bio page](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker)|
+| Created my [personal efforts page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Hasan-Kerem-%C5%9Eeker))|
+| Created five user scenarios([Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1) [Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2) [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3) [Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4) [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)) with Ceydanur Şen|
+| Documented the research for [Semantic Search](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search)|
+| Took notes during the PS at March 18 and posted it on [GitHub](https://github.com/bounswe/bounswe2024group11/discussions/76#discussioncomment-8827760)|
+| Contributed to the [milestone report](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report) in Executive Summary and Evaluation of Tools and Processes.|
+| Updated [RAM document](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix) to reflect my efforts|
+| Contributed and review [issue templates](https://github.com/bounswe/bounswe2024group11/tree/main/.github/ISSUE_TEMPLATE) and [README](https://github.com/bounswe/bounswe2024group11/blob/main/README.md)|
+
+<br>
 
 | Muhammed Emin Arayıcı |
 |:-----------------|
 | Task |
 | Task |
 
+<br>
+
 | Muhammet Emin Çiftçi |
 |:-----------------|
 | Task |
 | Task |
 
+<br>
+
 | Mücahit Erdoğan Ünlü |
 |:-----------------|
-| Task |
-| Task |
+| Created Git Tutorial. The tutorial can be viewed at [link](https://github.com/bounswe/bounswe2024group11/wiki/Git-Tutorial) |
+| Determined domain selection criteria with Muhammet Emin Çiftçi. The document can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation) |
+| Prepared system requirements. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#12-system-requirements)|
+| Prepared the glossary for requirements. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#-glossary)|
+| Created RAM table. The table can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)|
+| Contributed to the milestone report in Executive Summary and Evaluation part. Can be seen at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report) |
+
+<br>
 
 | Ozan Oytun Karakaya |
 |:-----------------|
 | Task |
 | Task |
 
+<br>
+
 | Ümit Can Evleksiz |
 |:-----------------|
-| Created issue templates and template configurator |
-| Created a readme page in the repository, summarized the team and the project | 
-| Created Wiki home page (landing page) and modified as we progress. i.e. add team members' bio and efforts |
+| Created [issue templates](https://github.com/bounswe/bounswe2024group11/issues/new/choose) and [template configurator](https://github.com/bounswe/bounswe2024group11/tree/main/.github/ISSUE_TEMPLATE) |
+| Bootstrapped a bio page template and created my own [bio page](https://github.com/bounswe/bounswe2024group11/wiki/%C3%9Cmit-Can-Evleksiz) |
+| Created a [readme page](https://github.com/bounswe/bounswe2024group11/blob/main/README.md) in the repository, summarized the team and the project, and updated it when necessary | 
+| Created our [Wiki home page](https://github.com/bounswe/bounswe2024group11/wiki) (landing page) and modified as we progress. i.e. add team members' bio and efforts |
 | Created image assets for the Wiki |
+| Set up a drive folder, store assets such as meeting notes draft document and tutorial-esque video |
+| Created Wiki Sidebar and changed and reorganized it as we add more pages. |
+| Added 3 repositories to our collaborative [repo research](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research) page, and wrote descriptions for them (You Don't Know JS, react-router-typesafe, and Astro.)
+| Initialized Github Projects and Github Discussions, published discussion questions and |
+| Create a [Mail Addresses](https://github.com/bounswe/bounswe2024group11/wiki/Member-Mail-Adresses) Wiki document |
+| Led weekly meetings, keep track of the agenda |
+| Kept track of the progresses of the issues, fixed typos and grammar mistakes |
+| Found and discussed example domains for the project |
+| Modified [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan) page to reflect the changes on our workflow |
+| Created Figma team, invited team members in it, and initalized our Figma project |
+| Designed an application logo, made design & branding decisions. These are briefly mentioned in the [Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens) |
+| Designed 20+ [mockup screens](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens), designed subpages and modals to fit the 5 [user scenarios](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2) |
+| Contributed to the [Customer Milestone 1](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report) Report by ways of creating an outline, writing the status of the project & deliverabes, listing out the tools we have empowered,  adding decisions and difficulties encountered, and my personel efforts. |
+| Added my personal efforts to [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)|
+
+<br>
 
 | Yunus Kağan Aydın |
 |:-----------------|
-| Task |
-| Task |
+|Created [bio page](https://github.com/bounswe/bounswe2024group11/wiki/Yunus-Ka%C4%9Fan-Ayd%C4%B1n)|
+|Created [personal efforts page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Yunus-Ka%C4%9Fan-Ayd%C4%B1n))|
+| Wrote the meeting notes [#3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233) [#4](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234) [#5](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%235) [#7](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237)|
+| Specified the [performance requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#21-performance-requirements)|
+| Specified the [security requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#22-security-requirements) |
+| Specified the [compatibility requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#23-compatibility-requirements) |
+| Documented the research of [Well Designed Documented API's](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's) |
+| Added my personal efforts to [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)|
 
 ---
 
@@ -109,27 +162,80 @@ You can view each student's personal efforts page [here](https://github.com/boun
 ### Tools Used:
 
 - #### WhatsApp
-  - We used WhatsApp to do our spontaneous discussions, created polls, or shared links.
+  - We used WhatsApp to do our spontaneous discussions and urgent communication, and to share polls or links.
+  - We organized our discussions mostly on Whatsapp. This can make discussions untraceable. We should consider using Github Discussions for more organized and traceable discussions.
 - #### Discord
   - We used Discord to carry out our subgroup meetings. The topics of these subgroup meetings include the creation of scenarios, elicitation of requirements, and creation of the project plan.
+  - We also used Discord to get in contact with the instructors to ask our questions and arrangements.
 - #### Google Drive
-  - We used Google Drive to share folders and draft files.
+  - We used Google Drive to share folders and draft files. We kept our ProjectLibre documents here.
 - #### Google Meet
-  - We used Google Meet to do weekly meetings in which current tasks are assigned to subgroups. These meetings allowed us to synchronize our progress.
+  - We used Google Meet to do weekly meetings in which current tasks are assigned to subgroups. These meetings allowed us to synchronize our progress. Google Meet is compatible with Google Calendar, which is used to schedule not only CMPE352 but all of our workflow.
 - #### GitHub
-  - The deliverables of the project are located on GitHub. It has issues with tasks, documentation of research, scenarios, mock-ups, plans, and wiki. 
+  - The deliverables of the project are populated on GitHub Wiki. Our repository has issues linked with assignees and reviewers. 
+  - We have a research section to keep documentation of our research. Our repository also stored the project requirements, scenarios, mock-ups, and plans in Github Wiki
+  - We also have GitHub Discussions and GitHub Project pages.
 - #### Project Libre
-  - It is used to create the project plan.
+  - It is used to create the project plan and Gantt Chart.
 - #### Google Sheets
   - We used Google Sheets to save draft meeting notes.
 - #### Figma
-  - It is used to create mock-ups.
+  - We have a Figma team/workspace where we do ideation and create our designs. UI mockups and repository image assets are created within Figma.
+- #### HackMD
+  - HackMD helped us collaboratively edit md documents, allowing us to contribute into the milestone report page without any blockage or conflicts. 
 
-### Workflow:
-Problem Occurrence → Create Issue → Assign Someone → Review 
+### Meeting Notes Workflow: 
+Mark general information → Checkbox the participants → 
 
-See [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan) for details
+### Issue Workflow:
+Problem Occurrence → Create Issue → Assign Someone → Review → Complete
+
+### Some Design Decisions
+
+#### Issue Templates:
+We have mainly used simple todo issues, where it is required to specify a description and acceptance criteria. Along the way we have also incorporated "reviewer" in our issues. 
+
+#### Issue Labels:
+We have categorized our issue labels under a few super-titles:
+**`app:`**, **`pri:`**, **`type`**, each of which are associated with different subcategories.
+
+(i.e. **`app:backend`**, **`type:repo`**, **`pri:high`**)
+
+#### Wiki Pages:
+We have made an extensive use of tables and emoticons in our documents for better readability and semantics.
+
+#### Mockups:
+In the mobile version of the mockups, the content within the central container remains unchanged, but the navigation bar is reduced in size. The “new post” button is designed similarly to the floating action buttons seen in Google Products.  Our central container’s size varies between 440 and 480 pt, depending on the content. This can be effectively scaled down to 360px width with appropriate adjustments in font size and spacing. Thus, our desktop version includes all elements found in the mobile version.  
+
+### Helpful Links
+| Relevant Wiki Pages |
+| ---- |
+| [Team Members](https://github.com/bounswe/bounswe2024group11/wiki/Team-Members) |
+| [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan) 
+| [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)
+|[Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
+| [Requirement Elicitation](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation)
+| [Mockups](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens)
+| [User Scenarios (Scenario 1)](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1)|
+
+Visit our [Wiki](https://github.com/bounswe/bounswe2024group11/wiki) to see our documents on **Research** and **Meetings** as well as the other Scenarios.
+
  
 ## Retrospective 
-We didn't make use of peer reviews at its full capacity for the first portion of this milestone. We also did our meeting as a whole instead of multiple submeetings in the first portion of this milestone.
 
+### Possible Improvements
+
+- We didn't make use of peer reviews at its full capacity for the first portion of this milestone. We also did our meeting as a whole instead of multiple submeetings in the first portion of this milestone.
+- Some of the meetings were in an indecisive atmosphere, where we could not simple sort everything out and create action items. These long meetings are presumably to be eliminated and replaced by a sequence of short and more frequent meetings
+- Semantic search for the mockup screens were not taken into account at the first stage of the user scenario and designs.
+- We couldn't pay enough attention to our research pages. We instead spent most of our time learning and understanding the topic, lacking the documentation part. To put it shortly, we could have documented our research better.
+- .
+
+### Accomplishments
+
+- Overall responsibility and availability of the team was top-notch
+- Issue usage was on point and effective. We had a good quality and quantity of issues opened and closed throughout the process
+- Our project has a very distinctive design, look and feel overall.
+- All 10 team members were reliable when it comes to finishing the tasks.
+- No AWOL :) Everyone was in the call, or known to be unavailable beforehand
+- 
