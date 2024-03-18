@@ -44,10 +44,20 @@ It includes a summary of what we have done so far, our project plan in a detaile
 
 ## 2. Project Plan
 
-We have created our project plan in ProjectLibre and displayed it in our Wiki.
-It can be found in this link.
+We have created our project plan in ProjectLibre and displayed it in our [Wiki](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan).
+ProjectLibre file describing the project plan can be accessible via this [link](https://drive.google.com/file/d/1xleMHeXdIUpA67wxehXns0ixfnptn3kM/view?usp=drive_link).
 
-Our project plan consists of ...
+We have created our project plan by determining general tasks and distributing them throughout the 2 month period starting from Milestone 1 date.
+
+Workflow of our project plan can be summarized as:
+- Software Design -> UI / UX Design -> Implementation -> Tests & Bug Fixes -> Deployment
+
+Since **Implementation Task** is the most generalized and time-consuming one, we have also distributed it onto sub-tasks defined by our comprehensive work of requirement specification. 
+- It consists of two main sub-tasks: **User Requirements Implementation** and **System Requirements Implementation**.
+- It is important to note that these two tasks will be conducted parallel since their sub-tasks are highly correlated and must be executed sequentially to proceed to next steps.
+- In addition, **Non-Functional Requirements Implementation Task** is distributed on a time period starting from beginning of **Implementation Task** ending with the **Deployment Task** since *Security*, *Performance* and *Compatibility* related tasks will always be under our development scope of the project starting from **Implementation Task**.
+
+As it is stated above, *Gantt Chart* and *Network Chart* describing our project plan can be viewed using the links above in order to understand links between the tasks and parallel executions dates of them.
 
 ---
 
@@ -123,8 +133,14 @@ You can view each student's personal efforts page [here](https://github.com/boun
 
 | Ozan Oytun Karakaya |
 |:-----------------|
-| Task |
-| Task |
+| Created the [Project Plan](https://drive.google.com/file/d/1xleMHeXdIUpA67wxehXns0ixfnptn3kM/view?usp=drive_link) with Muhammet Emin Çiftçi and Arda Vural.|
+| Documented our [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan) on our Wiki Page with Muhammet Emin Çiftçi and Arda Vural.|
+| Made research about feasible domains for our project selection (can be tracked [here](https://github.com/bounswe/bounswe2024group11/issues/54)), presented my list of ideas in [Meeting #5](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%235).
+|Contributed to Milestone 1 Report by documenting the [Project Plan section](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report#2-project-plan).|
+|Created [my bio page](https://github.com/bounswe/bounswe2024group11/wiki/Ozan-Oytun-Karakaya) for myself including my interests, skills and the contact information. |
+|Created [Repository Research Page](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research) in our wiki and created my [entry](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research#-pandas) where I inspect my favorite repository.
+| Update my entries on [RAM](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix) Table.|
+| Documented [my personal efforts page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Efforts-(Ozan-Oytun-Karakaya)) according the guided template.|
 
 <br>
 
