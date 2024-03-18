@@ -9,8 +9,11 @@
 ## 🧑🏼‍💻 Team
 
 - [Team Members](https://github.com/bounswe/bounswe2024group11/wiki/Team-Members)
+
 - [Mail Addresses](https://github.com/bounswe/bounswe2024group11/wiki/Member-Mail-Adresses)
+
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
+
 - [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)
 
 ## 📆 Meeting Notes
@@ -30,12 +33,13 @@
 
 ## 📚 Resources
 
-- [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
 - [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)
 - [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
-- [Questions for Requirement Elicitation](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation)
+- [Requirement Elicitation](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation)
+
 - [Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens)
+
 - [Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1)
 - [Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2)
 - [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3)
@@ -44,6 +48,8 @@
 
 
 ## 🔎 Research
+
+- [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Helpful-Resources)
 
 - [Git Tutorial](https://github.com/bounswe/bounswe2024group11/wiki/Git-Tutorial)
 - [Repo Research](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research)
@@ -56,5 +62,6 @@
 ## 🗂️ Templates
 
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-Notes-Template)
+
 - [Personal Efforts Template](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Efforts-Template)
 - [Issue Templates](https://github.com/bounswe/bounswe2024group11/tree/main/.github/ISSUE_TEMPLATE)
