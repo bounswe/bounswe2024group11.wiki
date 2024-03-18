@@ -16,7 +16,7 @@
 | Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
 |Modified my repo on the research page to include more details and explained the Github related features of [TheAlgorithms/Python](https://github.com/subbarayudu-j/TheAlgorithms-Python) such as issue and wiki page usage. Updated repository research can be seen [here](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research).  | Research | 1 hour |
-|Updated Efforts Page according to the template [link](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-%28Ceydanur-%C5%9Een%29/_edit). | Repo | 30 minutes |
+|Updated Efforts Page according to the template [link](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Ceydanur-%C5%9Een). | Repo | 30 minutes |
 |Participated in the weekly group meeting, contributing to the discussion on project assignment and task allocation. [meeting 2](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%232) | General | 1 hour | 1 hour |
 
 ## Week 3: (27 Feb-4 March)
