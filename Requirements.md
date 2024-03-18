@@ -119,26 +119,14 @@ like counter, a list of people that liked the post.
   * 1.2.3.3 The system shall hash users' authentication information.
 </details>
 
-<details>
-  <summary>1.2.4 Web and Mobile API</summary>
-
-  * 1.2.4.1 The system shall provide an API that Web clients will consume. 
-  * 1.2.4.2 The system shall provide an API that Mobile clients will consume.  
-  
-</details>
-
-
-
 ## ✨ 2. Non-functional Requirements
-<!--- We can ask for further info about how to decide limitations (i.e. Is this okay?: The system shall return the search result under 1 sec --->
 ### 2.1 Performance Requirements
-  
   
 <details>
   <summary>2.1.1 Response Time</summary>
 
- * 2.1.1.1 The system should respond in at most 3 seconds.
- * 2.1.1.2 The system should search queries in at most 5 seconds.
+ * 2.1.1.1 The system-user interaction should respond in at most 5 seconds.
+ * 2.1.1.2 The system-network interaction should result in at most 10 seconds.
 
 </details>
 <details>
@@ -158,12 +146,6 @@ like counter, a list of people that liked the post.
 
 </details>
 
-<details>
-  <summary>2.2.2 Disaster Recovery</summary>
-
- * 2.2.2.1 The system should have a plan for recovering the system and data in the event of catastrophic failures, including backup and restore procedures, failover mechanisms, and data replication strategies.
-</details>
-
 ### 2.3 Security Requirements
 
 <details>
@@ -176,7 +158,7 @@ like counter, a list of people that liked the post.
 <details>
   <summary>2.3.2 Authorization</summary>
 
- * 2.3.2.1 The system should have control policies and permissions to restrict users' actions and data access based on their roles, privileges, and responsibilities.
+ * 2.3.2.1 The system should prevent unauthorized access to accounts.
 
 </details>
 
@@ -208,21 +190,4 @@ like counter, a list of people that liked the post.
  * 2.4.2.1 The system should support Android version 14 or later. 
 </details>
 
-### 2.5 General Constraints
-
-<details>
-  <summary>2.5.1 Photo Size Constraint</summary>
-
- * 2.5.1.1 The system should allow photos of a maximum size of 1MB.
-</details>
-
-<details>
-  <summary>2.5.2 Character Length Constraint</summary>
-
- * 2.5.2.1 The system should accommodate posts up to 1000 characters in length.  
-</details>
-
-
-
 <!--- 3. Additional notes for future (will be deleted) --->
-<!--- tüm non-functional maddelere should koydum default olarak önerilere göre shall yapabiliriz --->
