@@ -27,8 +27,8 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Initials                                                           | AV  | CŞ  | EK  | HKŞ | MEA | MEÇ | MEÜ | OOK | ÜCE | YKA | 
 |--------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Research and evaluate a GitHub repo | 🟨  | 🟨  |🟨 | 🟨 |🟨 | 🟨 |🟨 | 🟨 |🟨 | 🟨 |
-| Create a Git Tutorial | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 🟨 | 🟨 | 
-| Create RAM table | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 🟨 | 🟨 | 
+| Create a Git Tutorial | 🟩 | 🟩|  🟩 | 🟩|  🟩 | 🟩| 🟥 | 🟩 | 🟩| 🟩 |
+| Create RAM table | 🟩 | 🟩|  🟩 | 🟩|  🟩 | 🟩| 🟥 | 🟩 | 🟩| 🟩 |
 | Determine the domain selection criteria | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Search & list feasible domains to select for project | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | 🟨 | ⬜ | 
 | Define requirement elicitation questions | ⬜ | 🟩 | 🟥 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | 
