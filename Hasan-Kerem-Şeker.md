@@ -1,3 +1,6 @@
+
+![image](https://github.com/bounswe/bounswe2024group11/assets/95296467/b1c27884-e6bc-4762-945f-3edbae48f027)
+
 ## About Me
 * I am a Computer Engineering junior at Bogazici University. 
 ## Skills
