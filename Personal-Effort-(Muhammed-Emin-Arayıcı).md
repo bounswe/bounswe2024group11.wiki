@@ -5,7 +5,7 @@
 | Participated in the weekly group meeting, contributing to the discussion on project assignment and task allocation. | Meeting | 1.5 hours | 1.5 hours |
 | Created and self-assigned my first issue on GitHub, detailing the need for a new feature in the project's navigation system. | Good first issue | 5 min | 5 min |
 | Developed a bio page for the project wiki, providing a comprehensive background on my role, expertise, and contributions to the project. | Repo | 30 min | 1 hour |
-| Explored the repository of Pynecone on GitHub, identifying potential integration opportunities and innovative features that could be adapted for our project. Also, explored how they use their repo interms of issues, wiki, etc. | Research | 2 hours | 1.5 hours |
+| Explored the repository of Pynecone on GitHub, identifying potential integration opportunities and innovative features that could be adapted for our project. Also, explored how they use their repo interms of issues, wiki, etc. Check it [here](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research). | Research | 2 hours | 1.5 hours |
 | Studied Git commit conventions and semantic versioning to ensure our project adheres to industry standards, improving our version control practices. | Research | 2 hours | 3.5 hours |
 | Reviewed a summary of [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) provided by my custom GPT tool, [Video Transcript Summarizer](https://chat.openai.com/g/g-VLsgla0ce-video-transcript-summarizer), enhancing my understanding of Git concepts. | Research | 30 min | 30 min |
 
