@@ -1,7 +1,7 @@
 ### Arda Vural
 
 <p align="left">
-<img src="https://private-user-images.githubusercontent.com/102807342/306295197-8da65441-470c-4978-b803-d878afea80ec.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTA2MTYxMzAsIm5iZiI6MTcxMDYxNTgzMCwicGF0aCI6Ii8xMDI4MDczNDIvMzA2Mjk1MTk3LThkYTY1NDQxLTQ3MGMtNDk3OC1iODAzLWQ4NzhhZmVhODBlYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMxNlQxOTAzNTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wNzQyNTY2YTE1NDRhZWJlZDUzODEwZjYwNzZiZmY2OTU5MTRlMGQ4OGZkOGY5NmVhOGU4OTcyNGYyZDQ4Y2UyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.vXWtrkvZWlzbOdAec6_lcdkHrwwkAqFcFG7wKKKNn8Q" width="240"/>
+<img src="https://github.com/bounswe/bounswe2024group11/assets/102807342/79453985-90c4-4074-95bb-259ec352410a" width="240"/>
 </p>
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Arda-Vural)) | [Github](https://www.github.com/ArdaVural) | [LinkedIn](https://www.linkedin.com/in/ardavural)
