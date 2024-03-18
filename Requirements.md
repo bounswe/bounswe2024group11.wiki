@@ -137,15 +137,6 @@ like counter, a list of people that liked the post.
 
 </details>
 
-### 2.2 Reliability Requirements
-
-<details>
-  <summary>2.2.1 Availability</summary>
-
- * 2.2.1.1 The system should have a specified level of availability, including uptime targets and acceptable downtime for maintenance and upgrades.
-
-</details>
-
 ### 2.3 Security Requirements
 
 <details>
