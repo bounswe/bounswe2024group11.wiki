@@ -41,7 +41,7 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Create Scenarios | ⬜ | 🟨 | 🟩 |  🟨| ⬜ | ⬜ |  ⬜ | ⬜| 🟩 | 🟩 | 
 | Research and Document Semantic Search | ⬜ | ⬜ | 🟨 | 🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
 | Research and Document Wikidata API | 🟨 | ⬜ | ⬜ | ⬜ | 🟨| ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
-| Create a resource page | ⬜ | 🟨 | ⬜| ⬜ | ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
+| Create a helpful resources page (Git, Github, Commits, Versioning) | ⬜ | 🟨 | ⬜| ⬜ | ⬜ | ⬜ |  ⬜ | ⬜| 🟩 | ⬜ | 
 | Create UI mockups | 🟩 | 🟩 | ⬜ | ⬜ | 🟨 | ⬜ |  ⬜ | ⬜ | 🟥 | 🟩 | 
 | Keep home page and sidebar up to date | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |  ⬜ | 🟨 | 🟥 | 🟩 | 
 | Keep project repository (readme, templates, etc.) up to date | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ |
