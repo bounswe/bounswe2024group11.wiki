@@ -7,6 +7,8 @@ It includes a summary of what we have done so far, our project plan in a detaile
 
 ### 1.a) Summery & Status
 
+Currently, we have settled on the domain Comics. ...
+
 ### 1.b) Deliverables
 
 - Our Wiki is in a well-established and well-navigatable state. We have a functioning Sidebar and a descriptive landing page.
@@ -22,7 +24,6 @@ It includes a summary of what we have done so far, our project plan in a detaile
 
 - Domain change.
 
-
 ### 1.d) Challenges met
 
 - First domain being not rich enough in terms of WikiData content. Domain change required double work on most of ends such as requirements, and user scenarios.
@@ -31,12 +32,6 @@ It includes a summary of what we have done so far, our project plan in a detaile
 - Meetings taking too much time
 - Trying to "glue" 5 user scenarios and mockups was an exhausting task.
 
-(a) Summary of project and overall status
-(b) List the status of deliverables
-(c) Decisions and choices you have made and your assessment regarding them. These include, but are not limited to, conventions and choices related to issue management, meetings, and wiki documentation)
-(d) Challenges you have met as a group (if any), and how you have or plan to overcome them
-
-Currently, we have settled on the domain Comics. ...
 
 ---
 
@@ -51,6 +46,58 @@ Our project plan consists of ...
 
 ## 3. Personal Efforts
 You can view each student's personal efforts page [here](https://github.com/bounswe/bounswe2024group11/wiki#-contributors)
+
+| Arda Vural |
+|:-----------------|
+| Task |
+| Task |
+
+| Ceydanur Şen |
+|:-----------------|
+| Task |
+| Task |
+
+| Emre Kılıç |
+|:-----------------|
+| Task |
+| Task |
+
+| Hasan Kerem Şeker |
+|:-----------------|
+| Task |
+| Task |
+
+| Muhammed Emin Arayıcı |
+|:-----------------|
+| Task |
+| Task |
+
+| Muhammet Emin Çiftçi |
+|:-----------------|
+| Task |
+| Task |
+
+| Mücahit Erdoğan Ünlü |
+|:-----------------|
+| Task |
+| Task |
+
+| Ozan Oytun Karakaya |
+|:-----------------|
+| Task |
+| Task |
+
+| Ümit Can Evleksiz |
+|:-----------------|
+| Created issue templates and template configurator |
+| Created a readme page in the repository, summarized the team and the project | 
+| Created Wiki home page (landing page) and modified as we progress. i.e. add team members bio and efforts |
+| Created image assets for the Wiki |
+
+| Yunus Kağan Aydın |
+|:-----------------|
+| Task |
+| Task |
 
 ---
 
