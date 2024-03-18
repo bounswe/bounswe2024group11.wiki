@@ -30,20 +30,17 @@
 
 | Task | Type | Estimated Time| Time Taken |
 | :-------- | :-----:  | :-----:  |-----: |
-|Participated in the first group meeting for project overview | General | 1 hour | 1 hour | <!-- Copy this part for all entries -->
-|Participated in the group meeting for domain specification| General | 1 hour | 2 hour |
-|Researched how a Well Designed and Documented API should be with my pair| Research | 45 minutes | 1 hour |
-|Participated in PS | General | 1 hour | 1 hour |
-|Learned the required information researched and documented by the other group members | Research | 30 minutes | 1 hour |
+|Researched how a Well Designed and Documented API should be with Yunus Kağan Aydın. The resulting API documentation can be seen at [here](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's).| Research | 45 minutes | 1 hour |
+|Learned the required information researched and documented by the other group members such as [semantic search](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search) | Research | 30 minutes | 1 hour |
 
-## Week 4: 12-18 March
+## Week 5: 12-18 March
 | Task                                                      | Type      | Estimated Time | Time Taken |
 |-----------------------------------------------------------|-----------|----------------|------------|
-| Attended the group meeting | Meeting | 1 hour | 2 hours |
-| Attended the group meeting about domain change | Meeting | 1 hour | 1 hour |
-| Created scenarios for the previous topic (Chess) | Repo | 2 hours | 3 hours |
-| Created scenarios for the current topic (Comics) | Repo | 2 hours | 3 hours |
-| Gave feedback to the requirement elicitation and specification process | Documentation & Meeting | 30 minutes | 30 minutes |
-| Updated the RAM according to reflected my personal efforts | Documentation | 5 minutes | 5 minutes |
+| Created scenarios for the previous topic (Chess) with Hasan Kerem Şeker | Repo | 2 hours | 3 hours |
+| Created scenarios for the current topic (Comics) with Hasan Kerem Şeker. The resulted scenarios can be seen [scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1), [scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2), [scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3), [scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4), [scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5) | Repo | 2 hours | 3 hours |
+| Gave feedback to the requirement elicitation and specification process  | Documentation & Meeting | 30 minutes | 30 minutes |
+| Updated the [RAM](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix) according to reflected my personal efforts | Documentation | 5 minutes | 5 minutes |
+| Updated [My Efforts Page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Ceydanur-%C5%9Een)) to include links and more specification according to the provided documentation specification  | Repo | 20 minutes | 30 minutes |
+
 
 
