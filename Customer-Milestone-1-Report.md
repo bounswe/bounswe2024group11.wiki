@@ -5,9 +5,9 @@ It includes a summary of what we have done so far, our project plan in a detaile
 
 ## 1. Executive Summary
 
-### 1.a) Summery & Status
+### 1.a) Summary & Status
 
-Currently, we have settled on the domain Comics. ...
+Currently, we have settled on the domain Comics. The elicitation questions are identified and requirements are specified. We created our scenarios and mock-ups.
 
 ### 1.b) Deliverables
 
@@ -19,15 +19,14 @@ Currently, we have settled on the domain Comics. ...
 
 - Simplicity of issue and issue templates. We want to be direct and succinct.
 - Weekly meetings on Google Meet, and subgroup meetings on Discord. Separation of concerns.
-- Comics over Chess: WikiData searchability, and content richness.
+- Comics over Chess: We have checked WikiData and changed our domain to Comics because of WikiData searchability, and content richness.
 - Only desktop flows: We used a mobile-first approach to designs so that our customers can easily extrapolate what they see in a desktop view to a mobile view.
-
-- Domain change.
+- Reviewer: We decided to assign at least one reviewer to further issues besides the assignees.
 
 ### 1.d) Challenges met
 
-- First domain being not rich enough in terms of WikiData content. Domain change required double work on most of ends such as requirements, and user scenarios.
-- Understanding semantic search, its use cases and its implications to our project.
+- The first domain is not rich enough in terms of WikiData content. Domain change required double work on most of the ends such as requirements, and user scenarios.
+- Understanding semantic search, its use cases, and its implications for our project.
 - The false idea that we all have to be in every meeting hindered us
 - Meetings taking too much time
 - Trying to "glue" 5 user scenarios and mockups was an exhausting task.
@@ -91,7 +90,7 @@ You can view each student's personal efforts page [here](https://github.com/boun
 |:-----------------|
 | Created issue templates and template configurator |
 | Created a readme page in the repository, summarized the team and the project | 
-| Created Wiki home page (landing page) and modified as we progress. i.e. add team members bio and efforts |
+| Created Wiki home page (landing page) and modified as we progress. i.e. add team members' bio and efforts |
 | Created image assets for the Wiki |
 
 | Yunus Kağan Aydın |
@@ -106,27 +105,27 @@ You can view each student's personal efforts page [here](https://github.com/boun
 ### Tools Used:
 
 - #### WhatsApp
-We used WhatsApp to do our spontaneous discussions, created polls or shared links.
+  - We used WhatsApp to do our spontaneous discussions, created polls, or shared links.
 - #### Discord
-We used Discord to carry out our subgroup meetings. The topics of these subgroup meetings include creation of scenarios, elicitation of requirements, and creation of the project plan.
+  - We used Discord to carry out our subgroup meetings. The topics of these subgroup meetings include the creation of scenarios, elicitation of requirements, and creation of the project plan.
 - #### Google Drive
-We used Google Drive to share folders.
+  - We used Google Drive to share folders and draft files.
 - #### Google Meet
-We used Google Meet to do weekly meetings in which current tasks are assigned to subgroups. This meetings allow us to synchronize our progress.
+  - We used Google Meet to do weekly meetings in which current tasks are assigned to subgroups. These meetings allowed us to synchronize our progress.
 - #### GitHub
-Deliverables of the project are located on Github. It has issue with tasks, documentation of research, scenarios, mock-ups, plan and wiki. 
+  - The deliverables of the project are located on GitHub. It has issues with tasks, documentation of research, scenarios, mock-ups, plans, and wiki. 
 - #### Project Libre
-It is used to create project plan.
+  - It is used to create the project plan.
 - #### Google Sheets
-We used Google Drive to save notes.
+  - We used Google Sheets to save draft meeting notes.
 - #### Figma
-It is used to create mock-ups.
+  - It is used to create mock-ups.
 
 ### Workflow:
-Problem Occurrence → Create Issue → Assign Somone → Review 
+Problem Occurrence → Create Issue → Assign Someone → Review 
 
 See [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan) for details
  
 ## Retrospective 
-We didn't make use of peer reviews at its full capacity for the first portion of this milestone
+We didn't make use of peer reviews at its full capacity for the first portion of this milestone. We also did our meeting as a whole instead of multiple submeetings in the first portion of this milestone.
 
