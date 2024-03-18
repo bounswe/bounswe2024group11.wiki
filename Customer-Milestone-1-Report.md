@@ -1,7 +1,11 @@
+<img width="1920" alt="Milestone #1" src="https://github.com/bounswe/bounswe2024group11/assets/68506701/812c36dc-d4c4-4403-bdc5-6184e2eb0efa">
+
 # Customer Milestone 1
 
 This is the first milestone report for the `bounswe2024group11` team.
 It includes a summary of what we have done so far, our project plan in a detailed manner, work done by each team member, and the tools we have benefitted.  
+
+
 
 ## 1. Executive Summary
 
