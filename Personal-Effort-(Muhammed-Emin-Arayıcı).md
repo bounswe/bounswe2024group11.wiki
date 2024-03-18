@@ -2,7 +2,7 @@
 
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :----- | :---- | :----- |
-| Participated in the weekly group meeting, contributing to the discussion on project milestones and task allocation. | Meeting | [1.5 hours | 2 hours |
+| Participated in the weekly group meeting, contributing to the discussion on project assignment and task allocation. | Meeting | [1.5 hours | 2 hours |
 | Created and self-assigned my first issue on GitHub, detailing the need for a new feature in the project's navigation system. | Good first issue | 5 min | 5 min |
 | Developed a bio page for the project wiki, providing a comprehensive background on my role, expertise, and contributions to the project. | Repo | 30 min | 1 hour |
 | Explored the repository of Pynecone on GitHub, identifying potential integration opportunities and innovative features that could be adapted for our project. Also, explored how they use their repo interms of issues, wiki, etc. | Research | 2 hours | 1.5 hours |
