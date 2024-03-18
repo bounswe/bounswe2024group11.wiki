@@ -34,7 +34,7 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Define requirement elicitation questions | ⬜ | 🟩 | 🟥 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | 
 | Organize a meeting with the staff and ask the questions | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Define requirements for the project | ⬜ | 🟩 | 🟨 | 🟩 | 🟩 | ⬜ |  🟨  | ⬜ | ⬜ |   🟨 | 
-| Construct project plan | 🟨 | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | 🟨| ⬜ |   ⬜ | 
+| Construct project plan | 🟨 | ⬜ | 🟩|  ⬜| ⬜ | 🟨 |  🟩 | 🟨| ⬜ |   ⬜ | 
 | Document the meeting notes | ⬜ | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | ⬜| ⬜ |   🟨 |
 | Document the project plan | 🟨 | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | 🟨| ⬜ |   ⬜ | 
 | Document the research of Well Designed Documented API's | ⬜ | 🟨 | ⬜|  ⬜| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ |   🟨 |  
