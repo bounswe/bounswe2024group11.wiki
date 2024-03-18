@@ -24,8 +24,6 @@
 - [2024-03-15 Meeting #7](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237)
 - [2024-03-16 Requirements Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Requirements-Meeting-%231)
 
-
-
 ## 📚 Resources
 
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
@@ -39,6 +37,7 @@
 - [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3)
 - [Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4)
 - [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)
+- [Milestone 1 Report](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report)
 
 
 ## 🔎 Research
