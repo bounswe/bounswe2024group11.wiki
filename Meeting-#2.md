@@ -48,7 +48,7 @@
 
 |    | Action     | Responsible | Deadline  | State |
 |----|------------|-------------|-----------|-------|
-| 1  | Adding "Estimated Time" section to the personal efforts template.  | TBD | TBD | ⬜️   |
+| 1  | Adding "Estimated Time" section to the personal efforts template.  | TBD | TBD | ✅   |
 | 2  | Updating the personal efforts page according to the template.  | Everyone  | TBD | ✅   |
 | 3  | Updating the research page by adding the information about Wiki and issue usage of that specific repository. | Everyone  | February 26 - 23:59 | ✅   |
 | 4  | Documenting the meeting #2 notes.  | Muhammet Emin Çiftçi | February 25 - 23:59 | ✅   |
