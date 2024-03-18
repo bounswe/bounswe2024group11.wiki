@@ -44,7 +44,7 @@ Jack Green is a retired teacher and he is 65 years old. To him, the most importa
 
 - Jack logs in to his account providing his username and password.
 
-<img width="1440" alt="Log In" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/559115c7-35eb-4970-9233-400f7529ddf5">
+<img width="1440" alt="Log In" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/02cbd7c4-379a-4ada-a588-e62472a2a076">
 
 ---
 
@@ -52,7 +52,7 @@ Jack Green is a retired teacher and he is 65 years old. To him, the most importa
 
 - He searches for new comics to show his grandson. He remembers his grandson likes Peter Parker but can't remember Peter Parker's superhero name. He searches for "Peter Parker". 
 
-<img width="1440" alt="Search   Bookmark" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/8bc34e95-03a6-4708-a306-a11d6978826b">
+<img width="1440" alt="Search   Bookmark" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/f1f3b8b7-83f1-4ffd-b7bd-05808e3c34c2">
 
 ---
 
@@ -60,7 +60,7 @@ Jack Green is a retired teacher and he is 65 years old. To him, the most importa
 
 - After that, he searches for more comics. He bookmarks them to print them later.
 
-<img width="1440" alt="Bookmark" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/cc800518-1a20-48cc-89c8-6783be256e41">
+<img width="1440" alt="Bookmark" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/127763a2-c52a-4452-a222-ffe77c50fd93">
 
 ---
 
@@ -68,6 +68,6 @@ Jack Green is a retired teacher and he is 65 years old. To him, the most importa
 
 - When he finds enough comics, he logs out.
 
-<img width="1440" alt="Log Out" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/306dc67d-936f-4292-9e1a-5fed980341e2">
+<img width="1440" alt="Log Out" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/545367e8-f18b-48eb-be9e-08b84c28528f">
 
 ---
