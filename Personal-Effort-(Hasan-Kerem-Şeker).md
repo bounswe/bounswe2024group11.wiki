@@ -38,4 +38,4 @@
 | Created scenarios ([1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1),[2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2),[3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3),[4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4),[5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)) for the current topic (Comics) | Repo | 2 hours | 3 hours |
 | Gave feedback to the requirement elicitation and specification process | Documentation & Meeting | 30 minutes | 30 minutes |
 | Updated the [RAM](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix) according to reflected my personal efforts | Documentation | 5 minutes | 5 minutes |
-|Updated [Efforts Page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Hasan-Kerem-%C5%9Eeker)) | Repo |10 minutes| 20 minutes|
+|Updated [Efforts Page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Hasan-Kerem-%C5%9Eeker)) to include links to my works | Repo |10 minutes| 20 minutes|
