@@ -35,3 +35,5 @@
 | Reviewed user requirements at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#11-user-requirements)                                | Repo      | 30 minutes |    30 minutes  |
 | Reviewed nonfunctional requirements at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#-2-non-functional-requirements)                      | Repo      | 30 minutes |    30 minutes  |
 | Created RAM table. The table can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)                                          | Repo, Research | 30 minutes | 30 minutes |
+| Reviewed and Gave feedback to Project Plan | Repo | 30 minutes | 30 minutes |
+| Contributed to the Milestone Report | Repo | 1 hour | 1 hour |
