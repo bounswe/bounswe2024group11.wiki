@@ -37,7 +37,8 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | Organize a meeting with the staff and ask the questions | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Define requirements for the project | ⬜ | 🟩 | 🟨 | 🟩 | 🟩 | ⬜ |  🟨  | ⬜ | ⬜ |   🟨 | 
 | Construct project plan | 🟨 | ⬜ | 🟩 |  ⬜| ⬜ | 🟨 |  🟩 | 🟨| ⬜ |   ⬜ | 
-| Document the meeting notes | ⬜ | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | ⬜| ⬜ |   🟨 |
+| Document the meeting notes | ⬜ | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | ⬜| ⬜ |  🟨 |
+| Document the project plan | 🟨 | ⬜ | ⬜|  ⬜| ⬜ | 🟨 |  ⬜ | 🟨 | ⬜ | ⬜   |
 | Document the research of Well Designed Documented API's | ⬜ | 🟨 | ⬜|  ⬜| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ |   🟨 |  
 | Create Scenarios | ⬜ | 🟨 | 🟩 |  🟨| 🟩 | ⬜ |  ⬜ | ⬜| 🟩 | 🟩 | 
 | Research and Document Semantic Search | ⬜ | ⬜ | 🟨 | 🟨| ⬜ | ⬜ |  ⬜ | ⬜| ⬜ | ⬜ | 
