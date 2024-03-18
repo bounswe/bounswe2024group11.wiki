@@ -31,7 +31,6 @@
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
 - [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)
-- [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 - [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
 - [Questions for Requirement Elicitation](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation)
 - [Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens)
@@ -49,6 +48,7 @@
 - [Well Designed Documented API](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's)
 - [Semantic Search](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search)
 - [Wikidata API](https://github.com/bounswe/bounswe2024group11/wiki/WikiData-API)
+- [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 - [SPARQL Research](https://github.com/bounswe/bounswe2024group11/wiki/SPARQL-Research)
 
 ## 🗂️ Templates
