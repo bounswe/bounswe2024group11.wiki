@@ -37,7 +37,7 @@
 ### Muhammed Emin Arayıcı
 
 <p align="left">
-<img src="LINK" width="240"/>
+<img src="https://github.com/bounswe/bounswe2024group11/assets/72305188/dca03b2c-c0f0-499e-bb02-241aa7b53228" width="240"/>
 </p>
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Muhammed-Emin-Arayıcı) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Muhammed-Emin-Arayıcı)) | [Github](https://github.com/Meminseeker) | [LinkedIn](https://www.linkedin.com/in/muhammed-emin-arayici/)
