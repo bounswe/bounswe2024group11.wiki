@@ -1,3 +1,5 @@
+## Meet G11
+
 ### Arda Vural
 
 <p align="left">
@@ -6,6 +8,8 @@
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Arda-Vural)) | [Github](https://www.github.com/ArdaVural) | [LinkedIn](https://www.linkedin.com/in/ardavural)
 |---|---|---|---|
+
+---
 
 ### Ceydanur ŞEN
 
@@ -16,6 +20,8 @@
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Ceydanur-Şen)) | [Github](https://www.github.com/ceydanursen) | [LinkedIn](https://www.linkedin.com/in/ceydanursen/)
 |---|---|---|---|
 
+---
+
 ### Emre Kılıç
 
 <p align="left">
@@ -24,6 +30,8 @@
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Emre-Kılıç) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Emre-Kılıç)) | [Github](https://www.github.com/tenacke) | [LinkedIn](https://www.linkedin.com/in/emrekilic10/)
 |---|---|---|---|
+
+---
 
 ### Hasan Kerem Şeker
 
@@ -34,6 +42,8 @@
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Hasan-Kerem-Şeker)) | [Github](https://github.com/hks1444) | [LinkedIn](https://www.linkedin.com/in/hasan-kerem-seker/)
 |---|---|---|---|
 
+---
+
 ### Muhammed Emin Arayıcı
 
 <p align="left">
@@ -42,6 +52,8 @@
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Muhammed-Emin-Arayıcı) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Muhammed-Emin-Arayıcı)) | [Github](https://github.com/Meminseeker) | [LinkedIn](https://www.linkedin.com/in/muhammed-emin-arayici/)
 |---|---|---|---|
+
+---
 
 ### Muhammet Emin Çiftçi
 
@@ -52,6 +64,8 @@
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Muhammet-Emin-%C3%87ift%C3%A7i)) | [Github](https://github.com/meminciftci) | [LinkedIn](https://www.linkedin.com/in/muhammet-emin-%C3%A7ift%C3%A7i-8a2b1b237/)
 |---|---|---|---|
 
+---
+
 ### Mücahit Erdoğan Ünlü
 
 <p align="left">
@@ -60,6 +74,8 @@
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Mücahit)) | [Github](https://github.com/MucahitErdoganUnlu) 
 |---|---|---|
+
+---
 
 ### Ozan Oytun Karakaya
 
@@ -70,6 +86,8 @@
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/Ozan-Oytun-Karakaya) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Efforts-(Ozan-Oytun-Karakaya)) | [Github](https://www.github.com/ozankrkya) | [LinkedIn](https://www.linkedin.com/in/ozan-oytun-karakaya/)
 |---|---|---|---|
 
+---
+
 ### Ümit Can Evleksiz
 
 <p align="left">
@@ -78,6 +96,8 @@
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/%C3%9Cmit-Can-Evleksiz) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(%C3%9Cmit-Can-Evleksiz)) | [Github](https://www.github.com/umitcan07) | [LinkedIn](https://www.linkedin.com/in/umitcanevleksiz/)
 |---|---|---|---|
+
+---
 
 ### Yunus Kağan Aydın
 
