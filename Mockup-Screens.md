@@ -1,4 +1,4 @@
-# Desktop Screens
+## Desktop Screens
 
 ### Log in
 
@@ -52,8 +52,20 @@
 
 <img width="1080" alt="Following" src="https://github.com/bounswe/bounswe2024group11/assets/68506701/7b007004-e8e1-40b0-9bbd-257d680535ba">
 
-# Mobile Screens
+## Mobile Screens
 
-> Soon
+> Unavailable. See Design Decisions
+
+## Design Decisions
+
+We have incorporated a mobile-first approach into the designs, although we haven't created mobile screens as of yet. We have organized our frames and screens so that customers and users can visualize what the mobile view would look like reasonably.
+
+When switching to the mobile view, all of the content inside the central container remains intact, while the navigation bar gets smaller.
+The new post button looks very similar to the floating action buttons in most of the Google Products.
+Our central container is 440 ad 480 pt depending on the content. Everything in it can easily be displayed in 360px with necessary font-size and spacing adjustments. Therefore our desktop view is a superset of our mobile views.
+
+We have also chosen aqua-lime colors for our app, we wanted to make users feel the freedom of a sea.
+
+
 
 
