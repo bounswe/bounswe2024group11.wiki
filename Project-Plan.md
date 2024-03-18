@@ -9,14 +9,14 @@
 
 ## Gantt Chart
 
-<img width="1442" alt="Screenshot 2024-03-17 at 16 12 18" src="https://github.com/bounswe/bounswe2024group11/assets/101991332/503a2fec-ee99-4d58-9a83-97fd4f35062b">
+<img width="1442" alt="gannt chart" src="https://github.com/bounswe/bounswe2024group11/assets/115792721/54981a8d-1fed-4cf6-a66e-ce2bbd8b052b">
 
 - Here general tasks are shown through the expected timeline of the project. It is important to note that partition of sub-tasks are not completed since details of those are not yet discussed and specified yet at the time of last editing period of this documentation. 
 - In order to catch expected deadlines required by CmpE352 course schedules, non-sequential tasks shall be executed in parallel and those tasks are displayed in Gantt Chart.
-- As an another important note, specified deadlines for tasks and overall project can show elastic behaviors as a result of CmpE352 Course's state of affairs throughout the semester. Therefore, deadlines for tasks include possible error margins for latencies, especially for implementation task. 
+- As an another important note, specified deadlines for tasks and overall project can show elastic behaviors as a result of CmpE352 Course's state of affairs throughout the semester. Therefore, deadlines for tasks include possible error margins for latencies, especially for implementation task.  
 
 ## Network Chart
-<img width="1223" alt="Screenshot 2024-03-17 at 16 08 26" src="https://github.com/bounswe/bounswe2024group11/assets/101991332/8db68bd3-4992-45be-a921-c96b88a9e939">
+<img width="1223" alt="network chart" src="https://github.com/bounswe/bounswe2024group11/assets/115792721/1fb1f22d-d673-4b09-8bc3-a85892d50e13">
 
 - In Network Chart, dependencies among the general are displayed. 
 - There are two review tasks associated with Requirement Specification task and Software Design task. Since reviews can be executed parallel with succeeding tasks, they don't create any sequential dependencies after completion dates.
