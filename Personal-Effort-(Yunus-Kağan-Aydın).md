@@ -41,9 +41,7 @@
 | Reviewed requirement elicitation-related questions | Repo | 10 minutes |
 | Reviewed functional requirements. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#-1-functional-requirements) | Repo | 10 minutes |
 | Prepared performance requirements. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#21-performance-requirements) | Repo | 30 minutes |
-| Prepared reliability requirements. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#22-reliability-requirements) | Repo | 30 minutes |
-| Prepared security requirements. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#23-security-requirements) | Repo | 40 minutes |
-| Prepared compatibility requirements. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#24-compatibility-requirements) | Repo | 20 minutes |
-| Prepared general constraints. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#25-general-constraints) | Repo | 20 minutes |
+| Prepared security requirements. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#22-security-requirements) | Repo | 40 minutes |
+| Prepared compatibility requirements. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#23-compatibility-requirements) | Repo | 20 minutes |
 | Wrote the meeting notes of the seventh meeting [link](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237) | Documentation | 10 minutes |
 
