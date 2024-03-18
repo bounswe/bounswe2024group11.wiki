@@ -9,6 +9,18 @@
 | Studied Git commit conventions and semantic versioning to ensure our project adheres to industry standards, improving our version control practices. | Research | 2 hours | 3.5 hours |
 | Reviewed a summary of [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) provided by my custom GPT tool, [Video Transcript Summarizer](https://chat.openai.com/g/g-VLsgla0ce-video-transcript-summarizer), enhancing my understanding of Git concepts. | Research | 30 min | 30 min |
 
+## Week #2 February 20 - February 26
+
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :----- | :---- | :----- |
+| Something | Research | 25 min | 25 min |
+
+## Week #3 February 27 - March 4
+
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :----- | :---- | :----- |
+| Something | Research | 25 min | 25 min |
+
 ## Week #4 March 5 - March 11
 
 | Task | Type | Estimated Time | Time Taken |
