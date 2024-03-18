@@ -15,18 +15,22 @@ Currently, we are in the process of planning the software development process an
 <img width="16" alt="Logo" src="https://i.ibb.co/NZZRX1C/Zenith.png"> 
 Zenith is a collaborative social media platform about comics where you can post, comment, learn new information and get inspiration by professionals and the ones who are interested in. Zenith's main domain is comics and it aims to bring people, who wants to discuss and share, together.
 
-📈 We are aiming to be easy to use and friendly. We believe that our project is going to be a big part of the community and the market thanks to our welcoming, friendly point of view and need-satisfying features. 
+We are aiming to be easy to use and friendly. We believe that our project is going to be a big part of the community and the market thanks to our welcoming, friendly point of view and need-satisfying features. We’ve chosen aqua-lime colors in our UI designs to evoke the freedom of the sea
 
-🧾[Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) of Zenith that explicitly shows what can be done in our app.
+#### [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
 
-📱[Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens) of Zenith App.
+We have categorized them into System Requirements and User Requirements
 
-🎭[User Scenarios](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1) of Zenith App. (More scenarios can be reached from the sidebar or resources section.) 
+#### [Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens)
 
-📅[Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan) of Zenith App. Project plan of Zenith can be accessed as Gantt Chart and Network Chart from the corresponding section. Plan is predictively designed and closer processes are  going to be more detailed. We are currently close to the Milestone 1.
+We have designed 20+ desktop screens to demonstrate the user flows throughout the application.
 
+#### [User Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1)
+We have displayed how an unregistered user might use our app, and how our can be useful.
+More scenarios can be reached from the sidebar or resources section below
 
-
+#### [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)
+Our project plan could be accessed as a Gantt Chart and Network Chart from the corresponding section. Plan is predictively designed and closer processes are going to be more detailed. We are currently close to the Milestone 1.
 
 ## 🧑🏼‍💻 Contributors
 
