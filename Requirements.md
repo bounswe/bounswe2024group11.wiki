@@ -31,10 +31,10 @@ like counter, a list of people that liked the post.
 
 * 1.1.1.5 Registered users shall be able to log out from the system.
 
-* 1.1.1.6 Registered users shall have a profile page.
-  * 1.1.1.6.1 Registered users shall be able to edit their profile.
-  * 1.1.1.6.2 Registered users shall be able to put up a profile picture.
-  * 1.1.1.6.3 Registered users shall be able to put up a biography.
+* 1.1.1.6 Registered users should have a profile page.
+  * 1.1.1.6.1 Registered users should be able to edit their profile.
+  * 1.1.1.6.2 Registered users should be able to put up a profile picture.
+  * 1.1.1.6.3 Registered users should be able to put up a biography.
 </details>
 
 <details>
@@ -49,18 +49,18 @@ like counter, a list of people that liked the post.
   * 1.1.2.2.1 Users shall be able to see how many people have liked the post.
   * 1.1.2.2.2 Users shall be able to see who liked the post.
 
-* 1.1.2.3 Registered users shall be able to comment on a post.
-  * 1.1.2.3.1 Users shall be able to see the comments on the post.
-  * 1.1.2.3.2 Users shall be able to see how many comments are there on the post.
-  * 1.1.2.3.3 Registered users shall be able to reply to the comment.
+* 1.1.2.3 Registered users should be able to comment on a post.
+  * 1.1.2.3.1 Users should be able to see the comments on the post.
+  * 1.1.2.3.2 Users should be able to see how many comments are there on the post.
+  * 1.1.2.3.3 Registered users should be able to reply to the comment.
 
 * 1.1.2.4 Registered users shall be able to bookmark a post.
   * 1.1.2.4.1 Users should be able to see how many people have bookmarked the post.
 
-* 1.1.2.5 Registered users shall be able to edit their own posts.
-  * 1.1.2.5.1 Users shall be able to see that the post is edited.
+* 1.1.2.5 Registered users should be able to edit their own posts.
+  * 1.1.2.5.1 Users should be able to see that the post is edited.
 
-* 1.1.2.6 Registered users shall be able to delete their posts.
+* 1.1.2.6 Registered users should be able to delete their posts.
   * 1.1.2.6.1 Users should not be able to see a deleted post.
 </details>
 
@@ -74,10 +74,10 @@ like counter, a list of people that liked the post.
     * 1.1.3.1.1.3 Users shall be able to see the people whom a registered user follows.
     * 1.1.3.1.1.4 Users shall be able to see how many people a registered user follows.
 
-  * 1.1.3.1.2 Registered users shall be able to mute other registered users.
+  * 1.1.3.1.2 Registered users should be able to mute other registered users.
     * 1.1.3.1.2.1 Registered users should not be able to see muted users' posts in search results.
 
-  * 1.1.3.1.3 Registered users shall be able to block other registered users.
+  * 1.1.3.1.3 Registered users should be able to block other registered users.
     * 1.1.3.1.3.1 Registered users who have been blocked by another user should not be able to see the posts whose author is the blocker.
 
   * 1.1.3.1.4 Registered users shall be able to unfollow a followed registered user.
