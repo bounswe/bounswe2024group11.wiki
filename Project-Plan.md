@@ -37,10 +37,13 @@
 ## Implementation
  * Implementation of the design that we decide to do in Software and UI/UX Design step shall be done in the end of this process. 
 * ### User Requiremens Implementation
-  * Accounts requirements, post requirements and user interaction requirements shall be implemented sequantially in that process.
+  * Accounts requirements consisting of register system, log-in/log-out system, password delete system and account delete system shall be implemented in this process.
+  * Post requirements consisting of creating, liking, bookmarking, editing, deleting a post and commenting on a post shall be implemented in this process.
+  * User interaction requirements consisting of User-to-User and User-to-System interactions shall be implemented in this process.
   * Smaller subtasks such as login implementation should be added to ProjectLibre when the design process ends and we get closer to implementation process.
 * ### System Requiremens Implementation
-  * Authentication requirements, feed requirements, searching and browsing requirements shall be implemented sequentially in that process.
+  * Authentication requirements and Feed requirements shall be implemented sequentially in that process.
+  * Searching and browsing requirements consisting of semantic searching, sorting, filering and providing additional metadata information shall be implemented in that process.
   * Smaller subtasks should be added to ProjectLibre when the design process ends and we get closer to implementation process.
  
 * User Requirements and System Requirements shall be implemented parallely and information exchange should be done.
