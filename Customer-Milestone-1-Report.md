@@ -207,8 +207,9 @@ You can view each student's personal efforts page [here](https://github.com/boun
 | Specified the [performance requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#21-performance-requirements)|
 | Specified the [security requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#22-security-requirements) |
 | Specified the [compatibility requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#23-compatibility-requirements) |
-| Documented the research of [Well Designed Documented API's](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's) |
+| Documented the research of [Well Designed Documented API's](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's) with [Ceydanur Şen](https://github.com/ceydanursen) |
 | Added my personal efforts to [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)|
+| Contributed to the [milestone report](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report) in Meeting Notes Workflow |
 
 ---
 
