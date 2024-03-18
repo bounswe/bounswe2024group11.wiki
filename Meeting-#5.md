@@ -50,11 +50,11 @@
 
 |    | Action     | Responsible | Deadline  | State |
 |----|------------|-------------|-----------|-------|
-| 1  | Asking Suzan Uskudarli about the meaning of the functionality part in the assignment description.  | TBD   | TBD | ⬜️   |
-| 2  | Asking Suzan Uskudarli about the meaning of the SIM in the assignment description. Is it a typo or does it have another meaning? | TBD   | TBD | ⬜️   |
-| 3  | Asking Suzan Uskudarli if yes/no question are allowed or not. If it's not allowed, how can we ask those questions? | TBD  | TBD | ⬜️   |
+| 1  | Asking Suzan Uskudarli about the meaning of the functionality part in the assignment description.  | TBD   | TBD | ✅   |
+| 2  | Asking Suzan Uskudarli about the meaning of the SIM in the assignment description. Is it a typo or does it have another meaning? | TBD   | TBD | ✅   |
+| 3  | Asking Suzan Uskudarli if yes/no question are allowed or not. If it's not allowed, how can we ask those questions? | TBD  | TBD | ✅   |
 | 4  | Researching similar websites that uses the format like Wikidata. Gathering a summary upon the reviews.  | Muhammed Emin Arayıcı - Muhammed Emin Çiftçi   | TBD | ⬜️   |
-| 5  | Reviewing and adding requirement elicitation related questions and requirement specifications.  | Mücahit Erdoğan Ünlü - Ozan Karakaya - Muhammed Emin Çiftçi - Emre Kılıç - Ceydanur Şen - Hasan Kerem Şeker (Optionally) | TBD | ⬜️   | 
+| 5  | Reviewing and adding requirement elicitation related questions and requirement specifications.  | Mücahit Erdoğan Ünlü - Ozan Karakaya - Muhammed Emin Çiftçi - Emre Kılıç - Ceydanur Şen - Hasan Kerem Şeker (Optionally) | TBD | ✅   | 
 | 6  | Documenting the meeting #5 notes.  | Yunus Kağan Aydın | March 11 - 23:59 | ✅  | 
 
 ##  📝 Additional Notes
