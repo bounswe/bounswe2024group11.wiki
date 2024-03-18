@@ -30,5 +30,9 @@
 ## Week #5 March 12 - March 18
 
 | Task | Type | Estimated Time | Time Taken |
-| :-------- | :----- | :---- | :----- |
-| Something | Research | 25 min | 25 min |
+| :--- | :--- | :------------- | :--------- |
+| Reviewed the project requirements and provided detailed feedback focusing on areas that could enhance the user experience and technical feasibility. This feedback was compiled in a document and shared with assignees of the issue. | Review | 1 hour | 2 hours |
+| Reviewed all scenarios to ensure they aligned with the project goals and user needs. This involved analyzing the written scenarios against the project requirements and suggesting improvements for clarity and completeness. | Review | 1 hour | 1 hour |
+| Created all desktop mock-up screens with [Ümit Can Evleksiz](https://github.com/umitcan07) in [the workspace of our Figma team](https://www.figma.com/file/BefZiYhQw14Bo1euCuhyBh/Mockups?type=design&node-id=0%3A1&mode=design&t=fycj9tYPHrpIXfDu-1). This included designing interfaces for the main user interactions identified in the project requirements and scenarios. The final designs have been shared with the team for feedback. | Design | 5 hours | 6 hours |
+| Revised the scenarios with [Ümit Can Evleksiz](https://github.com/umitcan07) to ensure consistency with the mock-up screens being designed. This included updating scenario descriptions to reflect the finalized design elements and user flows depicted in the Figma mock-ups. | Review | 30 mins | 30 mins |
+| Put all desktop mock-up screens to the five different scenario pages in the wiki accordingly. Each screen was associated with its relevant user scenario to facilitate a comprehensive understanding of the user flow and to provide a visual guide for the team. You can see the mock-up screens in the Mock-ups section of the pages [Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1), [Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2), [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3), [Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4), and [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5). | Repo | 1 hour | 1 hour |
