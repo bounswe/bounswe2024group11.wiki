@@ -179,7 +179,6 @@ You can view each student's personal efforts page [here](https://github.com/boun
 | Documented the research for [Semantic Search](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search)|
 | Took notes during the PS at March 18 and posted it on [GitHub](https://github.com/bounswe/bounswe2024group11/discussions/76#discussioncomment-8827760)|
 | Contributed to the [milestone report](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report) in Retrospective, Executive Summary, and Evaluation of Tools and Processes.|
-| Updated [RAM document](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix) to reflect my efforts|
 | Contributed and review [issue templates](https://github.com/bounswe/bounswe2024group11/tree/main/.github/ISSUE_TEMPLATE) and [README](https://github.com/bounswe/bounswe2024group11/blob/main/README.md)|
 
 <br />
