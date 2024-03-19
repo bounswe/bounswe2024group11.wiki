@@ -18,7 +18,11 @@
 
 ## Network Chart
 
-<img width="998" alt="Screenshot 2024-03-18 at 18 57 25" src="https://github.com/bounswe/bounswe2024group11/assets/101991332/9fb23b9c-855e-49f7-a9b7-d1acc6c70de5">
+<img width="1194" alt="Screenshot 2024-03-19 at 21 37 53" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/392511f4-272a-4ecd-94ae-c556b0f709c9">
+
+---
+
+<img width="1517" alt="Screenshot 2024-03-19 at 21 37 09" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/168795c1-df1b-44d5-be53-8ac704bac22b">
 
 - In Network Chart, dependencies among the general are displayed. 
 - There are two review tasks associated with Requirement Specification task and Software Design task. Since reviews can be executed parallel with succeeding tasks, they don't create any sequential dependencies after completion dates.
