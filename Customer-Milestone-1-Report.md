@@ -87,34 +87,34 @@ We have created our project plan by determining general tasks and distributing t
 - **Software Design** --> **UI/UX Design** --> **Implementation** --> **Tests & Bug Fixes** --> **Deployment**
 
 Since **Implementation Task** is the most generalized and time-consuming one, we have also distributed it onto sub-tasks defined by our comprehensive work of requirement specification. 
-- It consists of two main sub-tasks: **User Requirements Implementation** and **System Requirements Implementation**.
-- It is important to note that these two tasks will be conducted parallel since their sub-tasks are highly correlated and must be executed sequentially to proceed to next steps.
-- In addition, **Non-Functional Requirements Implementation Task** is distributed on a time period starting from beginning of **Implementation Task** ending with the **Deployment Task** since *Security*, *Performance* and *Compatibility* related tasks will always be under our development scope of the project starting from **Implementation Task**.
+- It consists of five main sub-tasks: **User Management**, **Post**, **User-to-User Interaction**, **Wikidata Integration**, and **Profile Page**.
+- It is important to note that some parts of these five tasks will be conducted in parallel and others will be conducted in series since they are highly correlated and cannot be done without the other.
+- In addition, **Non-Functional Requirements Implementation** is distributed on a time period starting from beginning of **Implementation Task** ending with the **Deployment Task** since *Security*, *Performance* and *Compatibility* related tasks will always be under our development scope of the project starting from **Implementation Task**.
 
 As it is stated above, *Gantt Chart* and *Network Chart* describing our project plan can be viewed using the links above in order to understand links between the tasks and parallel executions dates of them.
 
-### Task Explanations
-- **Milestone 1**: This task mostly covers **Requirement Specification** and creation of **Scenarios** and **Mock-Ups**.
-- **Software Design**: This task covers where team creates UML Diagrams for different aspects of the project such as *Use-Case*, *Class Diagrams*, *Sequantial Diagrams* for program behaviors. Here can be assessed as last point before development process starting with **UI/UX Design**, thus creating the **Milestone 2** specified by our team.
-- **Milestone 2**: As it is stated above, we want to place a milestone before starting any development related task including **UI/UX Design**, where we can evaluate our progression and take necessary actions if needed.
-- **UI/UX Design**: This task covers the process of creation of screens according the preceeding design steps that will constitute the overall application. It is important to note that first week of this task is conducted parallel with the last week of **Software Design**.
-- **Implementation**: This task covers the main implementation part of the project that are designed at preceeding steps. It is splitted into two sub-tasks which shall be executed parallel as it is stated above.
-    - **User Requirements Implementation**: This sub-task consists of three sub-sub-tasks which are: 
 
-        -  **Account Requirements Implementation**.
-        -  **Post Requirements Implementation**.
-        -  **User Interaction Requirements Implementation**.
-            -  It is important to note that this three tasks have to be executed sequentially in this order since they are highly related.
-    - **System Requirements Implementation**: This sub-task, again, consists of three sub-sub-tasks which are:
-        - **Authentication Requirements Implementation**
-        - **Feed Requirements Implementation**
-        - **Searching & Browsing Requirements Implementation**.
-            - These tasks, again, shall be executed in a sequential manner since they are highly related in the stated order. However, each three sub-tasks of **User Requirements Implementation** and **Sytem Requirements Implementation** should be executed in parallel since it is highly convenient to do so in order to catch the deadlines. Parallel executions can be shown as:
-                - **Account Requirements Implementation | Authentication Requirements Implementation** are in parallel.
-                - **Post Requirements Implementation | Feed Requirements Implementation** are in parallel.
-                -  **User Interaction Requirements Implementation | Searching & Browsing Requirements Implementation** are in parallel.
+### Task Explanations
+
+- **Milestone 1**: This task mostly covers **Requirement Specification** and creation of **Scenarios** and **Mock-Ups**.
+
+- **Software Design**: This task covers where team creates UML Diagrams for different aspects of the project such as *Use-Case*, *Class Diagrams*, *Sequantial Diagrams* for program behaviors. Here can be assessed as last point before the **UI/UX Design**.
+
+- **UI/UX Design**: This task covers the process of creation of screens according the preceeding design steps that will constitute the overall application. It is important to note that this task is conducted just after the **Software Design** process. This work package completes the **Milestone 2** specified by our team.
+
+- **Milestone 2**: As it is stated above, we want to place a milestone before starting any development related task, where we can evaluate our progression and take necessary actions if needed.
+
+- **Implementation**: This task covers the main implementation part of the project that are designed at preceeding steps. It is splitted into seven work packages.
+
+    - **User Management**: User management covers the implemetation of registeration and log-in parts.
+    - **PostManagement**: Post managment part is consist of posting, liking, bookmarking, and commenting sub-tasks.
+    - **User-to-User Interaction**: User to user interaction covers following, blocking, and muting of users.
+    - **Feed**: Feed part covers the implementation of feed page of the application.
+    - **Search**: Search part provides extra resulting information which users demand.
+    - **Wikidata Integration**: Wikidate integration covers the integration of post and research.
+    - **Profile Page Management**: Profile page management covers the implementation of profile overview and interaction stats.
         
-- **Non-Functional Requirements Implementation**: This task covers the main three sub-tasks defined by our team as Non-Functional Requirements, which are:
+- **Non-Functional Requirements Implementation**: While implementing functional requirements such as implementation and tests & bugfixing, our team works on this part in parallel. Since this task is done at the background, this part is not added specifically to the plan. This task covers the main three sub-tasks defined by our team as Non-Functional Requirements, which are:
     - **Security Requirements Implementation**
     - **Performance Requirements Implementation**
     - **Compatibility Requirements Implementation**
@@ -125,6 +125,7 @@ As it is stated above, *Gantt Chart* and *Network Chart* describing our project 
 -  **Milestone 3**: After completion of all development and releasing process, we have our deliverable as application where we wanted to place another milestone.
 
 ---
+
 
 ## 3. Personal Efforts
 You can view each student's personal efforts page [here](https://github.com/bounswe/bounswe2024group11/wiki#-contributors)
@@ -156,6 +157,8 @@ You can view each student's personal efforts page [here](https://github.com/boun
 |Prepared a Resources page for further use. Resource page includes information about conventional commits, semantic versioning, and github doc issues. Resources page can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Helpful-Resources)|
 |Created a bio page for myself including my interests, skills and the contact information. [My bio page](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)|
 |Added my favorite repository to [link](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research) by explaining Github related features|
+|Contributed to the milestone report in Project Plan part. Can be seen at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report). |
+| Updated the Plan Project with Muhammet Emin Çiftçi and Muhammed Emin Arayıcı. Corresponding Plan Project documentation can be seen at [here](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan). |
 
 <br />
 
@@ -335,3 +338,5 @@ Visit our [Wiki](https://github.com/bounswe/bounswe2024group11/wiki) to see our 
 - We mostly did not miss deadlines. The tasks assigned during the meetings were completed on time.
 
 <br />
+
+<img width="1920" alt="Footer" src="https://github.com/bounswe/bounswe2024group11/assets/68506701/a45236b3-c0a7-42be-bbdf-0f9194ead0b5">
