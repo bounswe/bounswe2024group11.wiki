@@ -161,6 +161,8 @@ You can view each student's personal efforts page [here](https://github.com/boun
 
 | Emre Kılıç |
 |:-----------------|
+| Created my [bio page](https://github.com/bounswe/bounswe2024group11/wiki/Emre-K%C4%B1l%C4%B1%C3%A7)|
+| Created my [personal efforts page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Emre-K%C4%B1l%C4%B1%C3%A7))|
 | Researched about Semantic Search and documented with Hasan Kerem at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search) |
 | Defined the requirement elicitation questions. Can be seen at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation) |
 | Organized the meeting with Kutay Altintas and asked the elicitation questions. Documented the answers at the [elicitation](https://github.com/bounswe/bounswe2024group11/wiki/Questions-for-Requirement-Elicitation) page.  |
@@ -248,7 +250,6 @@ You can view each student's personal efforts page [here](https://github.com/boun
 | Designed an application logo, made design & branding decisions for the app. These are briefly mentioned in the [Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens). Our logo can viewed on Wiki landing page |
 | Designed 20+ [mockup screens](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens), designed subpages and modals to fit the 5 [user scenarios](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2) |
 | Contributed to the [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report) by ways of creating an outline, writing the status of the project & deliverabes, listing out the tools we have empowered,  adding decisions and difficulties encountered, and my personel efforts. Created a retrospective section as well. |
-| Added my personal efforts to [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)|
 
 <br />
 
