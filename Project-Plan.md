@@ -10,8 +10,7 @@
 # Project Plan Scheme (Gantt Chart & Network Chart)
 
 ## Gantt Chart
-
-<img width="1345" alt="Screenshot 2024-03-18 at 18 55 48" src="https://github.com/bounswe/bounswe2024group11/assets/101991332/f47658fd-9ebe-4184-8973-ad809a3fc746">
+<img width="2160" alt="Screenshot 2024-03-19 at 21 34 00" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/fc37428f-6d55-4feb-9363-1bb8ad26f0b0">
 
 - Here general tasks are shown through the expected timeline of the project. It is important to note that partition of sub-tasks are not completed since details of those are not yet discussed and specified yet at the time of last editing period of this documentation. 
 - In order to catch expected deadlines required by CmpE352 course schedules, non-sequential tasks shall be executed in parallel and those tasks are displayed in Gantt Chart.
