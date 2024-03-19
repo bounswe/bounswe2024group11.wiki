@@ -51,3 +51,4 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | Get landing page up to date and describe new features | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |  ⬜ | 🟩 | ⬜ | ⬜ |  
 | Research SPARQL | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 
 | Share lecture & PS notes (formerly Discord, now Github Discussions) | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Milestone 1 |
