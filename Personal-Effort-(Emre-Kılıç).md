@@ -42,7 +42,7 @@
 | Identified user requirements and documented them at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) | Documentation | 200 min | 120 min |
 | Reviewed other requirements and scenarios and discussed with other teams at this [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements-Meeting-%231) | Documentation & Meeting | 60 min | 30 min |
 | Updated the [RAM](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix) according to my personal efforts | Documentation | 20 min | 15 min |
-| Contributed to the [milestone report](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report) by identifying the key points of the decisions and the summary part | 60 min | 40 min |
+| Contributed to the [milestone report](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report) by identifying the key points of the decisions and the summary part | Documentation | 60 min | 40 min |
 
 
 
