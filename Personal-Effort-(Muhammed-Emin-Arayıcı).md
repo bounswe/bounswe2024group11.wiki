@@ -33,7 +33,7 @@
 
 | Task | Type | Estimated Time | Time Taken |
 | :--- | :--- | :------------- | :--------- |
-| Reviewed the project requirements and provided detailed feedback focusing on areas that could enhance the user experience and technical feasibility. This feedback was compiled in a document and shared with assignees of the issue. | Review | 1 hour | 2 hours |
+| Reviewed the project requirements and provided detailed feedback focusing on areas that could enhance the user experience and technical feasibility. This feedback was compiled in a [document](https://docs.google.com/document/d/18aGw5eGq__NCgX5jcnSAU-aBTE6jfaNLWBr0ILtd2A4/edit?usp=sharing) and shared with assignees of the issue. | Review | 1 hour | 2 hours |
 | Reviewed all scenarios to ensure they aligned with the project goals and user needs. This involved analyzing the written scenarios against the project requirements and suggesting improvements for clarity and completeness. | Review | 1 hour | 1 hour |
 | Created all desktop mock-up screens with [Ümit Can Evleksiz](https://github.com/umitcan07) in [the workspace of our Figma team](https://www.figma.com/file/BefZiYhQw14Bo1euCuhyBh/Mockups?type=design&node-id=0%3A1&mode=design&t=fycj9tYPHrpIXfDu-1). This included designing interfaces for the main user interactions identified in the project requirements and scenarios. The final designs have been shared with the team for feedback. | Design | 5 hours | 6 hours |
 | Revised the scenarios with [Ümit Can Evleksiz](https://github.com/umitcan07) to ensure consistency with the mock-up screens being designed. This included updating scenario descriptions to reflect the finalized design elements and user flows depicted in the Figma mock-ups. | Review | 30 mins | 30 mins |
