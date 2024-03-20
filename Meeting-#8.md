@@ -48,7 +48,7 @@
 |    | Action     | Responsible | Deadline  | State |
 |----|------------|-------------|-----------|-------|
 | 1  | Creating Use Case Diagram  | Arda Vural - Ceydanur Şen - Muhammed Emin Arayıcı - Ozan Oytun Karakaya - Ümit Can Evleksiz   | 27 March, 23:59 | ⬜️   |
-| 2  | Creating Class Diagram  | Emre Kılıç - Hasan Kerem Şeker - Muhammet Emin Çiftçi - Mücahit Erdoğan Ünlü - Yunus Kağan Aydın   | Date-Time | ⬜️   |
+| 2  | Creating Class Diagram  | Emre Kılıç - Hasan Kerem Şeker - Muhammet Emin Çiftçi - Mücahit Erdoğan Ünlü - Yunus Kağan Aydın   | 27 March, 23:59 | ⬜️   |
 | 3  | Documenting Meeting #8 notes  | Yunus Kağan Aydın   | 20 March, 23:59 | ✅   |
 
 ##  📝 Additional Notes
