@@ -52,3 +52,7 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | Research SPARQL | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟥 | 🟨 | 
 | Share lecture & PS notes (formerly Discord, now Github Discussions) | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
 | Milestone 1 |
+| Use Case Diagram | 🟨 | 🟨 | 🟩 | 🟩 | 🟨 | 🟩 | 🟩 | 🟥 | 🟨 | 🟩 | 
+| Class Diagram | 🟩 | 🟩 | 🟥 | 🟨 | 🟩 | 🟨 | 🟨 | 🟩 | 🟩 | 🟨 | 
+| Sequence Diagram | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| UI/Ux | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
