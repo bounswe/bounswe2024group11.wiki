@@ -47,3 +47,4 @@
 | :--- | :--- | :------------- | :--------- |
 | Revised the [project plan](https://github.com/bounswe/bounswe2024group11/blob/main/Zenith_Project_Plan.pod) with my colleagues [Ceydanur Şen](https://github.com/ceydanursen) and [Muhammet Emin Çiftçi](https://github.com/meminciftci) based on the latest feedback, incorporating suggestions and adjusting tasks, timelines, and milestones accordingly to stay on track. | Planning | 3 hours | 4 hours |
 | Moderated the weekly team meeting, facilitating discussion and distributing tasks for the second milestone, enhancing team coordination and focus. | Meeting | 1 hour | 1 hour |
+| Updated the [GitHub roadmap](https://github.com/orgs/bounswe/projects/51/views/4) with [Hasan Kerem Şeker](https://github.com/hks1444) to align with the second milestone of the project plan, ensuring that all project activities are accurately reflected and up to date for team and stakeholder reference. | Planning | 1 hour | 30 min |
