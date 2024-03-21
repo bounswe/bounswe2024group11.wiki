@@ -37,3 +37,8 @@
 | Created RAM table. The table can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)                                          | Repo, Research | 30 minutes | 30 minutes |
 | Reviewed and Gave feedback to Project Plan | Repo | 30 minutes | 30 minutes |
 | Contributed to the Milestone Report | Repo | 1 hour | 1 hour |
+
+## Week 5: 19-25 March
+| Task                                                      | Type      | Time Taken | Estimated Time |
+|-----------------------------------------------------------|-----------|------------|----------------|
+| Learned Class Diagrams at [link](https://www.uml-diagrams.org/class-diagrams-overview.html) | Repo | 1.5 hour | 1 hour |
