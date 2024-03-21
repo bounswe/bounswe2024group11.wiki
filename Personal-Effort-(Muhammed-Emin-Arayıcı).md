@@ -38,3 +38,12 @@
 | Created all desktop mock-up screens with [Ümit Can Evleksiz](https://github.com/umitcan07) in [the workspace of our Figma team](https://www.figma.com/file/BefZiYhQw14Bo1euCuhyBh/Mockups?type=design&node-id=0%3A1&mode=design&t=fycj9tYPHrpIXfDu-1). This included designing interfaces for the main user interactions identified in the project requirements and scenarios. The final designs have been shared with the team for feedback. | Design | 5 hours | 6 hours |
 | Revised the scenarios with [Ümit Can Evleksiz](https://github.com/umitcan07) to ensure consistency with the mock-up screens being designed. This included updating scenario descriptions to reflect the finalized design elements and user flows depicted in the Figma mock-ups. | Review | 30 mins | 30 mins |
 | Put all desktop mock-up screens to the five different scenario pages in the wiki accordingly. Each screen was associated with its relevant user scenario to facilitate a comprehensive understanding of the user flow and to provide a visual guide for the team. You can see the mock-up screens in the Mock-ups section of the pages [Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1), [Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2), [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3), [Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4), and [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5). | Repo | 1 hour | 1 hour |
+| Updated my personal efforts page on the project wiki, ensuring all contributions were accurately reflected and easily accessible for team review. | Repo | 2 hours | 3 hours |
+| Updated the Responsibility Assignment Matrix (RAM) table to reflect current project roles and responsibilities, ensuring clarity and alignment within the team. | Repo | 1 hour | 30 min |
+
+## Week #6 March 19 - March 25
+
+| Task | Type | Estimated Time | Time Taken |
+| :--- | :--- | :------------- | :--------- |
+| Revised the project plan with my colleagues [Ceydanur Şen](https://github.com/ceydanursen) and [Muhammet Emin Çiftçi](https://github.com/meminciftci) based on the latest feedback, incorporating suggestions and adjusting tasks, timelines, and milestones accordingly to stay on track. | Planning | 3 hours | 4 hours |
+| Moderated the weekly team meeting, facilitating discussion and distributing tasks for the second milestone, enhancing team coordination and focus. | Meeting | 1 hour | 1 hour |
