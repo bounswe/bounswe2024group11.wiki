@@ -49,6 +49,7 @@
 | 1  | Asking Suzan Uskudarli about blurred points in drawing diagrams.  | TBD   | 24 March, 23:59 | ⬜️   |
 | 2  | Drawing Use Case Diagram  | Arda Vural - Ceydanur Şen - Muhammed Emin Arayıcı - Ozan Oytun Karakaya - Ümit Can Evleksiz   | 25 March, 23:59 | ⬜️   |
 | 3  | Drawing Class Diagram  | Emre Kılıç - Hasan Kerem Şeker - Muhammet Emin Çiftçi - Mücahit Erdoğan Ünlü - Yunus Kağan Aydın   | 25 March, 23:59 | ⬜️   |
+| 4  | Documenting the meeting #9 notes  | Yunus Kağan Aydın   | 22 March, 23:59 | ✅   |
 
 ##  📝 Additional Notes
 
