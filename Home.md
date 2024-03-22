@@ -62,7 +62,7 @@ Our project plan could be accessed as a Gantt Chart and Network Chart from the c
 | 2024-03-15 | [Meeting #7](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237) |
 | 2024-03-16 | [Requirements Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Requirements-Meeting-%231) |
 | 2024-03-20 | [Meeting #8](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%238) |
-| 2024-03-22 | [Meeting #8](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%239) |
+| 2024-03-22 | [Meeting #9](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%239) |
 
 
 ## 📚 Resources
