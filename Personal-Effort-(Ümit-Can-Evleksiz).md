@@ -25,17 +25,30 @@
 ## Week 3: 27 February - 4 March
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
-| |      |  |
+| Attended Weekly Meeting |      |  |
 
 
 ## Week 4: 5-11 March
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
-|  |      |  |
+| Attended Weekly Meeting |      |  |
 
-## Week 4: 12-18 March
+## Week 5: 12-18 March
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
-|  |      |  |
+| Met up with M.Emin Arayıcı, discussed the technologies and the current status of the project, reviewed Wiki | General | 1 hour |
+| Created Figma team, put the existing assets in | Design | 30 mins |
+| Designed application assets, logo, and the overall theme | Design | 30 mins |
+| Designed mockup screens for the user scenarios | Design     | 8 Hours |
+| Reviewed and gave feedback on user scenarios, and the project plan | Wiki | 1 hour |
+| Worked on the Milestone deliverables, prepared content for report | Wiki | 3 hours |
+| Reworked the issue templates, and adjusted it to our needs | Repo | 30 mins |
+| Met up with Hasan Kerem, Emre, and Mücahit, and worked on the milestone and wiki pages | 
+
+## Week 6: 19-26 March
+| Task                                                      | Type      | Time Taken |
+|:-----------------------------------------------------------|:-----------|:------------|
+| Researched User Diagrams  | Research | 1 hour |
+| Attended Diagrams Meeting | Meeting  | 30mins |
 
 
