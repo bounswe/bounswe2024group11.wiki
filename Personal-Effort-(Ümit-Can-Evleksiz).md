@@ -25,13 +25,15 @@
 ## Week 3: 27 February - 4 March
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
-| Attended Weekly Meeting |      |  |
+| Attended Weekly Meeting |    Meeting  | 1 Hour |
 
 
 ## Week 4: 5-11 March
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
-| Attended Weekly Meeting |      |  |
+| Attended Weekly Meeting |  Meeting    |  1 Hour |
+| Initialized Github discussions and and Projects | Repo | 30 mins |
+| Added lecture & PS notes to the Discussions tab | Repo | 15 mins | 
 
 ## Week 5: 12-18 March
 | Task                                                      | Type      | Time Taken |
@@ -42,8 +44,10 @@
 | Designed mockup screens for the user scenarios | Design     | 8 Hours |
 | Reviewed and gave feedback on user scenarios, and the project plan | Wiki | 1 hour |
 | Worked on the Milestone deliverables, prepared content for report | Wiki | 3 hours |
-| Reworked the issue templates, and adjusted it to our needs | Repo | 30 mins |
+| Reworked the issue templates, and adjusted them to our needs | Repo | 30 mins |
 | Met up with Hasan Kerem, Emre, and Mücahit, and worked on the milestone and wiki pages | 
+| Researched SPARQL, created a Wiki research page, and populated essential information in it | Research | 1 hour |
+| Organized Wiki landing, sidebar, and refined the team members page for the milestone | Wiki | 2 hour |
 
 ## Week 6: 19-26 March
 | Task                                                      | Type      | Time Taken |
