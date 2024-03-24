@@ -30,7 +30,7 @@ We have displayed how an unregistered user might use our app, and how our can be
 More scenarios can be reached from the sidebar or resources section below
 
 #### [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)
-Our project plan could be accessed as a Gantt Chart and Network Chart from the corresponding section. Plan is predictively designed and closer processes are going to be more detailed. We are currently close to the Milestone 1.
+Our project plan could be accessed as a Gantt Chart and Network Chart from the corresponding section. Plan is predictively designed and closer processes are going to be more detailed. We are currently working on [Milestone 2](https://github.com/bounswe/bounswe2024group11/milestone/2).
 
 ## 🧑🏼‍💻 Contributors
 
