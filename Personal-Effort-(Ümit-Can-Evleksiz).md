@@ -54,5 +54,6 @@
 |:-----------------------------------------------------------|:-----------|:------------|
 | Researched User Diagrams  | Research | 1 hour |
 | Attended Diagrams Meeting | Meeting  | 30mins |
+| Attended the PS, took notes and shared it in Github Discussion | Repo | 1 hour |
 
 
