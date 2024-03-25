@@ -8,7 +8,7 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 |------------|----------------------------------------------------------|
 | 🟥 Lead      | Main responsible for the task |
 | 🟨 Contributor  | Contributes to the task |
-| 🟦 Moderator  | Moderates the task if it is going according to the plan |
+| 🟦 Approval  | Approves the item as complete |
 | 🟩 Reviewer  | Reviews and gives feedback to the contributors |
 | ⬜ Not Contributed  | Did not participate in the task |
 
