@@ -1,0 +1,55 @@
+<!--- Provide an image (optional) -->
+
+## 📗 General
+
+<!--- Provide the information about the date, location, time, and duration -->
+
+| 📆 Date       | 📍 Location    | ⏰ Time  | ⌛ Duration  |
+|---------------|----------------|----------|-------------|
+| Mar 27, 2024  |  Google Meet    | 21:00    | 60 minutes  |
+
+## 🧑🏼‍💻 Participants
+
+<!--- Provide the information about members who participated -->
+<!--- Use ✅ for participated members -->
+<!--- Use ⬜️ for non-participated members --> 
+
+|Present| Participant            |
+|-------|------------------------|   
+|  ⬜️  | Arda Vural             | 
+|  ⬜️  | Ceydanur Şen           | 
+|  ✅  | Emre Kılıç             | 
+|  ✅  | Hasan Kerem Şeker      | 
+|  ✅  | Muhammed Emin Arayıcı  | 
+|  ⬜️  | Muhammet Emin Çiftçi   | 
+|  ✅  | Mücahit Erdoğan Ünlü   | 
+|  ✅  | Ozan Karakaya          |  
+|  ✅  | Ümit Can Evleksiz      | 
+|  ⬜️  | Yunus Kağan Aydın      | 
+
+## 📅 Agenda
+
+<!--- Provide the information about objective tasks to be discussed on -->
+
+|   | Objective          |
+|---|--------------------|
+| 1 | Discussed the current status of the Class and Use Case Diagrams |     |
+
+
+
+## 📌 Action Items
+
+<!--- Provide the information about what to do, who took which task, the responsibilities of each member etc. -->
+<!--- Use ✅ for finished actions -->
+<!--- Use ⬜️ for unfinished actions -->
+
+|    | Action     | Responsible | Deadline  | State |
+|----|------------|-------------|-----------|-------|
+| 1  |            |             |           |  ⬜️   |
+
+##  📝 Additional Notes
+
+<!-- Provide any additional information if needed -->
+
+
+
