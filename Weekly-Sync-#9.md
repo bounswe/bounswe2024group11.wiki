@@ -1,4 +1,4 @@
-<!--- Provide an image (optional) -->
+<img width="1728" alt="Screenshot 2024-03-27 at 22 27 00" src="https://github.com/bounswe/bounswe2024group11/assets/68506701/35cd0a5f-05f6-48a2-85e1-759ebf26c77b">
 
 ## 📗 General
 
@@ -6,7 +6,7 @@
 
 | 📆 Date       | 📍 Location    | ⏰ Time  | ⌛ Duration  |
 |---------------|----------------|----------|-------------|
-| Mar 27, 2024  |  Google Meet    | 21:00    | 60 minutes  |
+| Mar 27, 2024  |  Google Meet    | 21:00    | 90 minutes  |
 
 ## 🧑🏼‍💻 Participants
 
