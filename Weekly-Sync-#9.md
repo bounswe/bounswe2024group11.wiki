@@ -43,9 +43,9 @@
 <!--- Use ✅ for finished actions -->
 <!--- Use ⬜️ for unfinished actions -->
 
-|    | Action     | Responsible | Deadline  | State |
-|----|------------|-------------|-----------|-------|
-| 1  |            |             |           |  ⬜️   |
+|    | Action     | Responsible | Deadline  |
+|----|------------|-------------|-----------|
+| 1  |            |             |           |
 
 ##  📝 Additional Notes
 
