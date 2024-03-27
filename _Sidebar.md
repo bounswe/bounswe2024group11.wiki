@@ -18,16 +18,17 @@
 
 ## 📆 Meeting Notes
 
-- [2024-02-18 Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231)
-- [2024-02-24 Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%232)
-- [2024-03-02 Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233)
-- [2024-03-06 Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234)
-- [2024-03-11 Meeting #5](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%235)
-- [2024-03-13 Meeting #6](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%236)
-- [2024-03-15 Meeting #7](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237)
+- [2024-02-18 Weekly Sync #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231)
+- [2024-02-24 Weekly Sync #2](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%232)
+- [2024-03-02 Weekly Sync #3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233)
+- [2024-03-06 Weekly Sync #4](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234)
+- [2024-03-11 Weekly Sync #5](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%235)
+- [2024-03-13 Weekly Sync #6](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%236)
+- [2024-03-15 Weekly Sync #7](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237)
 - [2024-03-16 Requirements Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Requirements-Meeting-%231)
-- [2024-03-20 Meeting #8](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%238)
+- [2024-03-20 Weekly Sync #8](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%238)
 - [2024-03-22 Diagrams Meeting](https://github.com/bounswe/bounswe2024group11/wiki/Diagrams-Meeting)
+- [2024-03-27 Weekly Sync #9](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%239)
 
 
 ## 📍 Milestones
