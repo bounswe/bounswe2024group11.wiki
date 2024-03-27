@@ -33,8 +33,8 @@
 
 |   | Objective          |
 |---|--------------------|
-| 1 | Discussed the current status of the Class and Use Case Diagrams |     |
-
+| 1 | Discussed the current status of the Class and Use Case Diagrams |  
+| 2 | Went over the Class Diagram in-depth, discussed some of the design decisions such as search history array, WikiData use  | 
 
 
 ## 📌 Action Items
