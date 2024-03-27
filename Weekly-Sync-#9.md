@@ -49,6 +49,7 @@
 |----|------------|-------------|-----------|
 | 1  | Ask Suzan Hoca about diagrams                  |  Ümit Can Evleksiz              |  March 27, 2024    |
 | 2  | Schedule a meeting with the TA or Suzan Hoca   |  Ümit Can Evleksiz, Emre KILIÇ  |  March 29, 2024    |
+| 3  | Add Sequence Diagrams to the RAM | Ümit Can Evleksiz | March 29, 2024 |
 
 
 ##  📝 Additional Notes
