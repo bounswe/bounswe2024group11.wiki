@@ -3,12 +3,14 @@ classDiagram
 
     class User{
         <<abstract>>
+        -searchEngine: SearchEngine
+        +getSearchEngine() SearchEngine
         +login(username: String, password: String) int
-   
     }
     class GuestUser{
         +register(username: String, email: String, password: String) int
     }
+
     class RegisteredUser{
         -username: String
         -profile: Profile
@@ -33,39 +35,94 @@ classDiagram
         +getProfilePicture() Image
         +setProfilePicture(image: Image) int        
     }
-    class Post {
-        -title: String
+    class Content{
         -text: String
-        -image: Image
         -publication_date: Date
         -edit_date: Date
         -author: RegisteredUser
         -comments: List~Comment~
+        
+        +getText() String
+        +getPublicationDate() Date
+        +getEditDate() Date
+        +getAuthor() RegisteredUser
+
+        +setText(text: String) int        
+        +addComment(comment: Comment) int
+        +removeComment(comment: Comment) int
+
+    }
+    class Post {
+        -title: String
+        -image: Image
+
+        -comment_count: int
+
         -like_count: int
         -like_list: List~RegisteredUser~
-        <!--- can be username list --->
+
         -bookmark_count: int
-        -comment_count: int
+        +getTitle() String
+        +getImage() Image
+        +getComments() List~Comment~
+        +getLikeCount() int
+        +getLikeList() List~RegisteredUser~
+        +getBookmarkCount() int
+        +getCommentCount() int
+        
+        +setTitle(title: String) int
+        +setImage(image: Image) int
+
+
+        +likePost(user: RegisteredUser) int
+        +unlikePost(user: RegisteredUser) int
+        +bookmarkPost(user: RegisteredUser) int
+        +unbookmarkPost(user: RegisteredUser) int
+
     }  
     class Comment{
-        -title: String
-        -text: String
-        -publication_date: Date
-        -author: RegisteredUser
-        -comments: List~Comment~
-        <!--- can be removed --->
+        -parent: Content
+
+        +getParent() Content
     }
     class Feed{
         -post_list
+        +populateFeed(user: User) int
     }
     class SearchEngine{
-        +searchPostByKeyword(keyword: String) List~Post~
-        +sortByDate() List~Post~
+        -searchHistory: List~String~
+
+        +query(keyword: String) SearchResult
     }
-    class WikidataSearch{
-        
+    class SearchResult{
+        -result_list: List~Content~
+        -wiki_data_result: WikiData
+        +getResultList() List~Content~
+        +getWikiDataResult() WikiData
+
+        +sortResultsByDate() int
+        +sortResultsByPopularity() int
     }
-    Profile "1" *-- "1" RegisteredUser
+    class WikiData{<-- this should be revised -->
+        -key_set: Set~String~
+        -value_set: Set~String~
+        +getKeySet() Set~String~
+        +get(key: String) String
+    }
+    Profile "1" *-- "1" RegisteredUser : has
+    SearchEngine "1" *-- "1" SearchResult : returns
     User <|-- RegisteredUser
     User <|-- GuestUser
+    Content <|-- Post
+    Content <|-- Comment
+    Content "1" *-- "0..*" Comment : has
+    Content "1" -- "1" RegisteredUser : owns
+    Post "1" -- "0..*" RegisteredUser : likes
+    Feed "1" *-- "1" User : has
+    User "1" *-- "1" SearchEngine : uses
+    SearchResult "0..*" -- "0..*" Content : is_result_of
+    SearchResult "0..*" -- "0..*" WikiData : is_result_of
+
 ```
+
+
