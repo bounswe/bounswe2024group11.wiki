@@ -1,4 +1,4 @@
-## Week 1: 13-19 February
+## Week 1: 13 - 19 February
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
 | Participated in the group meeting                         | General   | 1.5 hour     |
@@ -15,7 +15,7 @@
 | Worked on the formatting of Sidebar                      | Repo      | 15 minutes |
 | Added 3 repos to the research page                        | Research    | 1 hours |
 
-## Week 2: 20-26 February
+## Week 2: 20 - 26 February
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
 | Created issues for group members to further organize Wiki pages | Repo     | 1 hour |
@@ -28,14 +28,14 @@
 | Attended Weekly Meeting |    Meeting  | 1 Hour |
 
 
-## Week 4: 5-11 March
+## Week 4: 5 - 11 March
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
 | Attended Weekly Meeting |  Meeting    |  1 Hour |
 | Initialized Github discussions and and Projects | Repo | 30 mins |
 | Added lecture & PS notes to the Discussions tab | Repo | 15 mins | 
 
-## Week 5: 12-18 March
+## Week 5: 12 - 18 March
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
 | Met up with M.Emin Arayıcı, discussed the technologies and the current status of the project, reviewed Wiki | General | 1 hour |
@@ -49,11 +49,19 @@
 | Researched SPARQL, created a Wiki research page, and populated essential information in it | Research | 1 hour |
 | Organized Wiki landing, sidebar, and refined the team members page for the milestone | Wiki | 2 hour |
 
-## Week 6: 19-26 March
+## Week 6: 19 - 26 March
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
 | Researched User Diagrams  | Research | 1 hour |
 | Attended Diagrams Meeting | Meeting  | 30mins |
-| Attended the PS, took notes and shared it in Github Discussion | Repo | 1 hour |
+| Attended the PS, took notes, and shared it in Github Discussion | Repo | 1 hour |
+| Updated Personal Efforts Page | Repo | 30 mins |
+
+## Week 7: 27 March - 2 April
+| Task                                                      | Type      | Time Taken |
+|:-----------------------------------------------------------|:-----------|:------------|
+| Attended Weekly Sync  | Meeting | 1 hour |
+| Updated Personal Efforts Page | Repo  | 30 mins |
+| Reviewed Class Diagram | Design | 15 mins |
 
 
