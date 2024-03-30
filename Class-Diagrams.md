@@ -109,14 +109,13 @@ classDiagram
         +sortResultsByPopularity() int
     }
     class WikiData{
-        -key_set: Set~String~
-        -values: List~String~
+        -content: Hashmap~String, String~
         +getKeySet() Set~String~
         +getValueFromKey(key: String) String
     }
     class Image {
-        -image_alt_text: String
-        -image_url: String
+        -alt_text: String
+        -url: String
         
         +getUrl() String
         +getAltText() String
