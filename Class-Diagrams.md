@@ -19,6 +19,8 @@ classDiagram
         -muted_list: List~RegisteredUser~
         +getProfile() Profile
         +getUsername() String
+        +blockUser(user:RegisteredUser) int
+        +unblockUser(user:RegisteredUser) int
         
     }
     class Profile{
