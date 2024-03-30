@@ -97,16 +97,22 @@ classDiagram
     class SearchEngine{
         -search_history: List~String~
 
-        +query(keyword: String) SearchResult
+        +query(keyword: String, filter: Filter, order: Enum) SearchResult
+    }
+    class Filter {
+        -author: String
+        -from_date: Date
+        -to_date: Date
+            
+        +getAuthor() String
+        +getFromDate() String
+        +getToDate() String
     }
     class SearchResult{
         -result_list: List~Content~
         -wiki_data_result: WikiData
         +getResultList() List~Content~
         +getWikiDataResult() WikiData
-
-        +sortResultsByDate() int
-        +sortResultsByPopularity() int
     }
     class WikiData{
         -content: Hashmap~String, String~
