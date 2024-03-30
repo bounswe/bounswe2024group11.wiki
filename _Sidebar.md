@@ -49,7 +49,6 @@
 - [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3)
 - [Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4)
 - [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)
-- [Use Case Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Use-Case-Diagrams)
 - [Class Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Class-Diagrams)
 
 
@@ -64,6 +63,7 @@
 - [Wikidata API](https://github.com/bounswe/bounswe2024group11/wiki/WikiData-API)
 - [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 - [SPARQL Research](https://github.com/bounswe/bounswe2024group11/wiki/SPARQL-Research)
+- [Use Case Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Use-Case-Diagrams)
 
 ## 🗂️ Templates
 
