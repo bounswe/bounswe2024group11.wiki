@@ -50,7 +50,7 @@
 - [Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4)
 - [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)
 - [Class Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Class-Diagrams)
-
+- [Sequence Diagram](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams)
 
 ## 🔎 Research
 
