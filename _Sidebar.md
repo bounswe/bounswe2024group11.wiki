@@ -63,7 +63,7 @@
 - [Semantic Search](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search)
 - [Wikidata API](https://github.com/bounswe/bounswe2024group11/wiki/WikiData-API)
 - [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
-- [SPARQL Research](https://github.com/bounswe/bounswe2024group11/wiki/SPARQL-Research)
+- [SPARQL Research](https://github.com/bounswe/bounswe2024group11/wiki/SPARQL)
 - [Use Case Diagrams Research](https://github.com/bounswe/bounswe2024group11/wiki/Use-Case-Diagrams-Research)
 
 ## 🗂️ Templates
