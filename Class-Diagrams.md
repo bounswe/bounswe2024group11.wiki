@@ -3,7 +3,7 @@ classDiagram
 
     class User{
         <<abstract>>
-        -searchEngine: SearchEngine
+        -search_engine: SearchEngine
         +getSearchEngine() SearchEngine
         +login(username: String, password: String) int
     }
@@ -52,7 +52,6 @@ classDiagram
         +setText(text: String) int        
         +addComment(comment: Comment) int
         +removeComment(comment: Comment) int
-
     }
     class Post {
         -title: String
@@ -92,7 +91,7 @@ classDiagram
         +populateFeed(user: User) int
     }
     class SearchEngine{
-        -searchHistory: List~String~
+        -search_history: List~String~
 
         +query(keyword: String) SearchResult
     }
@@ -105,25 +104,34 @@ classDiagram
         +sortResultsByDate() int
         +sortResultsByPopularity() int
     }
-    class WikiData{<-- this should be revised -->
+    class WikiData{
         -key_set: Set~String~
-        -value_set: Set~String~
+        -values: List~String~
         +getKeySet() Set~String~
-        +get(key: String) String
+        +getValueFromKey(key: String) String
     }
+    class Image {
+        -image_alt_text: String
+        -image_url: String
+        
+        +getUrl() String
+        +getAltText() String
+    }
+
     Profile "1" *-- "1" RegisteredUser : has
-    SearchEngine "1" *-- "1" SearchResult : returns
+    SearchEngine "1" --* "1" SearchResult : returns
     User <|-- RegisteredUser
     User <|-- GuestUser
     Content <|-- Post
     Content <|-- Comment
-    Content "1" *-- "0..*" Comment : has
+    Content "1" --* "0..*" Comment : has
     Content "1" -- "1" RegisteredUser : owns
     Post "1" -- "0..*" RegisteredUser : likes
     Feed "1" *-- "1" User : has
-    User "1" *-- "1" SearchEngine : uses
+    User "1" --* "1" SearchEngine : uses
     SearchResult "0..*" -- "0..*" Content : is_result_of
     SearchResult "0..*" -- "0..*" WikiData : is_result_of
+    Post "0..*" --* "0..*" Image
 
 ```
 
