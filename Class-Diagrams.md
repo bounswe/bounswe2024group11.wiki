@@ -21,6 +21,10 @@ classDiagram
         +getUsername() String
         +blockUser(user:RegisteredUser) int
         +unblockUser(user:RegisteredUser) int
+        +followUser(user: RegisteredUser) int
+        +unfollowUser(user: RegisteredUser) int
+        +muteUser(user: RegisteredUser) int
+        +unmuteUser(user: RegisteredUser) int
         
     }
     class Profile{
@@ -118,20 +122,21 @@ classDiagram
         +getAltText() String
     }
 
+    Content "1" -- "1" RegisteredUser : owns
+    User <|-- RegisteredUser
+    Post "1" -- "0..*" RegisteredUser : likes
     Profile "1" *-- "1" RegisteredUser : has
     SearchEngine "1" --* "1" SearchResult : returns
-    User <|-- RegisteredUser
-    User <|-- GuestUser
+    RegisteredUser "0..*" -- "0..*" RegisteredUser : interacts
     Content <|-- Post
     Content <|-- Comment
     Content "1" --* "0..*" Comment : has
-    Content "1" -- "1" RegisteredUser : owns
-    Post "1" -- "0..*" RegisteredUser : likes
     Feed "1" *-- "1" User : has
     User "1" --* "1" SearchEngine : uses
     SearchResult "0..*" -- "0..*" Content : is_result_of
     SearchResult "0..*" -- "0..*" WikiData : is_result_of
     Post "0..*" --* "0..*" Image
+    User <|-- GuestUser
 
 ```
 
