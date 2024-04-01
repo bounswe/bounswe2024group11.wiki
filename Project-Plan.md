@@ -7,6 +7,114 @@
 
 - You can find the ProjectLibre file of the project plan [here](https://drive.google.com/file/d/1xleMHeXdIUpA67wxehXns0ixfnptn3kM/view?usp=drive_link). 
 
+# Task Explanations
+
+## **Milestone 1**
+This task mostly covers **Requirement Specification** and creation of **Scenarios** and **Mock-Ups**.
+
+## **Software Design**
+This task covers where team creates UML Diagrams for different aspects of the project such as *Use-Case*, *Class Diagrams*, *Sequential Diagrams* for program behaviors. Here can be assessed as last point before the **UI/UX Design**.
+
+## **UI/UX Design**
+This task covers the process of creation of screens according the proceeding design steps that will constitute the overall application. It is important to note that this task is conducted just after the **Software Design** process. This work package completes the **Milestone 2** specified by our team.
+
+## **Milestone 2** 
+As it is stated above, we want to place a milestone before starting any development related task, where we can evaluate our progression and take necessary actions if needed.
+
+## **Implementation** 
+This task covers the main implementation part of the project that are designed at proceeding steps. It is splited into seven work packages.
+
+### 1. User Management
+ - This package lays the foundation for user interaction with our application by implementing core functionalities that enable users to register and log in. These features are pivotal for personalizing the user experience and ensuring secure access to user-specific functionalities.
+
+#### 1.1 Registration
+ - Allows new users to create an account by providing essential information, ensuring that they can securely and effectively engage with the application.
+
+#### 1.2 Log-in
+ - Enables returning users to securely access their accounts, marking the entry point for personalized user experiences.
+
+### 2. Post Management
+Focused on the creation and interaction with content, this package is central to the social aspect of our application. It includes:
+
+#### 2.1 Posting
+ - Users can share content, a fundamental feature for any social platform.
+
+#### 2.2 Liking
+ - Allows users to express appreciation for content.
+
+#### 2.3 Bookmarking
+ - Users can save content for later, enhancing the content engagement experience.
+
+#### 2.4 Commenting
+ - Enables discussions and user engagement with content.
+
+### 3. User-to-User Interactions
+This package aims to enhance the social networking aspect by facilitating user interactions beyond content, including:
+
+#### 3.1 Follow
+ - Users can follow others to receive updates, fostering community building.
+
+#### 3.2 Mute
+ - Allows users to hide content from specific sources without unfollowing.
+
+#### 3.3 Block
+ - Users can prevent specific other users from interacting with them, ensuring a safer user environment.
+
+### 4. Feed
+A dynamic, personalized feed of content based on user interests, followings, and interactions. This feature is critical for user retention and engagement, showcasing the most relevant and engaging content to each user.
+
+### 5. Search
+Enables users to find content, users, or topics of interest within the application, a key feature for navigating the wealth of content and profiles within the platform.
+
+### 6. Wikidata Integration
+This package integrates external content and functionalities from Wikidata, enhancing the richness of content and search capabilities:
+
+#### 6.1 Post Integration
+ - Enriches posts with structured data from Wikidata.
+
+#### 6.2 Search Integration
+ - Leverages Wikidata to enhance search functionality, providing more comprehensive and relevant search results.
+
+### 7. Profile Page Management
+Centers on personalizing the user profile page, allowing users to present themselves and their interactions within the community:
+
+#### 7.1 Profile Overview
+ - Displays user information and content, offering a snapshot of user activity and interests.
+
+#### 7.2 Interaction Stats
+ - Showcases statistics related to a user’s interactions within the app, such as followers, likes received, and content shared.
+        
+### **Non-Functional Requirements Implementation**
+While implementing functional requirements such as implementation and tests & bugfixing, our team works on this part in parallel. Since this task is done at the background, this part is not added specifically to the plan. This task covers the main three sub-tasks defined by our team as Non-Functional Requirements, which are:
+
+#### 1. Security Requirements Implementation
+
+#### 2. Performance Requirements Implementation
+#### 3. Compatibility Requirements Implementation
+
+Whole process starting from **Implementation** until the end of the **Deployment** includes necessary *Security* related actions to be taken, thus it is provided with more time than other two sub-tasks.
+
+**Performance Requirements Implementation** and **Compatibility Requirements Implementation** sub-tasks are assessed more relevant with the **Tests & Bug Fixes** and **Deployment** tasks, thus they are conducted parallel with those main tasks.
+
+## **Tests & Bug Fixes**
+After the completion of implementation, unit tests and compatibility related works should be handled in this period while also handling the deployment of the app. As team, we have decided to allocate two weeks after **Implementation** for this task together with deployment.
+
+## **Deployment**
+This task covers the work where the deployment process will take place while conducting **Tests & Bug Fixes**. Here can be thought as the part where the team will be focusing the *Security*, *Performance* and *Compatibility* related issues before releasing the application.
+
+## **Milestone 3** 
+After completion of all development and releasing process, we have our deliverable as application where we wanted to place another milestone.
+
+# Milestones
+## Milestone 1 - 18.03.2024
+* After Requirement Specification and Reviews, the first milestone shall be done and delivered at 18.03.2024 because the requirements and details of the project will be decided and boundaries will be known after Requirement Specification.
+
+## Milestone 2 - 05.04.2024
+* After Software Design and Reviews, the second milestone shall be reached at 05.04.2024 and design part of the software that will be used in the implementation of Zenith App shall be concluded.
+
+## Milestone 3 - 14.05.2024
+* After the Deployment of Zenith App, the project shall be successfully completed and the final milestone shall be reached. 
+  
 # Project Plan Scheme (Gantt Chart & Network Chart)
 
 ## Gantt Chart
@@ -26,61 +134,5 @@
 - There are two review tasks associated with Requirement Specification task and Software Design task. Since reviews can be executed parallel with succeeding tasks, they don't create any sequential dependencies after completion dates.
 - Software Design and UI/UX tasks are not linked with sequential dependency since UI/UX Design task should start to be executed while Software Design task is in process as the team planned. 
 
-# Tasks
-## Requirement Specification
-* All project artifacts shall be documented on the repository. 
-* Artifacts will consist of scenarios, mockups, elicitation related questions, and overall requirements.
-### Review of Requirement Specification
-* All requirement specifications that are determined before will be reviewed and further actions will be taken if necessary. (e.g. going back to the requirement specification step)
-## Software Design
-* "What" part of the software design shall be decided and structure of the software that will be used to implement the project shall be made clear.
-### Review of Requirement Specification
-* All requirement specifications that are determined before this step shall be reviewed and further actions will be taken if necessary. (e.g. going back to the requirement specification step)
-## UI/UX Design
-* "What" part of the user interface(UI) and user experience(UX) design shall be decided.
-## Implementation
- * Implementation of the design that we decide to do in Software and UI/UX Design step shall be done in the end of this process. 
-* ### User Requirements Implementation
-  * Accounts requirements consisting of register system, log-in/log-out system, password delete system and account delete system shall be implemented in this process.
-  * Post requirements consisting of creating, liking, bookmarking, editing, deleting a post and commenting on a post shall be implemented in this process.
-  * User interaction requirements consisting of User-to-User and User-to-System interactions shall be implemented in this process.
-  * Smaller subtasks such as login implementation should be added to ProjectLibre when the design process ends and we get closer to implementation process.
-* ### System Requirements Implementation
-  * Authentication requirements and Feed requirements shall be implemented sequentially in that process.
-  * Searching and browsing requirements consisting of semantic searching, sorting, filtering and providing additional metadata information shall be implemented in that process.
-  * Smaller subtasks should be added to ProjectLibre when the design process ends and we get closer to implementation process.
- 
-* User Requirements and System Requirements shall be implemented parallelly and information exchange should be done.
-## Tests & Bug Fix
- * After the implementation process, the code and other materials shall be tested and the bugs that we encounter shall be fixed and reviewed in order to prevent other potential problems.
-* ### Security Related Work
-  * Password-based authentication should be provided.
-  * Prevention of unauthorized access to accounts should be provided.
-  * Encryption and security by HTTPS protocol should be provided.
-  * The terms of use and privacy policy should be provided for users to accept upon registration.
-* ### Performance Related Work
-  * Response time of the system to user should be improved to the point that it is at most 5 seconds.
-  * Response time of the network to system should be improved to the point that it is at most 10 seconds.
-  * At most 30% of CPU for CPU Utilization should be provided.
-  * At most 30% of memory for memory Utilization should be provided.
-* ### Compatibility Related Work
-  * Support for Chrome version 124.0.6356.6 or later should be provided.
-  * Support for Android version 14 or later should be provided.
 
-* Non-functional requirements, which are security, performance and compatibility related work, should be implemented in parallel with each other. They should also be initialized before the end of implementation phase, but have the possibility to end at the end of the deployment phase.
-
-## Deployment
- * Potential security issues shall be tested and fixed.
- * Performance related problems shall be found and if necessary, improvements should be done.
-
-# Milestones
-## Milestone 1 - 18.03.2024
-* After Requirement Specification and Reviews, the first milestone shall be done and delivered at 18.03.2024 because the requirements and details of the project will be decided and boundaries will be known after Requirement Specification.
-
-## Milestone 2 - 05.04.2024
-* After Software Design and Reviews, the second milestone shall be reached at 05.04.2024 and design part of the software that will be used in the implementation of Zenith App shall be concluded.
-
-## Milestone 3 - 29.05.2024
-* After the Deployment of Zenith App, the project shall be successfully completed and the final milestone shall be reached. 
-  
 
