@@ -1,1 +1,1 @@
-![image](https://github.com/bounswe/bounswe2024group11/assets/68506701/27e44499-0e47-4da1-99c5-c6ca6d7f95d3)
+![use_case_diagram](https://github.com/bounswe/bounswe2024group11/assets/72305188/9f9704ea-32bd-46a9-af1c-74d367b9acfd)
