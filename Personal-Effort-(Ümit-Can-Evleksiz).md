@@ -65,5 +65,5 @@
 | Reviewed Class Diagram | Design | 15 mins |
 | Met up with Hasan Kerem and discussed the sequence diagrams and use case diagrams | Design | 1 hour |
 | Met up with Emre and discussed (review, revise) the class diagram | Design | 1 hour |
-
+| Attended the meeting with our TA, Kutay | Meeting | |
 
