@@ -10,7 +10,8 @@
 # Project Plan Scheme (Gantt Chart & Network Chart)
 
 ## Gantt Chart
-<img width="2160" alt="Screenshot 2024-03-19 at 21 34 00" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/fc37428f-6d55-4feb-9363-1bb8ad26f0b0">
+
+<img width="2160" alt="Screenshot 2024-04-01 at 22 53 46" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/34f717ff-0428-4732-a476-7a69e02ecc60">
 
 - Here general tasks are shown through the expected timeline of the project. It is important to note that partition of sub-tasks are not completed since details of those are not yet discussed and specified yet at the time of last editing period of this documentation. 
 - In order to catch expected deadlines required by CmpE352 course schedules, non-sequential tasks shall be executed in parallel and those tasks are displayed in Gantt Chart.
@@ -18,11 +19,8 @@
 
 ## Network Chart
 
-<img width="1194" alt="Screenshot 2024-03-19 at 21 37 53" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/392511f4-272a-4ecd-94ae-c556b0f709c9">
+<img width="2160" alt="Screenshot 2024-04-01 at 22 55 30" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/f1ff0914-4fbf-4979-9813-0c8759973f31">
 
----
-
-<img width="1517" alt="Screenshot 2024-03-19 at 21 37 09" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/168795c1-df1b-44d5-be53-8ac704bac22b">
 
 - In Network Chart, dependencies among the general are displayed. 
 - There are two review tasks associated with Requirement Specification task and Software Design task. Since reviews can be executed parallel with succeeding tasks, they don't create any sequential dependencies after completion dates.
