@@ -26,9 +26,10 @@ like counter, a list of people that liked the post.
 * 1.1.1.2 Registered users shall be able to log in to the system by providing username and password.
 
 * 1.1.1.3 Registered users shall be able to reset their passwords.
+  * 1.1.1.3.1 Registered users shall receive email when they reset their passwords.
 
 * 1.1.1.4 Registered users shall be able to delete their accounts.
-
+  * 1.1.1.4.1 Registered users shall receive email when they delete their accounts.
 * 1.1.1.5 Registered users shall be able to log out from the system.
 
 * 1.1.1.6 Registered users should have a profile page.
@@ -45,17 +46,17 @@ like counter, a list of people that liked the post.
   * 1.1.2.1.2 The post author should be able to provide an image for the post.
   * 1.1.2.1.3 Users shall be able to see the author of the post.
 
-* 1.1.2.2 Registered users shall be able to like a post.
-  * 1.1.2.2.1 Users shall be able to see how many people have liked the post.
-  * 1.1.2.2.2 Users shall be able to see who liked the post.
+* 1.1.2.2 Registered users shall be able to like/unlike a post.
+  * 1.1.2.2.1 Users shall be able to see how many people have liked/unliked the post.
+  * 1.1.2.2.2 Users shall be able to see who liked/unliked the post.
 
 * 1.1.2.3 Registered users should be able to comment on a post.
   * 1.1.2.3.1 Users should be able to see the comments on the post.
   * 1.1.2.3.2 Users should be able to see how many comments are there on the post.
   * 1.1.2.3.3 Registered users should be able to reply to the comment.
 
-* 1.1.2.4 Registered users shall be able to bookmark a post.
-  * 1.1.2.4.1 Users should be able to see how many people have bookmarked the post.
+* 1.1.2.4 Registered users shall be able to bookmark/unbookmark a post.
+  * 1.1.2.4.1 Users should be able to see how many people have bookmarked/unbookmarked the post.
 
 * 1.1.2.5 Registered users should be able to edit their own posts.
   * 1.1.2.5.1 Users should be able to see that the post is edited.
@@ -70,7 +71,7 @@ like counter, a list of people that liked the post.
 </details>
 
 <details>
-  <summary> 1.1.3 User Interaction Requirements </summary>
+  <summary>1.1.3 User Interaction Requirements </summary>
 
 * 1.1.3.1 User-to-User Interactions
   * 1.1.3.1.1 Registered users shall be able to follow other registered users.
@@ -93,19 +94,20 @@ like counter, a list of people that liked the post.
     * 1.1.3.2.1.2 Users should be able to filter the results according to the posts' authors and date of posting.
 
 </details>
+<details>
+  <summary>1.1.4 Searching and Browsing Requirements</summary>
+
+  * 1.1.4.1 Users shall be able to search by semantic searching.
+  * 1.1.4.2 Users shall be able to see posts as a result of a search.
+  * 1.1.4.3 Users shall be able to use Wikidata API for additional metadata information.
+  * 1.1.4.4 Users should be able to sort the results by most liked or most recent.
+  * 1.1.4.5 Users should be able to filter the results according to authors and publication date.
+
+</details>
 
    
 ### 1.2 System Requirements
-<details>
-  <summary>1.2.1 Searching and Browsing Requirements</summary>
 
-  * 1.2.1.1 The system shall implement semantic searching.
-  * 1.2.1.2 The system shall return posts as a result of a search.
-  * 1.2.1.3 The system shall use Wikidata API to provide additional metadata information.
-  * 1.2.1.4 The system should allow the results to be sorted by most liked or most recent.
-  * 1.2.1.5 The system should allow the results to be filtered according to authors and publication date
-
-</details>
 <details>
   <summary>1.2.2 Feed Requirements</summary>
 
@@ -119,7 +121,7 @@ like counter, a list of people that liked the post.
 <details>
   <summary>1.2.3 Authentication Requirements</summary>
 
-  * 1.2.3.1 The system shall only allow a username that is not used before upon registration.
+  * 1.2.3.1 The system shall only allow a username and an email address that is not used before upon registration.
   * 1.2.3.2 The system shall remove the user's information when a user deletes his account. 
   * 1.2.3.3 The system shall hash users' authentication information.
 </details>
