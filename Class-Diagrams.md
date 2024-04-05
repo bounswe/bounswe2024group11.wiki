@@ -1,5 +1,18 @@
 ```mermaid
 classDiagram
+    class Users{
+        +get(username: String) User
+        +create(username: String) int
+        +delete(username: String) int
+        +update( user: User) int
+    }
+    class Contents{
+        +create(text: String, author: RegisteredUser, title: String, image: Image) int
+        +find(keyword: String) List~Post~
+        +get(id: int) Post
+        +edit(post: Post) int
+        +delete(id: int) int
+    }
 
     class User{
         <<abstract>>
@@ -7,6 +20,13 @@ classDiagram
         +getSearchEngine() SearchEngine
         +login(username: String, password: String) int
     }
+
+    class UserController{
+        +register(username: String, password: String, email: String) int
+        +login(username: String, password: String) int
+        +logout(username: String) int
+    }
+
     class GuestUser{
         +register(username: String, email: String, password: String) int
     }
@@ -96,8 +116,10 @@ classDiagram
     }
     class SearchEngine{
         -search_history: List~String~
-
-        +query(keyword: String, filter: Filter, order: Enum) SearchResult
+        + updateSearchHistory(search: String) int
+        + filter(post_list:List~Post~, filter: Filter) List~Post~
+        + createFilter(author: String, from_date: Date, to_date: Date) Filter
+        + weight(post_list:List~Post~,weights: List~int~) List~Post~
     }
     class Filter {
         -author: String
@@ -108,17 +130,20 @@ classDiagram
         +getFromDate() String
         +getToDate() String
     }
-    class SearchResult{
-        -result_list: List~Content~
-        -wiki_data_result: WikiData
-        +getResultList() List~Content~
-        +getWikiDataResult() WikiData
-    }
+
     class WikiData{
-        -content: Hashmap~String, String~
-        +getKeySet() Set~String~
-        +getValueFromKey(key: String) String
+        +query(query: String) List~Wikidata_Entity~
+        +getInfoBox(wikidata_entity: Wikidata_Entity) InfoBox
     }
+
+    class InfoBox{
+        -key_value_pairs: Hashmap~String, String~
+        -weights: List~int~
+        
+        +getKey_value_pairs() Hashmap~String, String~
+        +setKey_value_pairs(pairs: Hashmap~String, String~) int
+    }
+
     class Image {
         -alt_text: String
         -url: String
@@ -131,18 +156,14 @@ classDiagram
     User <|-- RegisteredUser
     Post "1" -- "0..*" RegisteredUser : likes
     Profile "1" *-- "1" RegisteredUser : has
-    SearchEngine "1" --* "1" SearchResult : returns
+
     RegisteredUser "0..*" -- "0..*" RegisteredUser : interacts
     Content <|-- Post
     Content <|-- Comment
     Content "1" --* "0..*" Comment : has
     Feed "1" *-- "1" User : has
     User "1" --* "1" SearchEngine : uses
-    SearchResult "0..*" -- "0..*" Content : is_result_of
-    SearchResult "0..*" -- "0..*" WikiData : is_result_of
     Post "0..*" --* "0..*" Image
     User <|-- GuestUser
 
 ```
-
-
