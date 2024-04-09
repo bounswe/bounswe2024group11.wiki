@@ -74,18 +74,18 @@ sequenceDiagram
         Post-->>-R: failure
     end
 ```
-## Like Post
+## Follow User
 
 ```mermaid
 sequenceDiagram
     actor R as Registered User
-    R->>+Post: likePost(user)
-    Post->>+ Database: save like action into database
-    alt saving is successful
-        Database-->>Post: success
-        Post-->>R: success
+    R->>+User: followUser(user)
+    User->>+ Database: insert user into following list
+    alt insertion is successful
+        Database-->>User: success
+        User-->>R: success
     else 
-        Database-->>-Post: failure
-        Post-->>-R: failure
+        Database-->>-User: failure
+        User-->>-R: failure
     end
 ```
