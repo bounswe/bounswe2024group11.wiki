@@ -37,3 +37,21 @@
 | Created [the first milestone](https://github.com/bounswe/bounswe2024group11/milestone/1). | Repository | 10 min | 30 min | 
 | Created [the project plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan) with [Ozan](https://github.com/bounswe/bounswe2024group11/wiki/Ozan-Oytun-Karakaya) and [Arda](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural). | Documentation | 120 min | 240 min | 
 
+## Week 6: March 19 - March 25
+
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :-----:  | -----: | -----: |
+| Revised the ProjectLibre planning with [Ceydanur Şen](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een) and [Muhammed Emin Arayıcı](https://github.com/bounswe/bounswe2024group11/wiki/Muhammed-Emin-Aray%C4%B1c%C4%B1)| Planning| 2 hr | 4 hr | 
+
+## Week 7: March 26 - April 1
+
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :-----:  | -----: | -----: |
+| Participated in diagrams meeting with the team.| Repository | 1 hr | 2 hr | 
+| Helped creating class diagram, was not able to fully participate due to health issues.| Repository | 30 min | 60 min | 
+
+## Week 8: April 2 - April 8
+
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :-----:  | -----: | -----: |
+| Determined the criteria of domain evaluation with [Mücahit](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC)| Research | 45 min | 60 min | 
