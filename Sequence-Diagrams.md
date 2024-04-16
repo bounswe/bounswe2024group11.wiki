@@ -79,13 +79,20 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor R as Registered User
-    R->>+User: followUser(user)
-    User->>+ Database: insert user into following list
+    R->>+ Profile: followUser(user)
+    Profile->>+ Database: following_list_insertion(user)
     alt insertion is successful
-        Database-->>User: success
-        User-->>R: success
+        Database-->>Profile: success
+        Profile->>+ Database: follower_list_insertion(registered_user)
+        alt insertion is successful
+            Database-->> Profile: success
+            Profile-->>R: success
+        else
+            Database-->> Profile: failure
+            Profile-->>R: failure
+        end
     else 
-        Database-->>-User: failure
-        User-->>-R: failure
+        Database-->>-Profile: failure
+        Profile-->>-R: failure
     end
 ```
