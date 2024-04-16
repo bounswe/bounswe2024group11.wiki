@@ -1,5 +1,11 @@
 ```mermaid
 classDiagram
+    class Profiles{
+        +get(username: String) Profile
+        +create(username: String) int
+        +delete(username: String) int
+        +update(profile: Profile) int
+    }
     class Users{
         +get(username: String) User
         +create(username: String) int
@@ -158,9 +164,10 @@ classDiagram
     User <|-- RegisteredUser
     Profile "1" *-- "1" RegisteredUser : has
 
-    Contents "0..*" -- "0..*" Content : manages
-    Users "0..*" -- "0..*" User : manages
+    Contents "1" -- "0..*" Content : manages
+    Users "1" -- "0..*" User : manages
     UserController "0..*" -- "0..*" User : controls
+    Profiles "1" -- "0..*" Profile : manages
 
     RegisteredUser "0..*" -- "0..*" RegisteredUser : interacts
     Content <|-- Post
