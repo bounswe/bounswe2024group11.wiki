@@ -116,6 +116,7 @@ classDiagram
     }
     class SearchEngine{
         -search_history: List~String~
+        -wikidata_client : WikiData
         + updateSearchHistory(search: String) int
         + filter(post_list:List~Post~, filter: Filter) List~Post~
         + createFilter(author: String, from_date: Date, to_date: Date) Filter
@@ -152,10 +153,14 @@ classDiagram
         +getAltText() String
     }
 
+    Post "1" -- "0..*" RegisteredUser : likes
     Content "1" -- "1" RegisteredUser : owns
     User <|-- RegisteredUser
-    Post "1" -- "0..*" RegisteredUser : likes
     Profile "1" *-- "1" RegisteredUser : has
+
+    Contents "0..*" -- "0..*" Content : manages
+    Users "0..*" -- "0..*" User : manages
+    UserController "0..*" -- "0..*" User : controls
 
     RegisteredUser "0..*" -- "0..*" RegisteredUser : interacts
     Content <|-- Post
@@ -165,5 +170,9 @@ classDiagram
     User "1" --* "1" SearchEngine : uses
     Post "0..*" --* "0..*" Image
     User <|-- GuestUser
+
+    SearchEngine "1" --* "0..*" Filter : filtersWith
+    SearchEngine "1" --* "1" WikiData : queries
+    WikiData "1" --* "0..*" InfoBox : returns
 
 ```
