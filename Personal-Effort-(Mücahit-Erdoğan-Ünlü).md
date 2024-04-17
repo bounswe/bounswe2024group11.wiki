@@ -47,3 +47,4 @@
 | Task                                                      | Type      | Time Taken | Estimated Time |
 |-----------------------------------------------------------|-----------|------------|----------------|
 | Drew Sequence Diagram for create post use case w/Arda Vural | Design | 1 hour | 1 hour |
+| Review Class Diagrams | Design |  |  |
