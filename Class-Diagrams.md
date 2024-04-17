@@ -42,7 +42,9 @@ classDiagram
         -profile: Profile
         -password: String
         -blocked_list: List~RegisteredUser~
-        -muted_list: List~RegisteredUser~
+        -muted_list: List~RegisteredUser~        
+        -following_list: List~RegisteredUser~ 
+        -follower_list: List~RegisteredUser~ 
         +getProfile() Profile
         +getUsername() String
         +blockUser(user:RegisteredUser) int
@@ -58,8 +60,6 @@ classDiagram
         -biography: String
         -profile_picture: Image    
         -registration_date: Date
-        -following_list: List~RegisteredUser~ 
-        -follower_list: List~RegisteredUser~ 
         +getEmail() String
         +setEmail(email: String) int
         +getBiography() String
