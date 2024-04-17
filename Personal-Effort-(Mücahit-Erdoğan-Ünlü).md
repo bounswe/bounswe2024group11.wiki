@@ -42,3 +42,8 @@
 | Task                                                      | Type      | Time Taken | Estimated Time |
 |-----------------------------------------------------------|-----------|------------|----------------|
 | Learned Class Diagrams at [link](https://www.uml-diagrams.org/class-diagrams-overview.html) | Repo | 1.5 hour | 1 hour |
+
+## Week 8: 16-22 April
+| Task                                                      | Type      | Time Taken | Estimated Time |
+|-----------------------------------------------------------|-----------|------------|----------------|
+| Drew Sequence Diagram for create post use case w/Arda Vural | Design | 1 hour | 1 hour |
