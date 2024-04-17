@@ -37,7 +37,7 @@
 | 2 | Logic of search is explained.     |
 | 3 | Discussed about sequence diagrams.      |
 | 4 | Discussed about implementation in terms of class diagram.      |
-| 5 | Discussed about how to continue our project in following weeeks.       |
+| 5 | Discussed about how to continue our project in following weeks.       |
 | 6 | Discussed about the team experiences and preferences poll while Muhammed Emin Arayıcı showed it on his screen.       |
 | 7 | Discussed about the milestone 2.       |
 
