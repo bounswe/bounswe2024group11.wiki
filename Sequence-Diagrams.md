@@ -96,3 +96,19 @@ sequenceDiagram
         Profile-->>-R: failure
     end
 ```
+
+## Create Post
+
+```mermaid
+sequenceDiagram
+    actor R as Registered User
+    R->>+Contents: create(text: String, author: RegisteredUser, title: String, image: Image)
+    Contents->>+ Database: save create action into database
+    alt saving is successful
+        Database-->>Contents: success
+        Contents-->>R: success
+    else 
+        Database-->>-Contents: failure
+        Contents-->>-R: failure
+    end
+```
