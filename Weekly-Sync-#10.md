@@ -1,4 +1,4 @@
-<!--- Provide an image (optional) -->
+![meeting_ss](https://github.com/bounswe/bounswe2024group11/assets/95296467/ae391733-d2ca-4425-8625-f8ccd17f2995)
 
 ## 📗 General
 
