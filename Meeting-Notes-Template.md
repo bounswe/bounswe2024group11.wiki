@@ -46,18 +46,18 @@
 <!--- Use ✅ for finished actions -->
 <!--- Use ⬜️ for unfinished actions -->
 
-|    | Action     | Responsible | Deadline  | State |
-|----|------------|-------------|-----------|-------|
-| 1  | Action #1  | Member #1   | Date-Time | ⬜️   |
-| 2  | Action #2  | Member #2   | Date-Time | ⬜️   |
-| 3  | Action #3  | Member #3   | Date-Time | ⬜️   |
-| 4  | Action #4  | Member #4   | Date-Time | ⬜️   |
-| 5  | Action #5  | Member #5   | Date-Time | ⬜️   | 
-| 6  | Action #6  | Member #6   | Date-Time | ⬜️   |
-| 7  | Action #7  | Member #7   | Date-Time | ⬜️   |
-| 8  | Action #8  | Member #8   | Date-Time | ⬜️   |
-| 9  | Action #9  | Member #9   | Date-Time | ⬜️   |
-| 10 | Action #10 | Member #10  | Date-Time | ⬜️   |
+|    | Action     | Responsible | Deadline  |
+|----|------------|-------------|-----------|
+| 1  | Action #1  | Member #1   | Date-Time |
+| 2  | Action #2  | Member #2   | Date-Time |
+| 3  | Action #3  | Member #3   | Date-Time | 
+| 4  | Action #4  | Member #4   | Date-Time | 
+| 5  | Action #5  | Member #5   | Date-Time |  
+| 6  | Action #6  | Member #6   | Date-Time |
+| 7  | Action #7  | Member #7   | Date-Time | 
+| 8  | Action #8  | Member #8   | Date-Time | 
+| 9  | Action #9  | Member #9   | Date-Time | 
+| 10 | Action #10 | Member #10  | Date-Time | 
 
 ##  📝 Additional Notes
 
