@@ -45,11 +45,11 @@
 <!--- Use ✅ for finished actions -->
 <!--- Use ⬜️ for unfinished actions -->
 
-|    | Action     | Responsible | Deadline  | State |
-|----|------------|-------------|-----------|-------|
-| 1  | Implementing backend part of the project | Ceydanur Şen - Muhammed Emin Arayıcı - Mücahit Erdoğan Ünlü - Ozan Karakaya - Yunus Kağan Aydın     | TBD | ⬜️   |
-| 2  | Implementing frontend part of The project | Arda Vural - Emre Kılıç - Hasan Kerem Şeker - Muhammet Emin Çiftçi - Ümit Can Evleksiz   | TBD | ⬜️   |
-| 3 | Documenting Weekly Sync 12 notes | Yunus Kağan Aydın   | April 18, 23:59 | ✅   |
+|    | Action     | Responsible | Deadline  |
+|----|------------|-------------|-----------|
+| 1  | Implementing backend part of the project | Ceydanur Şen - Muhammed Emin Arayıcı - Mücahit Erdoğan Ünlü - Ozan Karakaya - Yunus Kağan Aydın     | TBD |
+| 2  | Implementing frontend part of The project | Arda Vural - Emre Kılıç - Hasan Kerem Şeker - Muhammet Emin Çiftçi - Ümit Can Evleksiz   | TBD |
+| 3 | Documenting Weekly Sync 12 notes | Yunus Kağan Aydın   | April 18, 23:59 |
 
 
 ##  📝 Additional Notes
