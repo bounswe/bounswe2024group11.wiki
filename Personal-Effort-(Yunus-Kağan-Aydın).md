@@ -45,3 +45,15 @@
 | Prepared compatibility requirements. It can be seen at [link](https://github.com/bounswe/bounswe2024group11/wiki/Requirements#23-compatibility-requirements) | Repo | 20 minutes |
 | Wrote the meeting notes of the seventh meeting [link](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237) | Documentation | 10 minutes |
 
+
+## Week 6: March 19 - March 25
+
+| Task | Type | Time Taken |
+| :-------- | :-----:  | -----: |
+| Researched class diagrams | Research | 1 hour |
+| Attended diagrams meeting | Meeting | 30 minutes |
+| Took notes of the diagrams meeting | Repo | 20 minutes |
+| Updated Personal Efforts Page | Repo | 25 minutes |
+
+
+
