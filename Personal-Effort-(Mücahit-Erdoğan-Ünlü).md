@@ -48,3 +48,5 @@
 |-----------------------------------------------------------|-----------|------------|----------------|
 | Drew Sequence Diagram for create post use case w/Arda Vural | Design | 1 hour | 1 hour |
 | Review Class Diagrams | Design |  |  |
+| Clone the project Repo | Repo | 10 min | 10 min |
+| Watch the video about [Django Rest](https://www.youtube.com/watch?v=cJveiktaOSQ) | Design | 15 min | 15 min |
