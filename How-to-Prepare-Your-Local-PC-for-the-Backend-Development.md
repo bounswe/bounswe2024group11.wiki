@@ -1,8 +1,12 @@
 **Please note that all the commands here are for Bash/Zsh terminals. For other shells (e.g., cmd in Windows), you may need to make little changes to all commands**
 
+***
+
+Let's say you want to work on our [repo](https://github.com/bounswe/bounswe2024group11), specifically for the backend part. First of all, you should clone the repository to your local computer.
+
 # Clone the repository
 
-Let's say you want to work on our [repo](https://github.com/bounswe/bounswe2024group11), specifically for the backend part. First of all, you should clone the repository to your local computer. Inside the directory you want to clone the repo to, run **one of these** commands
+Inside the directory you want to clone the repo to, run **one of these** commands
 
 ```bash
 # Clone with SSH
