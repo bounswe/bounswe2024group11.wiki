@@ -55,5 +55,12 @@
 | Took notes of the diagrams meeting | Repo | 20 minutes |
 | Updated Personal Efforts Page | Repo | 25 minutes |
 
+## Week 10: April 16 - April 22
+
+| Task | Type | Time Taken |
+| :-------- | :-----:  | -----: |
+| Modified [Meeting Notes Template](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-Notes-Template) as discussed [here](https://github.com/bounswe/bounswe2024group11/discussions/120) | Repo | 10 minutes |
+
+
 
 
