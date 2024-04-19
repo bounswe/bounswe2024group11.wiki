@@ -32,6 +32,7 @@
 - [2024-04-03 Weekly Sync #10](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2310)
 - [2024-04-15 Weekly Sync #11](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2311)
 - [2024-04-17 Weekly Sync #12](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2312)
+- [2024-04-19 Backend Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%231)
 
 
 ## 📍 Milestones
