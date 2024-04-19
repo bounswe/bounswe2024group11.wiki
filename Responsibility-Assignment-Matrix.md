@@ -56,3 +56,5 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | Class Diagram | 🟩 | 🟩 | 🟥 | 🟨 | 🟩 | 🟨 | 🟨 | 🟩 | 🟩 | 🟨 | 
 | Sequence Diagram | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | UI/Ux | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Frontend | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Backend | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | 🟨 | 
