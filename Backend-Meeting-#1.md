@@ -41,7 +41,7 @@
 
 |    | Action     | Responsible | Deadline  |
 |----|------------|-------------|-----------|
-| 1  | Watch the tutorial on Django REST from this [link](https://www.youtube.com/watch?v=cJveiktaOSQ)  | Ceydanur Şen - Muhammed Emin Arayıcı - Mücahit Erdoğan Ünlü - Ozan Karakaya - Yunus Kağan Aydın  | Apr 19, 23:59 |
+| 1  | Watch and implement the tutorial on Django REST from this [link](https://www.youtube.com/watch?v=cJveiktaOSQ)  | Ceydanur Şen - Muhammed Emin Arayıcı - Mücahit Erdoğan Ünlü - Ozan Karakaya - Yunus Kağan Aydın  | Apr 19, 23:59 |
 | 2  | Clone the [repository](https://github.com/bounswe/bounswe2024group11) to local archive.  | Ceydanur Şen - Muhammed Emin Arayıcı - Mücahit Erdoğan Ünlü - Ozan Karakaya - Yunus Kağan Aydın   | Apr 19, 23:59 |
 | 3  | Documenting meeting notes of Backend Meeting #1  | Yunus Kağan Aydın   | Apr 19, 23:59 | 
 
