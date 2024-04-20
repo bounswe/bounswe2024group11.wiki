@@ -32,10 +32,18 @@ We need to create a virtual environment and do all backend-related jobs inside t
 cd ./bounswe2024group11/backend
 
 # create a virtual environment
+## On Mac
 python3 -m venv venv
+## On Windows
+python -m venv venv
+
 
 # Activate the virtual environment
+## On Mac
 source ./venv/bin/activate
+## On Windows
+<venv_name>\Scripts\Activate.ps1 (Powershell)
+<venv>\Scripts\activate.bat (cmd)
 ```
 
 While initializing our project, we decided to use Python 3.12. So create your virtual environments accordingly.
