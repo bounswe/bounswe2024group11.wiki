@@ -49,4 +49,6 @@
 | Drew Sequence Diagram for create post use case w/Arda Vural [here](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams#create-post) | Design | 1 hour | 1 hour |
 | Reviewed Class Diagrams | Design | 45 min | 45 min |
 | Cloned the project Repo | Repo | 10 min | 10 min |
-| Watched the video about [Django Rest](https://www.youtube.com/watch?v=cJveiktaOSQ) | Design | 15 min | 15 min |
+| Watched the video about [Django Rest](https://www.youtube.com/watch?v=cJveiktaOSQ) | Research | 15 min | 15 min |
+| Implemented the tutorial [Django Rest](https://www.youtube.com/watch?v=cJveiktaOSQ) on my local | Research | 1 hour | 1 hour |
+| Added windows versions of the commands on [page](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Prepare-Your-Local-PC-for-the-Backend-Development) | Repo, Research | 30 min | 30 min |
