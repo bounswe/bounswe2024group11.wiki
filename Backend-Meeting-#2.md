@@ -1,5 +1,6 @@
 <!--- Provide an image (optional) -->
 
+<img width="2048" alt="Screenshot 2024-04-20 at 11 43 30" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/d75e7734-d95a-4493-afa7-fa8a9517437f">
 
 ## 📗 General
 
