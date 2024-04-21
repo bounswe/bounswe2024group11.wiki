@@ -72,11 +72,17 @@ DATABASES = {
 
 ```
 
+# Run migrations
+After configuring the database settings, you need to create the database tables by running Django's `migrate` command:
+```
+python manage.py migrate
+```
+
 # Run the app
 
 You can now start your Django development server and test if the connection to the MySQL database is working. Inside the `./backend` directory:
 
-```bash
+```
 # Run the Django project server
 python manage.py runserver
 ```
