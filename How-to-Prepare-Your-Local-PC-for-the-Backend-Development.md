@@ -28,7 +28,7 @@ Since everyone learned to use Git at the very beginning of the semester, I don't
 We need to create a virtual environment and do all backend-related jobs inside that virtual environment.
 
 ```bash
-# Cahnge directory to the project's backend directory
+# Change directory to the project's backend directory
 cd ./bounswe2024group11/backend
 
 
