@@ -52,3 +52,6 @@
 | Watched the video about [Django Rest](https://www.youtube.com/watch?v=cJveiktaOSQ) | Research | 15 min | 15 min |
 | Implemented the tutorial [Django Rest](https://www.youtube.com/watch?v=cJveiktaOSQ) on my local | Research | 1 hour | 1 hour |
 | Added windows versions of the commands on [page](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Prepare-Your-Local-PC-for-the-Backend-Development) | Repo, Research | 30 min | 30 min |
+| Reviewed class diagram with Ceyda and Emre. [meeting notes in the comments](https://github.com/bounswe/bounswe2024group11/issues/193#issuecomment-2070851636) | Design | 30 min | 30 min |
+| Constructed Relational Database Tables with Ceyda. It can be seen [here](https://github.com/bounswe/bounswe2024group11/wiki/Relational-Diagram) | Design | 1 hour | 1 hour |
+
