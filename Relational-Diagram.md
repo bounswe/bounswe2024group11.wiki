@@ -1,3 +1,4 @@
+```
 CREATE TABLE Registered_User (
     username VARCHAR(50),
     password VARCHAR(50) NOT NULL,
@@ -65,3 +66,4 @@ CREATE TABLE Profile(
     PRIMARY KEY(username),
     ForeignKey(username) REFERENCES Registered_User(username)
 );
+```
