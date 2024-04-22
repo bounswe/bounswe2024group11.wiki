@@ -71,6 +71,7 @@ Our project plan could be accessed as a Gantt Chart and Network Chart from the c
 | 2024-04-19 | [Backend Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%231) |
 | 2024-04-20 | [Backend Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%232) |
 | 2024-04-21 | [Frontend Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Frontend-Meeting-%232) |
+| 2024-04-21 | [Backend Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%233) |
 
 ## 📚 Resources
 
