@@ -51,7 +51,7 @@
 | 5  | Solving deployment problem. | Ozan Karakaya - Muhammed Emin Arayıcı  | Apr 25, 23:59 |
 | 6  | Drawing ER and relational diagrams. | Mücahit Erdoğan Ünlü - Ceydanur Şen  | Apr 25, 23:59 |
 | 7  | Learning how to store image fields and documenting it on wiki page. | Yunus Kağan Aydın  | Apr 25, 23:59 |
-| 8  | Documenting git branch opening/closing/push on wiki page. | Mücahit Erdoğan Ünlü  | Apr 25, 23:59 |
+| 8  | Documenting git branch opening/closing/push on wiki page. | Muhammed Emin Arayıcı | Apr 25, 23:59 |
 | 9  | Reviewing Well Documented API specifications. | Yunus Kağan Aydın  | Apr 25, 23:59 |
 | 10  | Documenting meeting notes of Backend Meeting #3  | Yunus Kağan Aydın   | Apr 22, 23:59 | 
 
