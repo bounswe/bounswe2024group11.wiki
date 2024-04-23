@@ -48,7 +48,7 @@
 
 |    | Action     | Responsible | Deadline  |
 |----|------------|-------------|-----------|
-| 1  | Updating planning with new dates. | TBD     | April 24, 23:59 |
+| 1  | Updating planning with new dates. | Muhammet Emin Çiftçi   | April 24, 23:59 |
 | 2  | Creating a discussion on branches. | Ümit Can Evleksiz   | April 24, 23:59 |
 | 3 | Documenting Weekly Sync 13 notes. | Yunus Kağan Aydın   | April 23, 23:59 |
 
