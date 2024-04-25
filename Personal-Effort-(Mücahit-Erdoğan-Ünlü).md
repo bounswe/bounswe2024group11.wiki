@@ -55,3 +55,4 @@
 | Reviewed class diagram with Ceyda and Emre. [meeting notes in the comments](https://github.com/bounswe/bounswe2024group11/issues/193#issuecomment-2070851636) | Design | 30 min | 30 min |
 | Constructed Relational Database Tables with Ceyda. It can be seen [here](https://github.com/bounswe/bounswe2024group11/wiki/Relational-Diagram) | Design | 1 hour | 1 hour |
 | Wrote API tests for CRUD endpoints with Muhammed Emin Arayıcı
+| Updated Class diagram
