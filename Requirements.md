@@ -173,7 +173,7 @@ like counter, a list of people that liked the post.
 
  * 2.2.4.1 The users should accept the terms of use and privacy policy upon registration.
  * 2.2.4.2 The system must follow the rules of [KVKK](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_Verileri_Koruma_Kurumu) and [GDPR](https://tr.wikipedia.org/wiki/Genel_Veri_Koruma_Y%C3%B6netmeli%C4%9Fi).
-<details>
+</details>
 
 ### 2.3 Compatibility Requirements
 
