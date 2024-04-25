@@ -1,45 +1,42 @@
 ```
 CREATE TABLE Registered_User (
+    user_id VARCHAR(50),
     username VARCHAR(50),
     password VARCHAR(50) NOT NULL,
-    user_email VARCHAR(50) NOT NULL,
-    user_password VARCHAR(50) NOT NULL,
-    user_phone VARCHAR(50) NOT NULL,
-    user_address VARCHAR(50) NOT NULL,
-    user_type VARCHAR(50) NOT NULL,
-    PRIMARY KEY(username)
+    email VARCHAR(50) NOT NULL,
+    PRIMARY KEY(user_id)
 );
 
 CREATE TABLE Blocked_List(
-    username VARCHAR(50),
-    blocked_user VARCHAR(50) NOT NULL,
-    ForeignKey(username) REFERENCES Registered_User(username),
-    ForeignKey(blocked_user) REFERENCES Registered_User(username),
-    PRIMARY KEY(username, blocked_user)
+    user_id VARCHAR(50),
+    blocked_user_id VARCHAR(50) NOT NULL,
+    ForeignKey(user_id) REFERENCES Registered_User(user_id),
+    ForeignKey(blocked_user_id) REFERENCES Registered_User(user_id),
+    PRIMARY KEY(user_id, blocked_user_id)
 );
 
 CREATE TABLE Muted_List(
-    username VARCHAR(50),
-    muted_user VARCHAR(50) NOT NULL,
-    ForeignKey(username) REFERENCES Registered_User(username),
-    ForeignKey(muted_user) REFERENCES Registered_User(username),
-    PRIMARY KEY(username, muted_user)
+    user_id VARCHAR(50),
+    muted_user_id VARCHAR(50) NOT NULL,
+    ForeignKey(user_id) REFERENCES Registered_User(user_id),
+    ForeignKey(muted_user_id) REFERENCES Registered_User(user_id),
+    PRIMARY KEY(user_id, muted_user_id)
 );
 
 CREATE TABLE Following_List(
-    username VARCHAR(50),
-    following_user VARCHAR(50) NOT NULL,
-    ForeignKey(username) REFERENCES Registered_User(username),
-    ForeignKey(following_user) REFERENCES Registered_User(username),
-    PRIMARY KEY(username, following_user)
+    user_id VARCHAR(50),
+    following_user_id VARCHAR(50) NOT NULL,
+    ForeignKey(user_id) REFERENCES Registered_User(user_id),
+    ForeignKey(following_user_id) REFERENCES Registered_User(user_id),
+    PRIMARY KEY(user_id, following_user_id)
 );
 
 CREATE TABLE Follower_List(
-    username VARCHAR(50),
-    follower_user VARCHAR(50) NOT NULL,
-    ForeignKey(username) REFERENCES Registered_User(username),
-    ForeignKey(follower_user) REFERENCES Registered_User(username),
-    PRIMARY KEY(username, follower_user)
+    user_id VARCHAR(50),
+    follower_user_id VARCHAR(50) NOT NULL,
+    ForeignKey(user_id) REFERENCES Registered_User(user_id),
+    ForeignKey(follower_user_id) REFERENCES Registered_User(user_id),
+    PRIMARY KEY(user_id, follower_user_id)
 );
 
 CREATE TABLE Post(
@@ -54,16 +51,16 @@ CREATE TABLE Post(
     like_count INT NOT NULL,
     bookmark_count INT NOT NULL,
     PRIMARY KEY(post_id),
-    ForeignKey(author) REFERENCES Registered_User(username)
+    ForeignKey(author) REFERENCES Registered_User(user_id)
 );
 
+
 CREATE TABLE Profile(
-    username VARCHAR(50),
-    email VARCHAR(50) NOT NULL,
+    user_id VARCHAR(50),
     biography VARCHAR(50) NOT NULL,
     profile_picture VARCHAR(50) NOT NULL,
     registration_date DATE NOT NULL,
-    PRIMARY KEY(username),
-    ForeignKey(username) REFERENCES Registered_User(username)
+    PRIMARY KEY(user_id),
+    ForeignKey(user_id) REFERENCES Registered_User(user_id)
 );
 ```
