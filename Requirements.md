@@ -132,15 +132,15 @@ like counter, a list of people that liked the post.
 <details>
   <summary>2.1.1 Response Time</summary>
 
- * 2.1.1.1 The system-user interaction should respond in at most 5 seconds.
- * 2.1.1.2 The system-network interaction should result in at most 10 seconds.
+ * 2.1.1.1 The system-user interaction should respond in an acceptable time.
+ * 2.1.1.2 The system-network interaction should result in an acceptable time.
 
 </details>
 <details>
   <summary>2.1.2 Resource Utilization</summary>
 
- * 2.1.2.1 The system should use at most 30% of CPU for CPU Utilization, ensuring that CPU resources are efficiently utilized.
- * 2.1.2.2 The system should use at most 30% of memory for memory Utilization, ensuring that memory resources are efficiently utilized.
+ * 2.1.2.1 The system should use CPU in an efficient manner. 
+ * 2.1.2.2 The system should use memory in an efficient manner.
 
 </details>
 
@@ -172,7 +172,8 @@ like counter, a list of people that liked the post.
   <summary>2.2.4 User Privacy</summary>
 
  * 2.2.4.1 The users should accept the terms of use and privacy policy upon registration.
-</details>
+ * 2.2.4.2 The system must follow the rules of [KVKK](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_Verileri_Koruma_Kurumu) and [GDPR](https://tr.wikipedia.org/wiki/Genel_Veri_Koruma_Y%C3%B6netmeli%C4%9Fi).
+<details>
 
 ### 2.3 Compatibility Requirements
 
