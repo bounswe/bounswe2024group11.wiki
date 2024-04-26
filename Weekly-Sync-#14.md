@@ -61,6 +61,7 @@
 | 5 | Updating project plan. | TBD      | April 29, 23:59 |
 | 6 | Review requirements. | Mücahit Erdoğan Ünlü - Yunus Kağan Aydın | April 29, 23:59 |
 | 7 | Review diagrams. | Arda Vural - Ceydanur Şen - Emre Kılıç - Hasan Kerem Şeker - Muhammed Emin Arayıcı - Muhammet Emin Çiftçi - Mücahit Erdoğan Ünlü - Ozan Karakaya - Ümit Can Evleksiz - Yunus Kağan Aydın   | April 29, 23:59 |
+| 8 | Documenting Weekly Sync 14. | Yunus Kağan Aydın     | April 26, 23:59 |
 
 
 ##  📝 Additional Notes
