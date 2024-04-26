@@ -58,3 +58,8 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | UI/Ux | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Frontend | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 
 | Backend | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | 🟨 | 
+| Login Register API endpoint | ⬜ |  ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | 
+| Initial Wikidata API | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟨 | 
+| Swagger UI for login and register | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
+| Dockerize and Deployment | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 
+| CI/CD Pipeline | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 
