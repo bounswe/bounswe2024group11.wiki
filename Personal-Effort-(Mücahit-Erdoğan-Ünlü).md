@@ -54,5 +54,13 @@
 | Added windows versions of the commands on [page](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Prepare-Your-Local-PC-for-the-Backend-Development) | Repo, Research | 30 min | 30 min |
 | Reviewed class diagram with Ceyda and Emre. [meeting notes in the comments](https://github.com/bounswe/bounswe2024group11/issues/193#issuecomment-2070851636) | Design | 30 min | 30 min |
 | Constructed Relational Database Tables with Ceyda. It can be seen [here](https://github.com/bounswe/bounswe2024group11/wiki/Relational-Diagram) | Design | 1 hour | 1 hour |
-| Wrote API tests for CRUD endpoints with Muhammed Emin Arayıcı
-| Updated Class diagram
+
+
+## Week 9: 23-29 April
+| Task                                                      | Type      | Time Taken | Estimated Time |
+|-----------------------------------------------------------|-----------|------------|----------------|
+| Wrote API tests for CRUD endpoints with Muhammed Emin Arayıcı | 4 hour| 4 hour|
+| Updated Class diagram | 2 hour| 2 hour|
+| Refactored User model to inherit AbstractBaseUser | 3 hour| 3 hour
+| Created API endpoints for signup and login | 4 hour| 4 hour
+| Wrote 4 tests for signup and login API endpoints | 1 hour | 1 hour 
