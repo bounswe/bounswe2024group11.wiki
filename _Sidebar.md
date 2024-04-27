@@ -65,6 +65,7 @@
 - [Use Case Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Use-Case-Diagrams)
 - [Class Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Class-Diagrams)
 - [Sequence Diagram](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams)
+- [Bruno](https://github.com/bounswe/bounswe2024group11/wiki/Using-Bruno-to-test-API)
 
 ## 🔎 Research
 
