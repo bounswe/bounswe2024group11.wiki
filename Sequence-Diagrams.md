@@ -15,15 +15,49 @@ sequenceDiagram
 
 ```
 
-## Search User
+## Search Post
 
 ```mermaid
 sequenceDiagram
-    actor R as Registered User
-    R->>+SearchEngine: query(keyword)
-    SearchEngine->>+ Database: search keyword in the database
-    Database-->>-SearchEngine: return query result
-    SearchEngine-->>-R: SearchResult
+    participant RegisteredUser
+    participant SearchEngine
+    participant WikiData
+    participant ContentController
+
+    Activate RegisteredUser
+
+    RegisteredUser ->> SearchEngine : search keyword, createFilter()
+    Activate SearchEngine
+
+    SearchEngine ->> WikiData : query(keyword)
+    Activate WikiData
+
+    WikiData -->> SearchEngine : return List<WikiData_Entity>
+    Deactivate WikiData
+
+    SearchEngine ->> RegisteredUser : ask for WikiData_Entity selection
+
+    RegisteredUser -->> SearchEngine : selected WikiData_Entity
+
+    SearchEngine ->> SearchEngine : updateSearchHistory(WikiData_Entity)
+
+    SearchEngine ->> WikiData : get_keywords(WikiData_Entity)
+    Activate WikiData
+
+    WikiData ->> SearchEngine : return new_keyword_list<keyword>
+    Deactivate WikiData
+
+    SearchEngine ->> ContentController : find(new_keyword_list)
+    Activate ContentController
+
+    ContentController -->> SearchEngine : return List<Post>
+    Deactivate ContentController
+
+    SearchEngine ->> SearchEngine : weight(post_list, weights)
+
+    SearchEngine ->> RegisteredUser : filter(post_list, filter)
+    Deactivate SearchEngine
+    Deactivate RegisteredUser
 
 ```
 
