@@ -1,6 +1,6 @@
 Writing a well-designed and documented API, like OpenAPI, requires careful planning and clear communication for best practices. Below are the steps to create such an API:
 ### Define Goals and Audience
- * Understand the purpose of the API and who will be using it. Is it an internal API for a team or an external one for third-party developers?
+ * Understand the purpose of the API and who will be using it.
  * Identify the target audience for the API. Understand their needs, technical expertise, and expectations.
 ### Choose a Specification Format
  * OpenAPI is a popular choice for API documentation. It provides a standardized way to describe RESTful APIs. 
