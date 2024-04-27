@@ -1,4 +1,4 @@
-<!--- Provide an image (optional) -->
+![frontend2](https://github.com/bounswe/bounswe2024group11/assets/95296467/ac396ca4-710b-4cf0-8cac-2c7a6cb807d9)
 
 ## 📗 General
 
