@@ -64,7 +64,7 @@
 | Refactored User model to inherit AbstractBaseUser |Implementation (BE)| 3 hour| 3 hour
 | Created API endpoints for signup and login  |Implementation (BE)| 4 hour| 4 hour
 | Wrote 4 tests for signup and login API endpoints |Test| 1 hour | 1 hour 
-| Document the research for writing unit tests for Django REST API endpoints | Research | 30 min | 30 min 
+| Document the research for [writing unit tests](https://github.com/bounswe/bounswe2024group11/wiki/Tutorial-to-Write-Tests-For-Django-REST-API-endpoints) for Django REST API endpoints | Research | 1 hour | 1 hour
 | Updated class and sequence diagrams together with Ozan and Hasan | Design | 3 hour | 3 hour |
 | Updated API endpoints so that they return proper status codes | Backend | 1 hour | 1 hour |
 | Updated [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) according to the feedback. [Old version](https://github.com/bounswe/bounswe2024group11/wiki/Requirements-Milestone-1-Version) | Requirements | 1 hour | 1 hour |
