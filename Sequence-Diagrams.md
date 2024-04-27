@@ -1,27 +1,3 @@
-## Block User
-
-```mermaid
-sequenceDiagram
-    Registered User->>+ UserController: get(username)
-    Activate Registered User
-    UserController->>+ Database: get the user with given username from database
-    alt user fetched successfully
-        Database-->>UserController: Registered User Data
-        UserController -->> Registered User: Registered User Object
-    else 
-        Database-->>-UserController: failure
-        UserController-->>-Registered User: failure
-    end
-    Registered User ->>+ Database: blockUser(Registered User Object)
-    alt block action is saved to database
-        Database-->>Registered User: success
-    else
-        Database-->>-Registered User: failure
-    end
-    Deactivate Registered User
-
-```
-
 ## Search Post
 
 ```mermaid
@@ -76,32 +52,51 @@ sequenceDiagram
 
 ```mermaid
 sequenceDiagram
-    Registered User->>+Post: bookmarkPost(user)
+    Registered User->>+ContentController: bookmarkPost(user)
     Activate Registered User
-    Post->>+ Database: save bookmark action into database
+    ContentController->>+ Database: save bookmark action into database
     alt saving is successful
-        Database-->>Post: success
-        Post-->>Registered User: success
+        Database-->>ContentController: success
+        ContentController-->>Registered User: success
     else 
-        Database-->>-Post: failure
-        Post-->>-Registered User: failure
+        Database-->>-ContentController: failure
+        ContentController-->>-Registered User: failure
     end
     Deactivate Registered User
 ```
 
-## Comment on Content
+## Block User
 
 ```mermaid
 sequenceDiagram
-    actor Registered User as Registered User
-    Registered User->>+Content: addComment(string)
-    Content->>+ Database: save comment into database
+    Registered User->>+ UserController: blockUser(username)
+    Activate Registered User
+    UserController->>+ Database: save the block action
+    alt user blocked successfully
+        Database-->>UserController: success
+        UserController -->> Registered User: success
+        Database-->>-UserController: failure
+        UserController-->>-Registered User: failure
+    end
+
+    Deactivate Registered User
+
+```
+
+
+
+## Comment 
+
+```mermaid
+sequenceDiagram
+    Registered User->>+ContentController: addComment(comment: String,post_id: int, username: String)
+    ContentController->>+ Database: save comment into database
     alt saving is successful
-        Database-->>Content: success
-        Content-->>Registered User: success
+        Database-->>ContentController: success
+        ContentController-->>Registered User: success
     else 
-        Database-->>-Content: failure
-        Content-->>-Registered User: failure
+        Database-->>-ContentController: failure
+        ContentController-->>-Registered User: failure
     end
 ```
 
@@ -109,15 +104,15 @@ sequenceDiagram
 
 ```mermaid
 sequenceDiagram
-    Registered User->>+Post: likePost(user)
+    Registered User->>+ContentController: likePost(user)
     Activate Registered User
-    Post->>+ Database: save like action into database
+    ContentController->>+ Database: save like action into database
     alt saving is successful
-        Database-->>Post: success
-        Post-->>Registered User: success
+        Database-->>ContentController: success
+        ContentController-->>Registered User: success
     else 
-        Database-->>-Post: failure
-        Post-->>-Registered User: failure
+        Database-->>-ContentController: failure
+        ContentController-->>-Registered User: failure
     end
     Deactivate Registered User
 ```
@@ -126,23 +121,18 @@ sequenceDiagram
 
 ```mermaid
 sequenceDiagram
-    Registered User->>+ UserController: get(username)
+    Registered User->>+ UserController: followUser(username)
     Activate Registered User
-    UserController->>+ Database: get the user with given username from database
-    alt user fetched successfully
-        Database-->>UserController: Registered User Data
-        UserController -->> Registered User: Registered User Object
-    else 
+    UserController->>+ Database: save the follow action
+    alt user followed successfully
+        Database-->>UserController: success
+        UserController -->> Registered User: success
         Database-->>-UserController: failure
         UserController-->>-Registered User: failure
     end
-    Registered User ->>+ Database: followUser(Registered User Object)
-    alt following action is saved to database
-        Database-->>Registered User: success
-    else
-        Database-->>-Registered User: failure
-    end
+
     Deactivate Registered User
+
 ```
 
 ## Create Post
@@ -160,4 +150,22 @@ sequenceDiagram
         ContentController-->>-Registered User: failure
     end
     Deactivate Registered User
+```
+
+## Update Profile
+
+```mermaid
+sequenceDiagram
+    Registered User->>+ ProfileController: update(profile)
+    Activate Registered User
+    ProfileController->>+ Database: save the new profile action
+    alt profile updated successfully
+        Database-->>ProfileController: success
+        ProfileController -->> Registered User: success
+        Database-->>-ProfileController: failure
+        ProfileController-->>-Registered User: failure
+    end
+
+    Deactivate Registered User
+
 ```
