@@ -4,7 +4,7 @@
 
 ### Testing Views
 1) Create a folder named "tests" in your django app.
-2) Create an empty python file named "__init__.py" inside "tests" folder.
+2) Create an empty python file named "\_\_init\_\_.py" inside "tests" folder.
 3) Create a file to write tests. File name should start with "test" name.
 4) * Inside the file
      * `from rest_framework.test import APITestCase`
