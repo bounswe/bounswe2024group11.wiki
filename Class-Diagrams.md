@@ -1,20 +1,14 @@
 ```mermaid
 classDiagram
-    class Profiles{
+    class ProfileController{
         +get(username: String) Profile
         +create(username: String) int
         +delete(username: String) int
         +update(profile: Profile) int
     }
-    class Users{
-        +get(username: String) User
-        +create(username: String) int
-        +delete(username: String) int
-        +update( user: User) int
-    }
-    class Contents{
+    class ContentController{
         +create(text: String, author: RegisteredUser, title: String, image: Image) int
-        +find(keyword: String) List~Post~
+        +find(keywordList: List~String~) List~Post~
         +get(id: int) Post
         +edit(post: Post) int
         +delete(id: int) int
@@ -22,7 +16,9 @@ classDiagram
 
     class User{
         <<abstract>>
+        -user_controller: UserController
         -search_engine: SearchEngine
+        +getUserController() UserController
         +getSearchEngine() SearchEngine
         +login(username: String, password: String) int
     }
@@ -31,6 +27,9 @@ classDiagram
         +register(username: String, password: String, email: String) int
         +login(username: String, password: String) int
         +logout(username: String) int
+        +get(username: String) User
+        +delete(username: String) int
+        +update( user: User) int
     }
 
     class GuestUser{
@@ -38,6 +37,8 @@ classDiagram
     }
 
     class RegisteredUser{
+        -id: int
+        -contentcontroller: ContentController
         -username: String
         -profile: Profile
         -password: String
@@ -45,6 +46,7 @@ classDiagram
         -muted_list: List~RegisteredUser~        
         -following_list: List~RegisteredUser~ 
         -follower_list: List~RegisteredUser~ 
+        +getId() int
         +getProfile() Profile
         +getUsername() String
         +blockUser(user:RegisteredUser) int
@@ -56,6 +58,7 @@ classDiagram
         
     }
     class Profile{
+        -profileController
         -email: String
         -biography: String
         -profile_picture: Image    
@@ -72,7 +75,7 @@ classDiagram
         -publication_date: Date
         -edit_date: Date
         -author: RegisteredUser
-        -comments: List~Comment~
+        -comments: List~String~
         
         +getText() String
         +getPublicationDate() Date
@@ -80,10 +83,11 @@ classDiagram
         +getAuthor() RegisteredUser
 
         +setText(text: String) int        
-        +addComment(comment: Comment) int
-        +removeComment(comment: Comment) int
+        +addComment(comment: String) int
+        +removeComment(comment: String) int
     }
     class Post {
+        -id: int
         -title: String
         -image: Image
 
@@ -93,9 +97,10 @@ classDiagram
         -like_list: List~RegisteredUser~
 
         -bookmark_count: int
+        +getId() int
         +getTitle() String
         +getImage() Image
-        +getComments() List~Comment~
+        +getComments() List~String~
         +getLikeCount() int
         +getLikeList() List~RegisteredUser~
         +getBookmarkCount() int
@@ -111,17 +116,16 @@ classDiagram
         +unbookmarkPost(user: RegisteredUser) int
 
     }  
-    class Comment{
-        -parent: Content
 
-        +getParent() Content
-    }
     class Feed{
-        -post_list
+        -post_list: List~Post~
+        -contentcontroller: ContentController
         +populateFeed(user: User) int
+        +getPostList() List~Post~
     }
     class SearchEngine{
         -search_history: List~String~
+        -contentcontroller: ContentController
         -wikidata_client : WikiData
         + updateSearchHistory(search: String) int
         + filter(post_list:List~Post~, filter: Filter) List~Post~
@@ -141,6 +145,7 @@ classDiagram
     class WikiData{
         +query(query: String) List~Wikidata_Entity~
         +getInfoBox(wikidata_entity: Wikidata_Entity) InfoBox
+        +getKeywords(wikidata_entity: Wikidata_Entity) List~String~
     }
 
     class InfoBox{
@@ -162,24 +167,23 @@ classDiagram
     Post "1" -- "0..*" RegisteredUser : likes
     Content "1" -- "1" RegisteredUser : owns
     User <|-- RegisteredUser
-    Profile "1" *-- "1" RegisteredUser : has
+    Profile "1" --* "1" RegisteredUser : has
 
-    Contents "1" -- "0..*" Content : manages
-    Users "1" -- "0..*" User : manages
-    UserController "0..*" -- "0..*" User : controls
-    Profiles "1" -- "0..*" Profile : manages
+    ContentController "1" -- "0..*" Content : manages
+    UserController "1" --* "1" User : controls
 
     RegisteredUser "0..*" -- "0..*" RegisteredUser : interacts
     Content <|-- Post
-    Content <|-- Comment
-    Content "1" --* "0..*" Comment : has
-    Feed "1" *-- "1" User : has
-    User "1" --* "1" SearchEngine : uses
-    Post "0..*" --* "0..*" Image
+    Feed "1" --* "1" User : has
+    User "1" *-- "1" SearchEngine : uses
+    Post "0..*" *-- "0..*" Image
     User <|-- GuestUser
 
-    SearchEngine "1" --* "0..*" Filter : filtersWith
-    SearchEngine "1" --* "1" WikiData : queries
-    WikiData "1" --* "0..*" InfoBox : returns
-
+    SearchEngine "1" *-- "0..*" Filter : filtersWith
+    SearchEngine "1" *-- "1" WikiData : queries
+    WikiData "1" *-- "0..*" InfoBox : returns
+    ContentController "1" --* "1" Feed : controls
+    ContentController "1" --* "1" RegisteredUser : controls
+    ContentController "1" --* "1" SearchEngine : controls
+    ProfileController "1" --* "1" Profile : controls
 ```
