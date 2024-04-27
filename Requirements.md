@@ -1,3 +1,5 @@
+* This is the updated version of the [Requirements Milestone 1 Version](https://github.com/bounswe/bounswe2024group11/wiki/Requirements-Milestone-1-Version) according to the feedback from the assistant.
+
 ## 📗 Glossary
 <!--- at the end, alphabetically sort --->
 * __User:__ A person who uses the application or website. Can be registered or unregistered.
@@ -14,6 +16,7 @@ like counter, a list of people that liked the post.
 * __Block:__ When a registered user blocks another registered user, the blocked user will no longer see posts of the blocker.
 * __Feed:__ A list of posts presented to a user.
 * __Metadata Information:__ Information about a topic, a character, etc. that is available on Wikidata.
+* __Semantic Searching:__ A simple search key taken from user is used to query simple text searching of posts and to query Wikidata API as well. Values obtained from the property fields of the Wikidata structure are used to query for additional posts. Thus, semantic search is achieved. Example: If user types "spider man", first, posts that include this keyword are returned. Second, posts that include his name "Peter Parker" are also returned. Additionally, posts that include his spouse Mary Jane Watson are returned etc.
 
 ## 🧱 1. Functional Requirements
 
@@ -41,31 +44,39 @@ like counter, a list of people that liked the post.
 <details>
   <summary>1.1.2 Post Requirements</summary>
 
-* 1.1.2.1 Registered users shall be able to create posts.
-  * 1.1.2.1.1 The post author shall provide a title and text to create the post.
+* 1.1.2.1 Create
+  * 1.1.2.1.1 Registered users shall be able to create posts by providing a title and text.
   * 1.1.2.1.2 The post author should be able to provide an image for the post.
   * 1.1.2.1.3 Users shall be able to see the author of the post.
 
-* 1.1.2.2 Registered users shall be able to like/unlike a post.
-  * 1.1.2.2.1 Users shall be able to see how many people have liked/unliked the post.
-  * 1.1.2.2.2 Users shall be able to see who liked/unliked the post.
+* 1.1.2.2 Like
+  * 1.1.2.2.1 Users shall be able to see how many people have liked the post.
+  * 1.1.2.2.2 Users shall be able to see who liked the post.
+  * 1.1.2.2.3 Registered users shall be able to like a post.
+  * 1.1.2.2.4 Registered users shall be able to unlike a post.
 
-* 1.1.2.3 Registered users should be able to comment on a post.
+* 1.1.2.3 Comment
   * 1.1.2.3.1 Users should be able to see the comments on the post.
   * 1.1.2.3.2 Users should be able to see how many comments are there on the post.
   * 1.1.2.3.3 Registered users should be able to reply to the comment.
+  * 1.1.2.3.4 Registered users should be able to comment on a post.
 
-* 1.1.2.4 Registered users shall be able to bookmark/unbookmark a post.
-  * 1.1.2.4.1 Users should be able to see how many people have bookmarked/unbookmarked the post.
+* 1.1.2.4 Bookmark
+  * 1.1.2.4.1 Users should be able to see how many people have bookmarked the post.
+  * 1.1.2.4.2 Registered users shall be able to bookmark a post.
+  * 1.1.2.4.3 Registered users shall be able to unbookmark a post.
 
-* 1.1.2.5 Registered users should be able to edit their own posts.
+* 1.1.2.5 Edit
   * 1.1.2.5.1 Users should be able to see that the post is edited.
+  * 1.1.2.5.2 Registered users should be able to edit their own posts.
 
-* 1.1.2.6 Registered users should be able to delete their posts.
+* 1.1.2.6 Delete
   * 1.1.2.6.1 Users should not be able to see a deleted post.
+  * 1.1.2.6.2 Registered users should be able to delete their posts.
 
-* 1.1.2.7 Registered users should be able to disassociate themselves from their posts.
-  * 1.1.2.7.1 Users should not be able to see the post's author.
+* 1.1.2.7 Disassociation
+  * 1.1.2.7.1 Users should not be able to see a disassociated post's author.
+  * 1.1.2.7.2 Registered users should be able to disassociate themselves from their posts.
 
 
 </details>
@@ -97,11 +108,10 @@ like counter, a list of people that liked the post.
 <details>
   <summary>1.1.4 Searching and Browsing Requirements</summary>
 
-  * 1.1.4.1 Users shall be able to search by semantic searching.
-  * 1.1.4.2 Users shall be able to see posts as a result of a search.
-  * 1.1.4.3 Users shall be able to use Wikidata API for additional metadata information.
-  * 1.1.4.4 Users should be able to sort the results by most liked or most recent.
-  * 1.1.4.5 Users should be able to filter the results according to authors and publication date.
+  * 1.1.4.1 Users shall be able to search for posts by semantic searching.
+  * 1.1.4.2 Users shall be able to see metadata information about his search obtained from Wikidata API.
+  * 1.1.4.3 Users should be able to sort the results by most liked or most recent.
+  * 1.1.4.4 Users should be able to filter the results according to authors and publication date.
 
 </details>
 
