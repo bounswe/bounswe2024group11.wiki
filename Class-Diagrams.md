@@ -12,15 +12,22 @@ classDiagram
         +get(id: int) Post
         +edit(post: Post) int
         +delete(id: int) int
+        +likePost(post_id: int, username: String) int
+        +unlikePost(post_id: int, username: String) int
+        +bookmarkPost(post_id: int, username: String) int
+        +unbookmarkPost(post_id: int, username: String) int
+        +addComment(comment: String,post_id: int, username: String) int
+        +removeComment(comment: String, post_id: int, username: String) int
+
     }
 
     class User{
         <<abstract>>
         -user_controller: UserController
         -search_engine: SearchEngine
+        -feed: Feed
         +getUserController() UserController
         +getSearchEngine() SearchEngine
-        +login(username: String, password: String) int
     }
 
     class UserController{
@@ -30,10 +37,19 @@ classDiagram
         +get(username: String) User
         +delete(username: String) int
         +update( user: User) int
+        +blockUser(username: String) int
+        +unblockUser(username: String) int
+        +followUser(username: String) int
+        +unfollowUser(username: String) int
+        +muteUser(username: String) int
+        +unmuteUser(username: String) int
+        +getBlockedList(username: String) List~RegisteredUser~
+        +getMutedList(username: String) List~RegisteredUser~
+        +getFollowingList(username: String) List~RegisteredUser~
+        +getFollowerList(username: String) List~RegisteredUser~ 
     }
 
     class GuestUser{
-        +register(username: String, email: String, password: String) int
     }
 
     class RegisteredUser{
@@ -42,19 +58,9 @@ classDiagram
         -username: String
         -profile: Profile
         -password: String
-        -blocked_list: List~RegisteredUser~
-        -muted_list: List~RegisteredUser~        
-        -following_list: List~RegisteredUser~ 
-        -follower_list: List~RegisteredUser~ 
         +getId() int
         +getProfile() Profile
         +getUsername() String
-        +blockUser(user:RegisteredUser) int
-        +unblockUser(user:RegisteredUser) int
-        +followUser(user: RegisteredUser) int
-        +unfollowUser(user: RegisteredUser) int
-        +muteUser(user: RegisteredUser) int
-        +unmuteUser(user: RegisteredUser) int
         
     }
     class Profile{
@@ -83,8 +89,6 @@ classDiagram
         +getAuthor() RegisteredUser
 
         +setText(text: String) int        
-        +addComment(comment: String) int
-        +removeComment(comment: String) int
     }
     class Post {
         -id: int
@@ -110,10 +114,7 @@ classDiagram
         +setImage(image: Image) int
 
 
-        +likePost(user: RegisteredUser) int
-        +unlikePost(user: RegisteredUser) int
-        +bookmarkPost(user: RegisteredUser) int
-        +unbookmarkPost(user: RegisteredUser) int
+
 
     }  
 
@@ -187,3 +188,4 @@ classDiagram
     ContentController "1" --* "1" SearchEngine : controls
     ProfileController "1" --* "1" Profile : controls
 ```
+
