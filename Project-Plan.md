@@ -119,7 +119,7 @@ After completion of all development and releasing process, we have our deliverab
 
 ## Gantt Chart
 
-<img width="2160" alt="Screenshot 2024-04-01 at 22 53 46" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/34f717ff-0428-4732-a476-7a69e02ecc60">
+![gantt](https://github.com/bounswe/bounswe2024group11/assets/115792721/642454f6-1c83-4651-b240-459345fafaa6)
 
 - Here general tasks are shown through the expected timeline of the project. It is important to note that partition of sub-tasks are not completed since details of those are not yet discussed and specified yet at the time of last editing period of this documentation. 
 - In order to catch expected deadlines required by CmpE352 course schedules, non-sequential tasks shall be executed in parallel and those tasks are displayed in Gantt Chart.
@@ -127,8 +127,7 @@ After completion of all development and releasing process, we have our deliverab
 
 ## Network Chart
 
-<img width="2160" alt="Screenshot 2024-04-01 at 22 55 30" src="https://github.com/bounswe/bounswe2024group11/assets/72305188/f1ff0914-4fbf-4979-9813-0c8759973f31">
-
+![network](https://github.com/bounswe/bounswe2024group11/assets/115792721/ea22ca33-321f-4a57-a160-c87318c71dde)
 
 - In Network Chart, dependencies among the general are displayed. 
 - There are two review tasks associated with Requirement Specification task and Software Design task. Since reviews can be executed parallel with succeeding tasks, they don't create any sequential dependencies after completion dates.
