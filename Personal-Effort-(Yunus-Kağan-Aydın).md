@@ -80,7 +80,7 @@
 | Researched Django user model | Research | 35 minutes |
 | Researched and documented [Open API specifications as in Swagger UI](https://github.com/bounswe/bounswe2024group11/wiki/Open-API-Specifications-as-in-Swagger-UI) | Research | 1 hour |
 | Documented [Backend Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%234) | Documentation | 25 minutes |
-| Reviewed Requirements | Repo | 20 minutes |
+| Reviewed [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) | Repo | 20 minutes |
 | Documented [Weekly Sync #14](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2314) | Documentation | 20 minutes |
 | Documented [Backend Meeting #5](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%235) | Documentation | 25 minutes |
 | [Modified Response Codes](https://github.com/bounswe/bounswe2024group11/issues/277) with proper ones | Implementation (BE) | 2 hours |
