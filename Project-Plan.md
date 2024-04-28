@@ -1,11 +1,11 @@
 # Description 
 - This page displays how it is planned to proceed throughout the development process of Zenith App.
 
-- For project plan tracking, ProjectLibre and GitHub Projects feature together where general scheme and sub-tasks are displayed on ProjectLibre and issues related to sub-tasks are displayed at GitHub Projects.
+- For project plan tracking, ProjectLibre is mainly used and general scheme of the project is divided into subtasks.
 
-- Necessary charts describing the process and general partition tasks of projects are listed and explained below.
+- Necessary charts describing the process and general partition tasks of projects are listed and explained at the bottom of this page.
 
-- You can find the ProjectLibre file of the project plan [here](https://drive.google.com/file/d/1xleMHeXdIUpA67wxehXns0ixfnptn3kM/view?usp=drive_link). 
+- You can find the ProjectLibre file of the project plan in our repository as named Zenith_Project_Plan.pod [here](https://github.com/bounswe/bounswe2024group11). 
 
 # Task Explanations
 
