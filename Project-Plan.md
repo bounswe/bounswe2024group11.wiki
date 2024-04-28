@@ -86,54 +86,54 @@ Search endpoint will be again tested with unit tests such as other endpoints.
 ### 2. Frontend
 
 #### 2.1. Bootstrap Frontend Application
-Setting the very basic version of the frontend application.
+The first version of the frontend application is initialized.It does not include much however this is the foundation which we will build upon.
 
 #### 2.2. Library Determination
-Determining which libraries to use in the implementation of the application.
+Determining which libraries to use in the implementation of the application. Picking the right libraries makes our job easier. We picked libraries like vite, and react router. Libraries can be seen [here](https://github.com/bounswe/bounswe2024group11/tree/main/web#readme)
 
 #### 2.3. Style Tokens
-Creating the style tokens.
+Creating the style tokens which include typography and colors. Most of the other work depend on this task because we need to standardized style for every thing on the front end.
 
 #### 2.4. Routes Determination
-Determining on which kind of routes to use. 
+Routes are the ways which the users navigate through our application. 
 
 #### 2.5. React Routes Creation
-After determining on routes, the creation of react routes.
+After determining on routes, we used React Router to handle the routing process.
 
 #### 2.6. Registration Page
-Implementation of sign up page for the web.
+Implementation of sign up page for the web which asks user to enter name, email, username, and password. The user can also navigate to login page from here.
 
 #### 2.7. Login Page
-Implementation of log in page for the web.
+Implementation of log in page for the web which asks user to enter username and password to log in. The user can also navigate to register page from here.
 
 #### 2.8. Initial Deployment 
-Deployment of the application with the features that have been done to this point.
+Deployment of the application with the features that have been done to this point. In this phase the front end will be able to communicate with the back end for register, login and basic search.
 
 #### 2.9. The Milestone
 Every task that has done to this point will be a part of the customer milestone 2.
 
 #### 2.10. Home Page
-Implementation of home page for the web.
+Implementation of home page for the web. This page will contain a feed consisting of posts, a button to create new post, button to get the user's profile or login and register button if the user is not logged in or registered.
 
 #### 2.11. New Post
-Implementation of creating a new post for web.
+Implementation of creating a new post for web. This interface will asks user for text and image(optional) to create a new post.
 
 #### 2.13. Edit Post
-Implementation of editing a post after creating it for web.
+Implementation of editing a post after creating it for web. This interface will allow user to change stuff on an existing post.
 
 #### 2.14. Delete Post
-Implementation of deleting a post that has created for web.
+Implementation of deleting a post that has created for web. This interface will allow user to delete an existing post.
 
 #### 2.15. Search
-Implementation of searching operation for web.
+Implementation of searching operation for web. This search will do semantic search and get posts and relevant wiki info. For example, it will  get information about Spider-man and posts about Spider-man, if the user searches Peter Parker.
 
 #### 2.16. Profile Page
-Implementation of user profile page for web.
+Implementation of user profile page for web. This page will allow user to change his/her bio, view his/her personal info, delete his/her account or save changes.
 
 ### 3. Mobile
 
 #### 3.1. Bootstrap Mobile Application
-Setting the very basic version of the mobile application.
+Setting the very basic version of the mobile application. 
 
 #### 3.2. UI Library Determination
 Determining which UI libraries to use in the implementation of the application.
