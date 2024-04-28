@@ -60,6 +60,30 @@
 | Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
 | Modified [Meeting Notes Template](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-Notes-Template) as discussed [here](https://github.com/bounswe/bounswe2024group11/discussions/120) | Repo | 10 minutes |
+| Watched and implemented the tutorial on Django REST from this [link](https://www.youtube.com/watch?v=cJveiktaOSQ) | Research | 35 minutes |
+| Cloned the repository to the local archive. | Repo | 15 minutes |
+| Documented [Weekly Sync #12](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2312) | Documentation | 20 minutes |
+| Documented [Backend Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%231) | Documentation | 20 minutes |
+| Researched Django to database connection, and documented it on wiki page. | Research - Repo | 1 hour |
+| Documented [Backend Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%232) | Documentation | 20 minutes |
+| Connected backend to hosted database with Muhammed Emin Arayıcı. | Implementation (BE) | 1 hour |
+| Documented [Backend Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%233) | Documentation | 25 minutes |
+| Documented [Weekly Sync #13](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2312) | Documentation | 20 minutes |
+
+
+## Week 11: April 23 - April 29
+
+| Task | Type | Time Taken |
+| :-------- | :-----:  | -----: |
+| Learned how to store image fields and documented it on wiki [page](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Store-Image-Fields).| Research - Repo | 1.5 hour |
+| Reviewed [Well Documented API Specifications](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's) | Repo | 30 minutes |
+| Researched Django user model | Research | 35 minutes |
+| Researched and documented [Open API specifications as in Swagger UI](https://github.com/bounswe/bounswe2024group11/wiki/Open-API-Specifications-as-in-Swagger-UI) | Research | 1 hour |
+| Documented [Backend Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%234) | Documentation | 25 minutes |
+| Reviewed Requirements | Repo | 20 minutes |
+| Documented [Weekly Sync #14](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2314) | Documentation | 20 minutes |
+| Documented [Backend Meeting #5](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%235) | Documentation | 25 minutes |
+| [Modified Response Codes](https://github.com/bounswe/bounswe2024group11/issues/277) with proper ones | Implementation (BE) | 2 hours |
 
 
 
