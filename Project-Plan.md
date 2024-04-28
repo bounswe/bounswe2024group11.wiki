@@ -28,67 +28,70 @@ UI/UX Design part is very much related to mockups and it can be checked out [her
 As it is stated above, we want to place a milestone before starting any development related task, where we can evaluate our progression and take necessary actions if needed.
 
 ## **Implementation** 
-This task covers the main implementation part of the project that are designed at proceeding steps. It is splited into seven work packages.
+This task covers the main implementation part of the project that are designed at proceeding steps. It is splited into three main branches: Backend, frontend and mobile. These three main branches have their own teams with communicators between teams.
 
-### 1. User Management
- - This package lays the foundation for user interaction with our application by implementing core functionalities that enable users to register and log in. These features are pivotal for personalizing the user experience and ensuring secure access to user-specific functionalities.
+### 1. Backend 
 
-#### 1.1 Registration
- - Allows new users to create an account by providing essential information, ensuring that they can securely and effectively engage with the application.
+#### 1.1. Getting Familiar with the Tools
+Learning about the tools that will be used, django-rest-framework, docker, etc.
 
-#### 1.2 Log-in
- - Enables returning users to securely access their accounts, marking the entry point for personalized user experiences.
+#### 1.2. Bootstrap Backend Application
+Setting the very basic version of the backend application.
 
-### 2. Post Management
-Focused on the creation and interaction with content, this package is central to the social aspect of our application. It includes:
+#### 1.3. Login Endpoint
+Creation of login endpoint and API methods for it.
 
-#### 2.1 Posting
- - Users can share content, a fundamental feature for any social platform.
+#### 1.4. Signup Endpoint
+Creation of signup endpoint and API methods for it.
 
-#### 2.2 Liking
- - Allows users to express appreciation for content.
+#### 1.5. Unit Tests for Login & Signup Endpoints
+Checking if the login and signup endpoints are working as planned.
 
-#### 2.3 Bookmarking
- - Users can save content for later, enhancing the content engagement experience.
+#### 1.6. Database Initialization
+Initializing and connecting to the database.
 
-#### 2.4 Commenting
- - Enables discussions and user engagement with content.
+#### 1.7. Dockerization
+Dockerizing the backend application in the repository.
 
-### 3. User-to-User Interactions
-This package aims to enhance the social networking aspect by facilitating user interactions beyond content, including:
+#### 1.8. Deployment to DigitalOcean
+Deploying the dockerized application to our machine in DigitalOcean.
 
-#### 3.1 Follow
- - Users can follow others to receive updates, fostering community building.
+#### 1.9. WikiData API Calls
+Building the functions handling WikiData API calls.
 
-#### 3.2 Mute
- - Allows users to hide content from specific sources without unfollowing.
+#### 1.10. The Milestone 
+Every task that has done to this point will be a part of the customer milestone 2.
 
-#### 3.3 Block
- - Users can prevent specific other users from interacting with them, ensuring a safer user environment.
+#### 1.11. Pipeline for CD/CI
+Creating a pipeline for CD/CI environments.
 
-### 4. Feed
-A dynamic, personalized feed of content based on user interests, followings, and interactions. This feature is critical for user retention and engagement, showcasing the most relevant and engaging content to each user.
+#### 1.12. Post Methods
+Implementation of Post methods.
 
-### 5. Search
-Enables users to find content, users, or topics of interest within the application, a key feature for navigating the wealth of content and profiles within the platform.
+#### 1.13. User Profile Endpoint
+Implementation of user profile endpoint and its API methods.
 
-### 6. Wikidata Integration
-This package integrates external content and functionalities from Wikidata, enhancing the richness of content and search capabilities:
+#### 1.14. Feed Endpoint 
+Implementation of feed endpoint and its API methods.
 
-#### 6.1 Post Integration
- - Enriches posts with structured data from Wikidata.
+#### 1.15. Search Logic 
+Implementation of search logic.
 
-#### 6.2 Search Integration
- - Leverages Wikidata to enhance search functionality, providing more comprehensive and relevant search results.
+#### 1.16. Search Endpoint
+Implementation of search endpoint and its API methods.
 
-### 7. Profile Page Management
-Centers on personalizing the user profile page, allowing users to present themselves and their interactions within the community:
+#### 1.17. Unit Tests for Search Endpoint
+Testing if the implementation of search endpoint is as planned.
 
-#### 7.1 Profile Overview
- - Displays user information and content, offering a snapshot of user activity and interests.
+### 2. Frontend
 
-#### 7.2 Interaction Stats
- - Showcases statistics related to a user’s interactions within the app, such as followers, likes received, and content shared.
+#### 2.1 
+
+### 3. Mobile
+
+#### 3.1 
+
+
         
 ### **Non-Functional Requirements Implementation**
 While implementing functional requirements such as implementation and tests & bugfixing, our team works on this part in parallel. Since this task is done at the background, this part is not added specifically to the plan. This task covers the main three sub-tasks defined by our team as Non-Functional Requirements, which are:
