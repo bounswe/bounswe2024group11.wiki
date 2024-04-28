@@ -177,6 +177,14 @@ Implementation of searching operation for mobile.
 #### 3.15. Profile Page
 Implementation of user profile page for mobile.
 
+## **Milestone 2** 
+After completion of a specific part of the implementation, we have our deliverable as initially deployed application where we wanted to place another milestone.
+
+Specific parts are as follows:
+1. Till the WikiData API calls for the implementation part of the backend.
+2. Till the Login page implementation for the implementation part of the frontend.
+3. Till the Communication with API for the implementation part of the mobile.
+
         
 ### **Non-Functional Requirements Implementation**
 While implementing functional requirements such as implementation and tests & bugfixing, our team works on this part in parallel. Since this task is done at the background, this part is not added specifically to the plan. This task covers the main three sub-tasks defined by our team as Non-Functional Requirements, which are:
@@ -191,7 +199,9 @@ Whole process starting from **Implementation** until the end of the **Deployment
 **Performance Requirements Implementation** and **Compatibility Requirements Implementation** sub-tasks are assessed more relevant with the **Tests & Bug Fixes** and **Deployment** tasks, thus they are conducted parallel with those main tasks.
 
 ## **Tests & Bug Fixes**
-After the completion of implementation, unit tests and compatibility related works should be handled in this period while also handling the deployment of the app. As team, we have decided to allocate two weeks after **Implementation** for this task together with deployment.
+After the completion of implementation, unit tests and compatibility related works should be handled in this period while also handling the deployment of the app. As team, we have decided to allocate one week after **Implementation** for this task together with deployment.
+
+Tests will be done for each part of the implementation branch: backend, frontend, and mobile. Though there might be already conducted unit tests to this point, more will be done in order to be sure about the completeness of the project. 
 
 ## **Deployment**
 This task covers the work where the deployment process will take place while conducting **Tests & Bug Fixes**. Here can be thought as the part where the team will be focusing the *Security*, *Performance* and *Compatibility* related issues before releasing the application.
@@ -203,8 +213,11 @@ After completion of all development and releasing process, we have our deliverab
 ## Milestone 1 - 18.03.2024
 * After Requirement Specification and Reviews, the first milestone shall be done and delivered at 18.03.2024 because the requirements and details of the project will be decided and boundaries will be known after Requirement Specification.
 
-## Milestone 2 - 05.04.2024
-* After Software Design and Reviews, the second milestone shall be reached at 05.04.2024 and design part of the software that will be used in the implementation of Zenith App shall be concluded.
+## End of the Design Phase - 17.04.2024
+* After Software Design and Reviews, another milestone that is other than the compulsory milestones shall be reached at 17.04.2024 and design part of the software that will be used in the implementation of Zenith App shall be concluded. It can be named also end of the design phase milestone.
+
+## Milestone 2 - 30.04.2024
+* After End of the Design Phase, the next milestone shall be done and delivered at 30.03.2024 and this milestone, Milestone 2, shall cover the combination of design part and initial part of the implementation phase.
 
 ## Milestone 3 - 14.05.2024
 * After the Deployment of Zenith App, the project shall be successfully completed and the final milestone shall be reached. 
