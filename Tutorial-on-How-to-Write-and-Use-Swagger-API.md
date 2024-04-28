@@ -1,4 +1,4 @@
-# Desription
+# Description
 Swagger provides a way to document APIs in a machine-readable format, typically using JSON or YAML. The documentation includes details such as available endpoints, request parameters, response formats, authentication methods, and more. This tutorial is a step-by-step guide on how to specify these details using `openapi` library.
 
 # How to Use Swagger UI
