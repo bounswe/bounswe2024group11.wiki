@@ -1,6 +1,5 @@
 # Description
-Swagger provides a way to document APIs in a machine-readable format, typically using JSON or YAML. The documentation includes details such as available endpoints, request parameters, response formats, authentication methods, and more. This tutorial is a step-by-step guide on how to specify these details using `openapi` library.
-
+Swagger provides a way to document APIs in a machine-readable format, typically using JSON or YAML. The documentation includes details such as available endpoints, request parameters, response formats, authentication methods, and more. This tutorial is a step-by-step guide on how to specify these details using `openapi` library. For openapi specifications, refer to [Open API Specifications](https://github.com/bounswe/bounswe2024group11/wiki/Open-API-Specifications-as-in-Swagger-UI)
 # How to Use Swagger UI
 * Swagger UI can currently be accessed on `<host>/user/swagger`
 * You can read the description of the API.
