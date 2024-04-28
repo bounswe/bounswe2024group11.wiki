@@ -33,10 +33,10 @@ This task covers the main implementation part of the project that are designed a
 ### 1. Backend 
 
 #### 1.1. Getting Familiar with the Tools
-Learning about the tools that will be used, django-rest-framework, docker, etc.
+Learning about the tools that will be used, DjangoRestFramework, Docker, etc. All team members in backend team will create a small practice application using DjangoRestFramework.
 
 #### 1.2. Bootstrap Backend Application
-Setting the very basic version of the backend application.
+Setting the very basic version of the backend application and initializing the backend project with Django. 
 
 #### 1.3. Login Endpoint
 Creation of login endpoint and API methods for it.
@@ -45,43 +45,43 @@ Creation of login endpoint and API methods for it.
 Creation of signup endpoint and API methods for it.
 
 #### 1.5. Unit Tests for Login & Signup Endpoints
-Checking if the login and signup endpoints are working as planned.
+Checking if the login and signup endpoints are working as planned comparing it with the test data with unit tests.
 
 #### 1.6. Database Initialization
-Initializing and connecting to the database.
+After deciding on which Database to use, initialization and connection to the database will be completed. Firstly a managed database will be used for testing API purposes, then a dockerized, deployed database will be used with backend and frontend apps.
 
 #### 1.7. Dockerization
-Dockerizing the backend application in the repository.
+Backend application in the repository and a decided database image will be dockerized in separate containers. Docker Compose will be used to manage both containers.
 
 #### 1.8. Deployment to DigitalOcean
-Deploying the dockerized application to our machine in DigitalOcean.
+Another container will be built for the frontend/web application and it will be included in the compose file. This compose file will build the whole Zenith application's structure in our deployed machine in the DigitalOcean.
 
 #### 1.9. WikiData API Calls
-Building the functions handling WikiData API calls.
+Building the functions handling WikiData API calls for preparing the infrastructure of the semantic search operation in the application.
 
 #### 1.10. Pipeline for CD/CI
-Creating a pipeline for CD/CI environments.
+A pipeline managing CD/CI environment is required for development efficiency. A pipeline starting from the Github repository ending in our deployed machine will be created using Github Actions.
 
 #### 1.11. The Milestone 
-Every task that has done to this point will be a part of the customer milestone 2.
+Every task that has done to this point will be a part of the Customer Milestone 2.
 
 #### 1.12. Post Methods
-Implementation of Post methods.
+Post methods include handling all user operations about posts such as liking, bookmarking, etc. These operations along with the storage actions will be implemented for posts.
 
 #### 1.13. User Profile Endpoint
-Implementation of user profile endpoint and its API methods.
+User Profile methods include handling all operations such as viewing profile with profile's posts and attributes, following operations, etc. These operations along with the storage actions in the database will be implemented for user profiles.
 
 #### 1.14. Feed Endpoint 
-Implementation of feed endpoint and its API methods.
+Feed methods include handling all operations such as viewing user specific feed, creating posts, etc. These operations mostly about database interactions will be implemented.
 
 #### 1.15. Search Logic 
-Implementation of search logic.
+Search in our app will be implemented with a semantic search logic using WikiData API calls. API calls should be defined in previous Customer Milestone 2. The designed search logic will be implemented which includes entity selection by user and keyword list search.
 
 #### 1.16. Search Endpoint
-Implementation of search endpoint and its API methods.
+Search endpoint is created for Customer Milestone 2 with mock purpose. API methods will be well defined at this stage. 
 
 #### 1.17. Unit Tests for Search Endpoint
-Testing if the implementation of search endpoint is as planned.
+Search endpoint will be again tested with unit tests such as other endpoints. 
 
 ### 2. Frontend
 
