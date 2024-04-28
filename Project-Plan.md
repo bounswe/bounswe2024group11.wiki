@@ -132,8 +132,50 @@ Implementation of user profile page for web.
 
 ### 3. Mobile
 
-#### 3.1 
+#### 3.1. Bootstrap Mobile Application
+Setting the very basic version of the mobile application.
 
+#### 3.2. UI Library Determination
+Determining which UI libraries to use in the implementation of the application.
+
+#### 3.3. Registration Page
+Implementation of sign up page for the mobile.
+
+#### 3.4. Login Page
+Implementation of log in page for the mobile.
+
+#### 3.5. Home Page
+Implementation of home page for the mobile.
+
+#### 3.6. Navigation Between Pages
+Implementation of the feature that provides navigation between the implemented pages(signup, login and home).
+
+#### 3.7. Storage Access to Mobile Devices
+Implementation of the feature that provides access to a mobile devices' storage so that required data can be accessed.
+
+#### 3.8. Communication with API
+Implementation of communication with API.
+
+#### 3.9. Initial Deployment 
+Deployment of the application with the features that have been done to this point.
+
+#### 3.10. The Milestone
+Every task that has done to this point will be a part of the customer milestone 2.
+
+#### 3.11. New Post
+Implementation of creating a new post for mobile.
+
+#### 3.12. Edit Post
+Implementation of editing a post after creating it for mobile.
+
+#### 3.13. Delete Post
+Implementation of deleting a post that has created for mobile.
+
+#### 3.14. Search
+Implementation of searching operation for mobile.
+
+#### 3.15. Profile Page
+Implementation of user profile page for mobile.
 
         
 ### **Non-Functional Requirements Implementation**
