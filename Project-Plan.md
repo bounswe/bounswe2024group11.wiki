@@ -13,12 +13,18 @@
 This task mostly covers **Requirement Specification** and creation of **Scenarios** and **Mock-Ups**.
 
 ## **Software Design**
-This task covers where team creates UML Diagrams for different aspects of the project such as *Use-Case*, *Class Diagrams*, *Sequential Diagrams* for program behaviors. Here can be assessed as last point before the **UI/UX Design**.
+This task covers where team creates UML Diagrams for different aspects of the project such as *Use-Case*, *Class Diagrams*, *Sequence Diagrams* for program behaviors. Here can be assessed as last point before the **UI/UX Design**.
+
+1. [Use-Case Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Use-Case-Diagrams)
+2. [Class Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Class-Diagrams)
+3. [Sequence Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams)
 
 ## **UI/UX Design**
-This task covers the process of creation of screens according the proceeding design steps that will constitute the overall application. It is important to note that this task is conducted just after the **Software Design** process. This work package completes the **Milestone 2** specified by our team.
+This task covers the process of creation of screens according the proceeding design steps that will constitute the overall application. It is important to note that this task is conducted just after the **Software Design** process. This work package completes the **End of the Design Phase** specified by our team.
 
-## **Milestone 2** 
+UI/UX Design part is very much related to mockups and it can be checked out [here](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens).
+
+## **End of the Design Phase** 
 As it is stated above, we want to place a milestone before starting any development related task, where we can evaluate our progression and take necessary actions if needed.
 
 ## **Implementation** 
