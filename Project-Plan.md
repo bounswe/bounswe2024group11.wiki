@@ -85,7 +85,50 @@ Testing if the implementation of search endpoint is as planned.
 
 ### 2. Frontend
 
-#### 2.1 
+#### 2.1. Bootstrap Frontend Application
+Setting the very basic version of the frontend application.
+
+#### 2.2. Library Determination
+Determining which libraries to use in the implementation of the application.
+
+#### 2.3. Style Tokens
+Creating the style tokens.
+
+#### 2.4. Routes Determination
+Determining on which kind of routes to use. 
+
+#### 2.5. React Routes Creation
+After determining on routes, the creation of react routes.
+
+#### 2.6. Registration Page
+Implementation of sign up page for the web.
+
+#### 2.7. Login Page
+Implementation of log in page for the web.
+
+#### 2.8. Initial Deployment 
+Deployment of the application with the features that have been done to this point.
+
+#### 2.9. The Milestone
+Every task that has done to this point will be a part of the customer milestone 2.
+
+#### 2.10. Home Page
+Implementation of home page for the web.
+
+#### 2.11. New Post
+Implementation of creating a new post for web.
+
+#### 2.13. Edit Post
+Implementation of editing a post after creating it for web.
+
+#### 2.14. Delete Post
+Implementation of deleting a post that has created for web.
+
+#### 2.15. Search
+Implementation of searching operation for web.
+
+#### 2.16. Profile Page
+Implementation of user profile page for web.
 
 ### 3. Mobile
 
