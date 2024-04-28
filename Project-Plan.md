@@ -59,11 +59,11 @@ Deploying the dockerized application to our machine in DigitalOcean.
 #### 1.9. WikiData API Calls
 Building the functions handling WikiData API calls.
 
-#### 1.10. The Milestone 
-Every task that has done to this point will be a part of the customer milestone 2.
-
-#### 1.11. Pipeline for CD/CI
+#### 1.10. Pipeline for CD/CI
 Creating a pipeline for CD/CI environments.
+
+#### 1.11. The Milestone 
+Every task that has done to this point will be a part of the customer milestone 2.
 
 #### 1.12. Post Methods
 Implementation of Post methods.
@@ -181,7 +181,7 @@ Implementation of user profile page for mobile.
 After completion of a specific part of the implementation, we have our deliverable as initially deployed application where we wanted to place another milestone.
 
 Specific parts are as follows:
-1. Till the WikiData API calls for the implementation part of the backend.
+1. Till the Creating Pipeline for CD/CI for the implementation part of the backend.
 2. Till the Login page implementation for the implementation part of the frontend.
 3. Till the Communication with API for the implementation part of the mobile.
 
@@ -226,7 +226,7 @@ After completion of all development and releasing process, we have our deliverab
 
 ## Gantt Chart
 
-![gantt](https://github.com/bounswe/bounswe2024group11/assets/115792721/642454f6-1c83-4651-b240-459345fafaa6)
+![gannt_final](https://github.com/bounswe/bounswe2024group11/assets/115792721/7608cb6a-fd05-454e-b8cc-5904eeb9e2d6)
 
 - Here general tasks and their corresponding sub-tasks are shown through the expected timeline of the project. It is important to note that there will be more detailed sub-tasks as the project is developed. There will be parts to be added and parts to be changed while implementing the app.
 - In order to catch expected deadlines required by CmpE352 course schedules, non-sequential tasks shall be executed in parallel and those tasks are displayed in Gantt Chart.
@@ -234,7 +234,7 @@ After completion of all development and releasing process, we have our deliverab
 
 ## Network Chart
 
-![network](https://github.com/bounswe/bounswe2024group11/assets/115792721/ea22ca33-321f-4a57-a160-c87318c71dde)
+![network_final](https://github.com/bounswe/bounswe2024group11/assets/115792721/1fa81259-48f1-45b9-84c1-b18bffaac948)
 
 - In Network Chart, dependencies among the general are displayed. 
 - There are two review tasks associated with Requirement Specification task and Software Design task. Since reviews can be executed parallel with succeeding tasks, they don't create any sequential dependencies after completion dates.
