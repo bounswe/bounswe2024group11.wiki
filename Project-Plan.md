@@ -86,7 +86,7 @@ Search endpoint will be again tested with unit tests such as other endpoints.
 ### 2. Frontend
 
 #### 2.1. Bootstrap Frontend Application
-The first version of the frontend application is initialized.It does not include much however this is the foundation which we will build upon.
+The first version of the frontend application is initialized. It does not include much however this is the foundation which we will build upon.
 
 #### 2.2. Library Determination
 Determining which libraries to use in the implementation of the application. Picking the right libraries makes our job easier. We picked libraries like vite, and react router. Libraries can be seen [here](https://github.com/bounswe/bounswe2024group11/tree/main/web#readme)
@@ -133,49 +133,49 @@ Implementation of user profile page for web. This page will allow user to change
 ### 3. Mobile
 
 #### 3.1. Bootstrap Mobile Application
-Setting the very basic version of the mobile application. 
+Setting the very basic version of the mobile application. It gives an idea about the structure of the project and not more.
 
 #### 3.2. UI Library Determination
-Determining which UI libraries to use in the implementation of the application.
+Determining which UI libraries to use in the implementation of the application. This is critical since it will be used through all the implementation of mobile application.
 
 #### 3.3. Registration Page
-Implementation of sign up page for the mobile.
+Implementation of sign up page for the mobile. There will be four fields on registration page: fullname, email, username, and password. 
 
 #### 3.4. Login Page
-Implementation of log in page for the mobile.
+Implementation of log in page for the mobile. There will be two field on login page: username and password. Additionally, there will be remember me checkbox if the user wants to be logged in after closing the application.
 
 #### 3.5. Home Page
-Implementation of home page for the mobile.
+Implementation of home page for the mobile. It will connect all the pages including login, signup, search, profile, and more. There will be a bar that helps navigating between various pages.
 
 #### 3.6. Navigation Between Pages
-Implementation of the feature that provides navigation between the implemented pages(signup, login and home).
+Implementation of the feature that provides navigation between the implemented pages(signup, login and home). 
 
 #### 3.7. Storage Access to Mobile Devices
-Implementation of the feature that provides access to a mobile devices' storage so that required data can be accessed.
+Implementation of the feature that provides access to a mobile devices' storage so that required data can be accessed. Being able to use the storage will be especially required for keeping users logged in by storing their tokens.
 
 #### 3.8. Communication with API
-Implementation of communication with API.
+Implementation of communication with API. Communication with backend team will be crucial for this part. Token check for making sure if the user is a valid user will be implemented in this part.
 
 #### 3.9. Initial Deployment 
-Deployment of the application with the features that have been done to this point.
+Deployment of the application with the features that have been done to this point. For the demo, the deployed app we are going to show will be this.
 
 #### 3.10. The Milestone
 Every task that has done to this point will be a part of the customer milestone 2.
 
 #### 3.11. New Post
-Implementation of creating a new post for mobile.
+Implementation of creating a new post for mobile. This functionality will be available for registered users. 
 
 #### 3.12. Edit Post
-Implementation of editing a post after creating it for mobile.
+Implementation of editing a post after creating it for mobile. As one expects, this functionality will be available for registered users.
 
 #### 3.13. Delete Post
-Implementation of deleting a post that has created for mobile.
+Implementation of deleting a post that has created for mobile. As one expects, this functionality will be available for registered users.
 
 #### 3.14. Search
-Implementation of searching operation for mobile.
+Implementation of searching operation for mobile. This functionality will be available for all the users. Search will provide the ability to retrieve information from WikiData and posts from the database. For example, it will  get information about Spider-man and posts about Spider-man, if the user searches Peter Parker.
 
 #### 3.15. Profile Page
-Implementation of user profile page for mobile.
+Implementation of user profile page for mobile. This functionality will be available for registered users. Non-registered users will be directed to login/signup page.
 
 ## **Milestone 2** 
 After completion of a specific part of the implementation, we have our deliverable as initially deployed application where we wanted to place another milestone.
