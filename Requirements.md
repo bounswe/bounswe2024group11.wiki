@@ -9,14 +9,14 @@
 * __Password:__ A string that is used by the user to authenticate the system.
 * __Account:__ An instance associated with the user when a user registers to the system.
 * __Post:__ An instance that has a title, a text, an image (optionally), a publication and an edit date, an author, a comment section, 
-like counter, a list of people that liked the post. 
+like counter, a list of people that liked the post. Each post is linked to a specific comics item for semantic searching purposes.
 * __Author:__ A registered user and the creator of a post.
 * __Profile:__ The page where a registered user's username, biography, profile picture, registration date, following list, and follower list are presented.
 * __Mute:__ When a registered user mutes another registered user, he will no longer see posts of the muted user.
 * __Block:__ When a registered user blocks another registered user, the blocked user will no longer see posts of the blocker.
 * __Feed:__ A list of posts presented to a user.
-* __Metadata Information:__ Information about a topic, a character, etc. that is available on Wikidata.
-* __Semantic Searching:__ A simple search key taken from user is used to query simple text searching of posts and to query Wikidata API as well. Values obtained from the property fields of the Wikidata structure are used to query for additional posts. Thus, semantic search is achieved. Example: If user types "spider man", first, posts that include this keyword are returned. Second, posts that include his name "Peter Parker" are also returned. Additionally, posts that include his spouse Mary Jane Watson are returned etc.
+* __Metadata Information:__ Information about a topic, a character, etc. that is obtained from Wikidata API.
+* __Semantic Searching:__ A search key taken from user is used to find items related to comics using wikidata API. They are sorted by their sitelinks. Then the posts that are related to the items are shown in the same sorted order. 
 
 ## 🧱 1. Functional Requirements
 
@@ -48,6 +48,8 @@ like counter, a list of people that liked the post.
   * 1.1.2.1.1 Registered users shall be able to create posts by providing a title and text.
   * 1.1.2.1.2 The post author should be able to provide an image for the post.
   * 1.1.2.1.3 Users shall be able to see the author of the post.
+  * 1.1.2.1.4 Users shall be able to link their posts to a comics item by providing a tag
+
 
 * 1.1.2.2 Like
   * 1.1.2.2.1 Users shall be able to see how many people have liked the post.
@@ -109,7 +111,7 @@ like counter, a list of people that liked the post.
   <summary>1.1.4 Searching and Browsing Requirements</summary>
 
   * 1.1.4.1 Users shall be able to search for posts by semantic searching.
-  * 1.1.4.2 Users shall be able to see metadata information about his search obtained from Wikidata API.
+  * 1.1.4.2 Users shall be able to see metadata information that the post is related to.
   * 1.1.4.3 Users should be able to sort the results by most liked or most recent.
   * 1.1.4.4 Users should be able to filter the results according to authors and publication date.
 
@@ -117,9 +119,15 @@ like counter, a list of people that liked the post.
 
    
 ### 1.2 System Requirements
+<details>
+  <summary>1.2.1 Semantic Search</summary>
+
+  * 1.2.1.1 The system shall be able to query wikidata API search with specific keywords.
+
+</details>
 
 <details>
-  <summary>1.2.2 Feed Requirements</summary>
+  <summary>1.2.2 Feed</summary>
 
   * 1.2.2.1 The system should provide a feed for users.
     * 1.2.2.1.1 The system should show recently published posts to guest users.
@@ -129,7 +137,7 @@ like counter, a list of people that liked the post.
 
 
 <details>
-  <summary>1.2.3 Authentication Requirements</summary>
+  <summary>1.2.3 Authentication</summary>
 
   * 1.2.3.1 The system shall only allow a username and an email address that is not used before upon registration.
   * 1.2.3.2 The system shall remove the user's information when a user deletes his account. 
