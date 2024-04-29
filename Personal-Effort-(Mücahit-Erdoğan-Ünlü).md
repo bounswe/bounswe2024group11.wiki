@@ -69,4 +69,7 @@
 | Updated API endpoints so that they return proper status codes | API | 1 hour | 1 hour |
 | Updated [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) according to the feedback. [Old version](https://github.com/bounswe/bounswe2024group11/wiki/Requirements-Milestone-1-Version) | Requirements | 1 hour | 1 hour |
 | Researched and documented how to write Swagger UI for Django REST | Research | 2 hour | 2 hour |
-| Implement Swagger UI for login and register API endpoints | API | 2 hour | 2 hour |
+| Implement Swagger UI for login and register API endpoints | API, Documentation | 2 hour | 2 hour |
+| Implement search endpoint which utilizes wikidata API with Ceyda | API | 5 hour | 5 hour |
+| Document the search endpoint on swagger UI | API, Documentation | 20 min | 20 min
+| Update requirements to explain semantic search and wikidata API clearly with Ceyda | Requirements | 2 hour | 2 hour 
