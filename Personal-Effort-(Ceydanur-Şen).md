@@ -42,5 +42,48 @@
 | Updated the [RAM](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix) according to reflected my personal efforts | Documentation | 5 minutes | 5 minutes |
 | Updated [My Efforts Page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Ceydanur-%C5%9Een)) to include links and more specification according to the provided documentation specification  | Repo | 20 minutes | 30 minutes |
 
+## Week 6: 19-25 March
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Revised the [project plan](https://github.com/bounswe/bounswe2024group11/blob/main/Zenith_Project_Plan.pod) with my colleagues [Muhammed Emin Arayıcı](https://github.com/bounswe/bounswe2024group11/wiki/Muhammed-Emin-Aray%C4%B1c%C4%B1) and [Muhammet Emin Çiftçi](https://github.com/meminciftci) based on the latest feedback, incorporating suggestions and adjusting tasks, timelines, and milestones accordingly to stay on track.| Planning| 3 hour | 4 hour |
+|Attended [meeting #8](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%238)| Meeting | 1 hour | 50 min|
+|Researched and learned how to create a use case diagrams using [link](https://www.geeksforgeeks.org/use-case-diagram/)| Research | 1 hour | 1.5 hours|
+
+
+## Week 8: 2-8 April
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Attended [weekly sync #10](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2310) | Meeting| 1 hour | 1 hour |
+
+## Week 9: 9-15 April
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Attended [weekly sync #11](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2311) | Meeting| 1 hour | 1 hour |
+
+
+
+## Week 10: 16-22 April
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Watched the video tutorial about Django Rest [link](https://www.youtube.com/watch?v=cJveiktaOSQ) | Research| 15 min | 15 min |
+| Implemented the tutorial [Django Rest](https://www.youtube.com/watch?v=cJveiktaOSQ) on my local | Research| 1 hour | 1 hours |
+| Reviewed class diagram with Mücahit Erdoğan Ünlü and Emre Kılıç. [meeting notes in the comments](https://github.com/bounswe/bounswe2024group11/issues/193#issuecomment-2070851636)  | Design| 30 min | 30 min |
+| Constructed Relational Database Tables with Mücahit. It can be seen [here](https://github.com/bounswe/bounswe2024group11/wiki/Relational-Diagram)| Design| 1 hour | 1 hour |
+| Cloned the repository to local. | Repo | 10 min | 15 min |
+| Researched and learned how to write enpoints for API | Research | 1 hour | 1.5 hours |
+| Implemented CRUD endpoints (GET,POST,PUT,DELETE) with Muhammed Emin Arayıcı| Requirements | 2.5 hours | 3 hours |
+| Attended [backend meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%231), [backend meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%232), [weekly sync #12](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2312) and [weekly sync #13](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2313) | Meeting | 200 minutes | 3 hours |
+
+## Week 11: 23-29 April
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Researched and learned how to write an endpoint for search | Research| 1 hour | 1.5 hours |
+| Researched how to write SPARQL queries for our wikidata search feature using [wikidata SPARQL tutorial](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial) and implemented some basic queries to get familiar with it | Research| 2 hour | 2.5 hours |
+| Created search mechanisms by using SPARQL for comics and comics characters | Implementation (BE)| 3 hours | 4.5 hours |
+| Changed search mechansim to implemet a query for 'birth of place' functionality and tested with [Mücahit Erdoğan Ünlü](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC)| Implementation (BE) | 3 hours | 5 hours |
+| Added authorization, error checks and https status codes for the previous CRUD endpoints | Implementation (BE) | 3 hours | 3 hours |
+| Updated requirements according to the new search mechansim with [Mücahit Erdoğan Ünlü](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC)| Requirements | 30 minutes | 30 minutes |
+| Attended [backend meeting #5](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%235) and [weekly sync #14](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2314) | Meeting | 120 minutes | 100 minutes |
+
 
 
