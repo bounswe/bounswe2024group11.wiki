@@ -73,3 +73,4 @@
 | Implement search endpoint which utilizes wikidata API with Ceyda | API | 5 hour | 5 hour |
 | Document the search endpoint on swagger UI | API, Documentation | 20 min | 20 min
 | Update requirements to explain semantic search and wikidata API clearly with Ceyda | Requirements | 2 hour | 2 hour 
+| Review and update readme of web with Ümit | Documentation | 30 min | 30 min
