@@ -56,7 +56,19 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | Class Diagram | 🟩 | 🟩 | 🟥 | 🟨 | 🟩 | 🟨 | 🟨 | 🟩 | 🟩 | 🟨 | 
 | Sequence Diagram | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | UI/Ux | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Frontend | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Frontend(Web and Mobile) | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Bootstrap Web Application | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Create example routes | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Fix Tailwind Utility Classes | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Implement React Router Typesafe | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Determine Subroutes and Query Parameters | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Clean up package manager artifacts | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Implement a Register Page | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Implement a Login Page | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Create Style Tokens | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Create development branch for web | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Send Request to Backend from Frontend | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Create Initial Homepage | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
 | Backend | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | 🟨 | 
 | Login Register API endpoint | ⬜ |  ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | 
 | Initial Wikidata API | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟨 | 
