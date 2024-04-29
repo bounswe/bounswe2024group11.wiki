@@ -47,7 +47,7 @@
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Revised the [project plan](https://github.com/bounswe/bounswe2024group11/blob/main/Zenith_Project_Plan.pod) with my colleagues [Muhammed Emin Arayıcı](https://github.com/bounswe/bounswe2024group11/wiki/Muhammed-Emin-Aray%C4%B1c%C4%B1) and [Muhammet Emin Çiftçi](https://github.com/meminciftci) based on the latest feedback, incorporating suggestions and adjusting tasks, timelines, and milestones accordingly to stay on track.| Planning| 3 hour | 4 hour |
 |Attended [meeting #8](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%238)| Meeting | 1 hour | 50 min|
-|Researched and learned how to create a use case diagrams using [link](https://www.geeksforgeeks.org/use-case-diagram/)| Research | 1 hour | 1.5 hours|
+|Researched and learned how to create a use case diagram using [link](https://www.geeksforgeeks.org/use-case-diagram/)| Research | 1 hour | 1.5 hours|
 
 
 ## Week 8: 2-8 April
