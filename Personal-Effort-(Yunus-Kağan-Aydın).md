@@ -52,8 +52,8 @@
 | :-------- | :-----:  | -----: |
 | Researched class diagrams | Research | 1 hour |
 | Attended diagrams meeting | Meeting | 30 minutes |
-| Took notes of the diagrams meeting | Repo | 20 minutes |
-| Updated Personal Efforts Page | Repo | 25 minutes |
+| Took notes of the [diagrams meeting](https://github.com/bounswe/bounswe2024group11/wiki/Diagrams-Meeting) | Repo | 20 minutes |
+| Updated [Personal Efforts Page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Yunus-Ka%C4%9Fan-Ayd%C4%B1n)) | Repo | 25 minutes |
 
 ## Week 10: April 16 - April 22
 
@@ -64,7 +64,7 @@
 | Cloned the repository to the local archive. | Repo | 15 minutes |
 | Documented [Weekly Sync #12](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2312) | Documentation | 20 minutes |
 | Documented [Backend Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%231) | Documentation | 20 minutes |
-| Researched Django to database connection, and documented it on wiki page. | Research - Repo | 1 hour |
+| Researched Django to database connection, and documented it on wiki [page](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Connect-Django-to-MySQL). | Research - Repo | 1 hour |
 | Documented [Backend Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%232) | Documentation | 20 minutes |
 | Connected backend to hosted database with Muhammed Emin Arayıcı. | Implementation (BE) | 1 hour |
 | Documented [Backend Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%233) | Documentation | 25 minutes |
@@ -83,7 +83,10 @@
 | Reviewed [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) | Repo | 20 minutes |
 | Documented [Weekly Sync #14](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2314) | Documentation | 20 minutes |
 | Documented [Backend Meeting #5](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%235) | Documentation | 25 minutes |
-| [Modified Response Codes](https://github.com/bounswe/bounswe2024group11/issues/277) with proper ones | Implementation (BE) | 2 hours |
+| [Modified Response Codes](https://github.com/bounswe/bounswe2024group11/issues/277) by proper ones with Mücahit Erdoğan Ünlü | Implementation (BE) | 2 hours |
+| Modified Unit Tests for Response Codes with Mücahit Erdoğan Ünlü | Implementation (BE) | 30 minutes |
+| Took lecture notes and documented it on its [discussion page](https://github.com/bounswe/bounswe2024group11/discussions/76#discussioncomment-9273074)|Documentation |1.5 hour|
+Updated Sidebar with Proper Research Pages [[link](https://github.com/bounswe/bounswe2024group11/issues/336)]|Repo|10 minutes|
 
 
 
