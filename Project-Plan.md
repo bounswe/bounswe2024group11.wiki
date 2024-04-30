@@ -11,7 +11,8 @@
 
 ## Gantt Chart
 
-![gannt_final](https://github.com/bounswe/bounswe2024group11/assets/115792721/7608cb6a-fd05-454e-b8cc-5904eeb9e2d6)
+![planningGannt](https://github.com/bounswe/bounswe2024group11/assets/115792721/583617c8-4670-4b75-8d3e-fa0e9d853323)
+
 
 - Here general tasks and their corresponding sub-tasks are shown through the expected timeline of the project. It is important to note that there will be more detailed sub-tasks as the project is developed. There will be parts to be added and parts to be changed while implementing the app.
 - In order to catch expected deadlines required by CmpE352 course schedules, non-sequential tasks shall be executed in parallel and those tasks are displayed in Gantt Chart.
@@ -19,7 +20,7 @@
 
 ## Network Chart
 
-![network_final](https://github.com/bounswe/bounswe2024group11/assets/115792721/1fa81259-48f1-45b9-84c1-b18bffaac948)
+![planningNetwork](https://github.com/bounswe/bounswe2024group11/assets/115792721/1c9dc739-eaf2-42e0-b84d-22a2f9a5b64d)
 
 - In Network Chart, dependencies among the general are displayed. 
 - There are two review tasks associated with Requirement Specification task and Software Design task. Since reviews can be executed parallel with succeeding tasks, they don't create any sequential dependencies after completion dates.
