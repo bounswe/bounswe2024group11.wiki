@@ -79,9 +79,10 @@
 
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :-----:  | -----: | -----: |
+| Reviewed the search result rendering done by [Emre](https://github.com/bounswe/bounswe2024group11/wiki/Emre-K%C4%B1l%C4%B1%C3%A7).| Mobile | 30 min | 45 min |
 | Reviewed the login page added by [Arda](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural)| Mobile | 15 min | 30 min |
-| Added signup page for mobile.| Mobile | 90 min | 60 min | 
-| Connect Signup to other components.| Mobile | 30 min | 60 min | 
+| Added signup page which will be used for registration by users for mobile.| Mobile | 90 min | 60 min | 
+| Connect signup to other components.| Mobile | 30 min | 60 min | 
 | Added functionalities to the buttons on sign up page for mobile.| Mobile| 60 min | 60 min | 
 | Added local storage functions and fetch methods with [Emre](https://github.com/bounswe/bounswe2024group11/wiki/Emre-K%C4%B1l%C4%B1%C3%A7) and [Arda](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural).| Mobile| 120 min | 100 min | 
 | Updated project plan. It can be seen in [here](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)| Mobile| 60 min | 60 min | 
