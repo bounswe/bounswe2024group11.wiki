@@ -42,8 +42,15 @@
 | Task                                                      | Type      | Time Taken | Estimated Time |
 |-----------------------------------------------------------|-----------|------------|----------------|
 | Learned Class Diagrams at [link](https://www.uml-diagrams.org/class-diagrams-overview.html) | Repo | 1.5 hour | 1 hour |
+| Created the first version of [class diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Class-Diagrams) with Hasan and Emre | Design | 2.5 hour | 2.5 hour
 
-## Week 8: 16-22 April
+## Week 6: 
+| Task                                                      |
+|-----------------------------------------------------------|
+| I did not do much during the exam week other than preparing for the exam. And during Bayram |
+
+
+## Week 7: 16-22 April
 | Task                                                      | Type      | Time Taken | Estimated Time |
 |-----------------------------------------------------------|-----------|------------|----------------|
 | Drew Sequence Diagram for create post use case w/Arda Vural [here](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams#create-post) | Design | 1 hour | 1 hour |
@@ -56,7 +63,7 @@
 | Constructed Relational Database Tables with Ceyda. It can be seen [here](https://github.com/bounswe/bounswe2024group11/wiki/Relational-Diagram) | Design | 1 hour | 1 hour |
 
 
-## Week 9: 23-29 April
+## Week 8: 23-29 April
 | Task                                                      | Type      | Time Taken | Estimated Time |
 |-----------------------------------------------------------|-----------|------------|----------------|
 | Wrote API tests for CRUD endpoints with Muhammed Emin Arayıcı | Test | 4 hour| 4 hour|
@@ -70,7 +77,8 @@
 | Updated [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) according to the feedback. [Old version](https://github.com/bounswe/bounswe2024group11/wiki/Requirements-Milestone-1-Version) | Requirements | 1 hour | 1 hour |
 | Researched and documented how to write Swagger UI for Django REST | Research | 2 hour | 2 hour |
 | Implement Swagger UI for login and register API endpoints | API, Documentation | 2 hour | 2 hour |
-| Implement search endpoint which utilizes wikidata API with Ceyda | API | 5 hour | 5 hour |
 | Document the search endpoint on swagger UI | API, Documentation | 20 min | 20 min
-| Update requirements to explain semantic search and wikidata API clearly with Ceyda | Requirements | 2 hour | 2 hour 
+| Discuss new Wikidata API functionality about semantic search and Update requirements to explain semantic search and wikidata API clearly with Ceyda | Requirements | 2 hour | 2 hour 
+| Implement search endpoint which utilizes semantic wikidata API with Ceyda | API | 5 hour | 5 hour |
 | Review and update readme of web with Ümit | Documentation | 30 min | 30 min
+| Do final refinements on diagrams and requirement | Requirements, Design | 1 hour | 1 hour
