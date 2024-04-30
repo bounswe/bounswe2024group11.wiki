@@ -69,6 +69,8 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | Create development branch for web | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
 | Send Request to Backend from Frontend | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
 | Create Initial Homepage | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Display Semantic Search results on the web page | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Implement custom keyboard focus styling | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
 | Backend | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | 🟨 | 
 | Login Register API endpoint | ⬜ |  ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | 
 | Wikidata search API endpoint | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
