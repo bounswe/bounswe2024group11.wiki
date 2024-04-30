@@ -50,8 +50,60 @@
 ## Week 6: March 19 - March 25
 | Task                                                      | Type      | Estimated Time | Time Taken |
 |-----------------------------------------------------------|-----------|----------------|------------|
-| Attended the [group meeting] for weekly sync. (https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%238)| Meeting | 1 hour | 50 minutes | 
+| Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%238) for weekly sync.| Meeting | 1 hour | 50 minutes | 
 | Attended the [diagrams meeting](https://github.com/bounswe/bounswe2024group11/wiki/Diagrams-Meeting ) for further clarification | Meeting | 30 minutes | 30 minutes |
-| Researched and learned how to create a use case diagram using ChatGPT and [tutorials](https://www.youtube.com/watch?v=4emxjxonNRI)| Research | 2 hour | 1.5 hours |
-| Researched and learned how to create a use case diagram using ChatGPT and [tutorials](https://www.youtube.com/watch?v=4emxjxonNRI)| Research | 2 hour | 1.5 hours |
+| Researched and learned how to create a use-case and class diagram using ChatGPT and [tutorials](https://www.youtube.com/@lucid_software)| Research | 2 hours | 1.5 hours |
+| Researched and learned how to create a class diagram through [tutorials](https://www.youtube.com/@lucid_software)| Research | 1 hour | 1 hour |
+
+
+## Week 8: March  2 - April 8
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Attended sequence-diagram meeting for clarification and planning. | Meeting| 1 hour | 1 hour |
+| Researched and learned how to create a sequence diagram using through [tutorials](https://www.youtube.com/watch?v=pCK6prSq8aw)| Research | 1 hour | 1 hour |
+| Rewieved use-case diagram and gave feedback. | Meeting| 30mins| 15 mins |
+
+## Week 9: April 9- April 15
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Attended [weekly sync #11](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2311) | Meeting| 1 hour | 1 hour |
+| Created sequence diagram for following user with Yunus Kağan Aydın and Muhammet Emin Çiftçi.  | Design | 2 hours | 1 hour |
+| Created sequence diagram for create post with Mücahit Erdoğan Ünlü.  | Design | 2 hours | 1 hour |
+
+
+
+## Week 10: April 16 - April 22
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Watched the video tutorial about React Native [link](https://www.youtube.com/watch?v=Mhy5_DpSDhM&ab_channel=ZeroToMastery) | Research| 15 min | 15 min |
+| Learnt, installed and started React Native project.| Research | 1 hour | 1 hour |
+| Cloned the repository to local. | Repo | 10 min | 15 min |
+| Researched and learned how to write enpoints for API | Research | 1 hour | 1.5 hours |
+| Researched and Found a Suitable UI [Library](https://reactnativepaper.com/)| Research | 2.5 hours | 3 hours |
+| Attended meeting [weekly sync #13 ](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2313) | Meeting | 45 minutes | 1 hour |
+| Attended front-end ad front-end mobile meeting. | Meeting | 1 hour | 1 hour |
+
+## Week 11: April 23 - April 29
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Attended [front-end mobile meeting.](https://github.com/bounswe/bounswe2024group11/wiki/Frontend-Mobile-Meeting-%231). | Meeting | 1 hour | 1 hour |
+| Contributed implementing home page in mobile App with Emre Kılıç | Implementation | 2 hours | 3 hours |
+| Implemented Log-in page in mobile App. | Implementation | 3 hours | 5 hours |
+| Learnt the local storage usage in React Native | Research| 30 mins | 20 mins |
+| Implemented local storage functions in mobile App. | Implementation | 4 hours | 2 hours |
+| Implemented fetch functions with Emre Kılıç and Muhammet Emin Çiftçi in mobile App. | Implementation | 3 hours | 2 hours |
+| Implemented "Remember me" feature in mobile App. | Implementation | 3 hours | 2 hours |
+| Reviewed implementation of the navigation between home and login screens in mobile App. | Review | 1 hour | 1 hour |
+| Implemented theme provider mobile App. | Implementation | 2 hours | 30 mins |
+| Reviewed connection of signup to other components in mobile App which is implemented by Muhammet Emin Çiftçi. | Review | 30 mins| 45 mins |
+| Updated my personal efforts-. | Repo | 45 mins | 45 mins|
+
+
+
+
+
+
+
+
+
 
