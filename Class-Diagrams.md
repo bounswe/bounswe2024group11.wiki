@@ -16,8 +16,6 @@ classDiagram
         +unlikePost(post_id: int, username: String) int
         +bookmarkPost(post_id: int, username: String) int
         +unbookmarkPost(post_id: int, username: String) int
-        +addComment(comment: String,post_id: int, username: String) int
-        +removeComment(comment: String, post_id: int, username: String) int
 
     }
 
@@ -81,7 +79,6 @@ classDiagram
         -publication_date: Date
         -edit_date: Date
         -author: RegisteredUser
-        -comments: List~String~
         
         +getText() String
         +getPublicationDate() Date
@@ -95,7 +92,6 @@ classDiagram
         -title: String
         -image: Image
 
-        -comment_count: int
 
         -like_count: int
         -like_list: List~RegisteredUser~
@@ -104,11 +100,9 @@ classDiagram
         +getId() int
         +getTitle() String
         +getImage() Image
-        +getComments() List~String~
         +getLikeCount() int
         +getLikeList() List~RegisteredUser~
         +getBookmarkCount() int
-        +getCommentCount() int
         
         +setTitle(title: String) int
         +setImage(image: Image) int
