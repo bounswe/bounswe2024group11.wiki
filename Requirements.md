@@ -8,7 +8,7 @@
 * __Username:__ A unique string that identifies the registered user.
 * __Password:__ A string that is used by the user to authenticate the system.
 * __Account:__ An instance associated with the user when a user registers to the system.
-* __Post:__ An instance that has a title, a text, an image (optionally), a publication and an edit date, an author, a comment section, 
+* __Post:__ An instance that has a title, a text, an image (optionally), a publication and an edit date, an author,
 like counter, a list of people that liked the post. Each post is linked to a specific comics item for semantic searching purposes.
 * __Author:__ A registered user and the creator of a post.
 * __Profile:__ The page where a registered user's username, biography, profile picture, registration date, following list, and follower list are presented.
@@ -57,11 +57,7 @@ like counter, a list of people that liked the post. Each post is linked to a spe
   * 1.1.2.2.3 Registered users shall be able to like a post.
   * 1.1.2.2.4 Registered users shall be able to unlike a post.
 
-* 1.1.2.3 Comment
-  * 1.1.2.3.1 Users should be able to see the comments on the post.
-  * 1.1.2.3.2 Users should be able to see how many comments are there on the post.
-  * 1.1.2.3.3 Registered users should be able to reply to the comment.
-  * 1.1.2.3.4 Registered users should be able to comment on a post.
+
 
 * 1.1.2.4 Bookmark
   * 1.1.2.4.1 Users should be able to see how many people have bookmarked the post.
