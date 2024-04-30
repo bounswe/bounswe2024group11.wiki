@@ -67,3 +67,24 @@
 | Met up with Emre and discussed (review, revise) the class diagram | Design | 1 hour |
 | Attended the meeting with our TA, Kutay | Meeting | |
 
+## Week 8: 2 - 8 April
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2310)| Meeting | 1 hour | 1 hour | 
+
+## Week 9: 9 - 15 April
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2311)| Meeting | 1 hour | 1 hour | 
+
+
+## Week 10: 16 - 22 April
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+
+
+## Week 10: 23 - 29 April
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+
+
