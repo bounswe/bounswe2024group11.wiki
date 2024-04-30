@@ -86,3 +86,4 @@
 | Created the [Login Page](https://github.com/bounswe/bounswe2024group11/pull/234) and [Ümit Can Evleksiz](https://github.com/umitcan07) helped to do styling | Frontend | 1 hour | 90 minutes | 
 | Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2314)| Meeting | 1 hour | 50 minutes | 
 | Designed [Initial Homepage](https://github.com/bounswe/bounswe2024group11/issues/318) and [Ümit Can Evleksiz](https://github.com/umitcan07) helped to do styling | Frontend | 1 hour | 1 hour | 
+|[Implemented custom keyboard focus styling](https://github.com/bounswe/bounswe2024group11/issues/325) with [Ümit Can Evleksiz](https://github.com/umitcan07) | Frontend | 1 hour | 1 hour |
