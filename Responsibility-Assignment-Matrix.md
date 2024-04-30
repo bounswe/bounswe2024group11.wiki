@@ -54,7 +54,7 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | Milestone 1 |
 | Use Case Diagram | 🟨 | 🟨 | 🟩 | 🟩 | 🟨 | 🟩 | 🟩 | 🟥 | 🟨 | 🟩 | 
 | Class Diagram | 🟩 | 🟩 | 🟥 | 🟨 | 🟩 | 🟨 | 🟨 | 🟩 | 🟩 | 🟨 | 
-| Sequence Diagram | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Sequence Diagram | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 | 🟨 |
 | UI/Ux | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
 | Frontend(Web and Mobile) | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 
 | Bootstrap Web Application | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
@@ -71,8 +71,9 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | Create Initial Homepage | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
 | Backend | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ | 🟨 | 
 | Login Register API endpoint | ⬜ |  ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟨 | 🟨 | ⬜ | ⬜ | 
-| Initial Wikidata API | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟨 | 
-| Swagger UI for login and register | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
+| Wikidata search API endpoint | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | 
+| Swagger UI for login and register | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟨 | 🟩 | ⬜ | 🟨 | 
+| Write unit tests for login and register endpoints| ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | 
 | Dockerize and Deployment | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 
 | CI/CD Pipeline | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 
 | Create the Expo App | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
