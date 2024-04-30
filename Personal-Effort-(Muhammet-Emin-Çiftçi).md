@@ -54,14 +54,14 @@
 
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :-----:  | -----: | -----: |
-| Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2310)| Research | 60 min | 60 min | 
+| Attended the [weekly sync #10](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2310)| Research | 60 min | 60 min | 
 
 ## Week 9: April 9 - April 15
 
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :-----:  | -----: | -----: |
-| Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2311)| Meeting| 60 min | 60 min | 
-| Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2311)| Meeting| 60 min | 60 min | 
+| Made contribution to the design of [sequence diagram](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams) for following user.| Design | 60 min | 60 min | 
+| Attended the [weekly sync #11](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2311)| Meeting | 60 min | 60 min | 
 
 ## Week 10: April 16 - April 22
 
@@ -79,7 +79,6 @@
 
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :-----:  | -----: | -----: |
-| Added signup page for mobile.| Mobile | 90 min | 60 min |=====
 | Reviewed the login page added by [Arda](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural)| Mobile | 15 min | 30 min |
 | Added signup page for mobile.| Mobile | 90 min | 60 min | 
 | Connect Signup to other components.| Mobile | 30 min | 60 min | 
