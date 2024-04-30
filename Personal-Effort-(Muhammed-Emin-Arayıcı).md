@@ -37,6 +37,11 @@
 | Moderated the weekly team meeting, facilitating discussion and distributing tasks for the second milestone, enhancing team coordination and focus. | Meeting | 1 hour | 1 hour |
 | Updated the [GitHub roadmap](https://github.com/orgs/bounswe/projects/51/views/4) with [Hasan Kerem Şeker](https://github.com/hks1444) to align with the second milestone of the project plan, ensuring that all project activities are accurately reflected and up to date for team and stakeholder reference. | Planning | 1 hour | 30 min |
 
+## Week #7 March 26 - April 1
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :----- | :---- | :----- |
+| Researched the creation of use-case diagrams and developed diagrams to clearly represent system interactions. | Research & Design | 5 hours | 12 hours |
+
 
 ## Week #10 April 16 - April 22
 | Task | Type | Estimated Time | Time Taken |
