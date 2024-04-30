@@ -38,34 +38,29 @@
 | Updated the [GitHub roadmap](https://github.com/orgs/bounswe/projects/51/views/4) with [Hasan Kerem Şeker](https://github.com/hks1444) to align with the second milestone of the project plan, ensuring that all project activities are accurately reflected and up to date for team and stakeholder reference. | Planning | 1 hour | 30 min |
 
 
-## Week #7 March 26 - April 1
-## Week #8 April 2 - April 8
-## Week #9 April 9 - April 15
-
-
 ## Week #10 April 16 - April 22
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :----- | :---- | :----- |
-| Researched how to initialize a Django app, a React app, and a React Native app. | Research | 3 hours | 5 hours |
-| Initialized the backend, web, and mobile apps during a weekly meeting. | Implementation | 3 hours | 5 hours |
-| Adjusted appropriate `.gitignore` files for each app. | Implementation | 3 hours | 5 hours |
-| Advanced Git techniques to enhance version control practices. | Learning | X min | Y min |
-| Researched how to implement API endpoints, including detailed documentation of each endpoint. | Research | 3 hours | 5 hours |
-| Implemented API endpoints for the User model with Ceydanur Şen. All CRUD endpoints are ready. | Implementation | 4 hours | 3 hours |
-| Researched how to write API unit tests. | Research | X min | Y min |
-| Wrote API unit tests for the User model with Mücahit Erdoğan Ünlü, ensuring robust functionality. | Implementation | X min | Y min |
-| Researched cloud platforms to identify optimal deployment solutions. | Research | X min | Y min |
-| Explored methods for securely sharing secrets within the development team. | Research | X min | Y min |
+| Researched how to initialize a Django app, a React app, and a React Native app. | Research | 4 hours | 4 hours |
+| Initialized the backend, web, and mobile apps during a weekly meeting. | Implementation | 1 hour | 1.5 hours |
+| Adjusted appropriate `.gitignore` files for each app. | Implementation | 30 mins | 30 mins |
+| Advanced Git techniques to enhance version control practices. | Learning | 2 hours | 1 hour |
+| Researched how to implement API endpoints, including detailed documentation of each endpoint. | Research | 5 hours | 3 hours |
+| Implemented API endpoints for the User model with Ceydanur Şen. All CRUD endpoints are ready. | Implementation | 5 hours | 4 hours |
+| Researched how to write API unit tests. | Research | 5 hours | 4 hours |
+| Wrote API unit tests for the User model with Mücahit Erdoğan Ünlü, ensuring robust functionality. | Implementation | 4 hours | 4 hours |
+| Researched cloud platforms to identify optimal deployment solutions. | Research | 3 hours | 2 hours |
+| Explored methods for securely sharing secrets within the development team. | Research | 2 hours | 3 hours |
 
 ## Week #11 April 23 - April 29
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :----- | :---- | :----- |
-| Investigated various API authentication types to find a better suit for our application. Found, Instead of basic authentication, a token-based approach is more suitable for us. | Research | X min | Y min |
-| Researched how to dockerize backend applications. | Research | X min | Y min |
-| Dockerized the backend application, configuring Docker settings for optimal performance. | Implementation | X min | Y min |
-| Researched how to dockerize whole application including database. | Research | X min | Y min |
-| Dockerized database, backend, and frontend applications together with a docker-compose file and multiple Dockerfiles. | Implementation | X min | Y min |
-| Executed manual deployment of the application, optimizing deployment procedures. |Implementation | X min | Y min |
-| Researched and implemented CI/CD pipelines to streamline development and deployment processes. | Research & Implementation | X min | Y min |
-| Performed multiple manual deployments to the test environment, refining deployment accuracy. | Research & Implementation | X min | Y min |
-| Configured Bruno for project-specific needs. | Implementation | X min | Y min |
+| Investigated various API authentication types to find a better suit for our application. Found, Instead of basic authentication, a token-based approach is more suitable for us. | Research | 3 hours | 4 hours |
+| Researched how to dockerize backend applications. | Research | 4 hours | 5 hours |
+| Dockerized the backend application, configuring Docker settings for optimal performance. | Implementation | 4 hours | 2 hours |
+| Researched how to dockerize whole application including database. | Research | 5 hours | 6 hours |
+| Dockerized database, backend, and frontend applications together with a docker-compose file and multiple Dockerfiles. | Implementation | 4 hours | 2 hours |
+| Executed manual deployment of the application, optimizing deployment procedures. | Implementation | 3 hours | 2 hours |
+| Researched and implemented CI/CD pipelines to streamline development and deployment processes. | Research & Implementation | 3 hours | 4 hours |
+| As a service maintainer, performed multiple manual deployments to the test and prod environments, refining deployment accuracy. Also, maintained the databases. | Service Maintenance | 3 hours | 6 hours |
+| Configured Bruno for project-specific needs. | Implementation | 1 hour | 30 min |
