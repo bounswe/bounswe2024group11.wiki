@@ -9,18 +9,6 @@
 | Studied Git commit conventions and semantic versioning to ensure our project adheres to industry standards, improving our version control practices. | Research | 2 hours | 3.5 hours |
 | Reviewed a summary of [Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) provided by my custom GPT tool, [Video Transcript Summarizer](https://chat.openai.com/g/g-VLsgla0ce-video-transcript-summarizer), enhancing my understanding of Git concepts. | Research | 30 min | 30 min |
 
-## Week #2 February 20 - February 26
-
-| Task | Type | Estimated Time | Time Taken |
-| :-------- | :----- | :---- | :----- |
-| N/A | N/A | N/A | N/A |
-
-## Week #3 February 27 - March 4
-
-| Task | Type | Estimated Time | Time Taken |
-| :-------- | :----- | :---- | :----- |
-| N/A | N/A | N/A | N/A |
-
 ## Week #4 March 5 - March 11
 
 | Task | Type | Estimated Time | Time Taken |
@@ -48,3 +36,36 @@
 | Revised the [project plan](https://github.com/bounswe/bounswe2024group11/blob/main/Zenith_Project_Plan.pod) with my colleagues [Ceydanur Şen](https://github.com/ceydanursen) and [Muhammet Emin Çiftçi](https://github.com/meminciftci) based on the latest feedback, incorporating suggestions and adjusting tasks, timelines, and milestones accordingly to stay on track. | Planning | 3 hours | 4 hours |
 | Moderated the weekly team meeting, facilitating discussion and distributing tasks for the second milestone, enhancing team coordination and focus. | Meeting | 1 hour | 1 hour |
 | Updated the [GitHub roadmap](https://github.com/orgs/bounswe/projects/51/views/4) with [Hasan Kerem Şeker](https://github.com/hks1444) to align with the second milestone of the project plan, ensuring that all project activities are accurately reflected and up to date for team and stakeholder reference. | Planning | 1 hour | 30 min |
+
+
+## Week #7 March 26 - April 1
+## Week #8 April 2 - April 8
+## Week #9 April 9 - April 15
+
+
+## Week #10 April 16 - April 22
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :----- | :---- | :----- |
+| Researched how to initialize a Django app, a React app, and a React Native app. | Research | 3 hours | 5 hours |
+| Initialized the backend, web, and mobile apps during a weekly meeting. | Implementation | 3 hours | 5 hours |
+| Adjusted appropriate `.gitignore` files for each app. | Implementation | 3 hours | 5 hours |
+| Advanced Git techniques to enhance version control practices. | Learning | X min | Y min |
+| Researched how to implement API endpoints, including detailed documentation of each endpoint. | Research | 3 hours | 5 hours |
+| Implemented API endpoints for the User model with Ceydanur Şen. All CRUD endpoints are ready. | Implementation | 4 hours | 3 hours |
+| Researched how to write API unit tests. | Research | X min | Y min |
+| Wrote API unit tests for the User model with Mücahit Erdoğan Ünlü, ensuring robust functionality. | Implementation | X min | Y min |
+| Researched cloud platforms to identify optimal deployment solutions. | Research | X min | Y min |
+| Explored methods for securely sharing secrets within the development team. | Research | X min | Y min |
+
+## Week #11 April 23 - April 29
+| Task | Type | Estimated Time | Time Taken |
+| :-------- | :----- | :---- | :----- |
+| Investigated various API authentication types to find a better suit for our application. Found, Instead of basic authentication, a token-based approach is more suitable for us. | Research | X min | Y min |
+| Researched how to dockerize backend applications. | Research | X min | Y min |
+| Dockerized the backend application, configuring Docker settings for optimal performance. | Implementation | X min | Y min |
+| Researched how to dockerize whole application including database. | Research | X min | Y min |
+| Dockerized database, backend, and frontend applications together with a docker-compose file and multiple Dockerfiles. | Implementation | X min | Y min |
+| Executed manual deployment of the application, optimizing deployment procedures. |Implementation | X min | Y min |
+| Researched and implemented CI/CD pipelines to streamline development and deployment processes. | Research & Implementation | X min | Y min |
+| Performed multiple manual deployments to the test environment, refining deployment accuracy. | Research & Implementation | X min | Y min |
+| Configured Bruno for project-specific needs. | Implementation | X min | Y min |
