@@ -77,21 +77,21 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | Dockerize and Deployment | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 
 | CI/CD Pipeline | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 
 | Create the Expo App | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Implement the Main Screen in Mobile | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Implement the Search Screen in Mobile | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Implement the Profile Screen in Mobile | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Implement the Login Screen in Mobile | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Implement the Signup Screen in Mobile | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Navigation between the screens | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Make connection with the backend | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Implement the Main Screen in Mobile | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Implement the Search Screen in Mobile | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Implement the Profile Screen in Mobile | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Implement the Login Screen in Mobile | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Implement the Signup Screen in Mobile | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Navigation between the screens | 🟨 | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Make connection with the backend | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Login API calls in Mobile | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Signup API calls in Mobile | 🟨 | ⬜ | 🟨 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Add styling and enhance user experience | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Add remember me option | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Create the user context to store session data | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Create the theme context | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Implement the local storage usage | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Implement the local storage usage | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | 🟨| ⬜ | ⬜ | ⬜ | ⬜ | 
 | Build the mobile app into an apk file | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Create Search InfoBoxes | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
-| Search API calls in mobile | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Search API calls in mobile | 🟨| ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
 
