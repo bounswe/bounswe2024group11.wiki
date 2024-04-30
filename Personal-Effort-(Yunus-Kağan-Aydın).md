@@ -62,6 +62,7 @@
 | Modified [Meeting Notes Template](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-Notes-Template) as discussed [here](https://github.com/bounswe/bounswe2024group11/discussions/120) | Repo | 10 minutes |
 | Watched and implemented the tutorial on Django REST from this [link](https://www.youtube.com/watch?v=cJveiktaOSQ) | Research | 35 minutes |
 | Cloned the repository to the local archive. | Repo | 15 minutes |
+|Drew the sequence diagram of [follow user](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Yunus-Ka%C4%9Fan-Ayd%C4%B1n)) with Muhammet Emin Çiftçi.| Design |45 minutes|
 | Documented [Weekly Sync #12](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2312) | Documentation | 20 minutes |
 | Documented [Backend Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%231) | Documentation | 20 minutes |
 | Researched Django to database connection, and documented it on wiki [page](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Connect-Django-to-MySQL). | Research - Repo | 1 hour |
