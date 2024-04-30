@@ -63,24 +63,27 @@
 | Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2311)| Meeting| 60 min | 60 min | 
 | Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2311)| Meeting| 60 min | 60 min | 
 
-## Week 8: April 16 - April 22
+## Week 10: April 16 - April 22
 
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :-----:  | -----: | -----: |
+| Bootstrapped the mobile application with [Emre](https://github.com/bounswe/bounswe2024group11/wiki/Emre-K%C4%B1l%C4%B1%C3%A7) and [Arda](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural).| Mobile | 30 min | 60 mins | 
+| Learned how to develop a React Native application.| Mobile| 1 day | 2 days | 
+| Created the [milestone 2](https://github.com/bounswe/bounswe2024group11/milestone/2).| Documentation | 15 min | 15 min | 
 | Documented [weekly sync #11](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2311).| Documentation | 15 min | 15 min | 
 | Documented [frontend meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Frontend-Meeting-%231).| Documentation | 15 min | 15 min | 
 | Documented [frontend meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Frontend-Meeting-%232).| Documentation | 15 min | 15 min | 
 
 
-## Week 8: April 23 - April 29
+## Week 11: April 23 - April 29
 
 | Task | Type | Estimated Time | Time Taken |
 | :-------- | :-----:  | -----: | -----: |
-| Added signup page for mobile.| Mobile | 60 min | 60 min |
-| Reviewed the login page added by [Arda](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural)| Mobile | 60 min | 60 min |
-| Added signup page for mobile.| Mobile | 60 min | 60 min | 
-| Connect Signup to other components.| Mobile | 60 min | 60 min | 
+| Added signup page for mobile.| Mobile | 90 min | 60 min |=====
+| Reviewed the login page added by [Arda](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural)| Mobile | 15 min | 30 min |
+| Added signup page for mobile.| Mobile | 90 min | 60 min | 
+| Connect Signup to other components.| Mobile | 30 min | 60 min | 
 | Added functionalities to the buttons on sign up page for mobile.| Mobile| 60 min | 60 min | 
-| Added local storage functions and fetch methods with [Emre](https://github.com/bounswe/bounswe2024group11/wiki/Emre-K%C4%B1l%C4%B1%C3%A7) and [Arda](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural).| Mobile| 60 min | 60 min | 
+| Added local storage functions and fetch methods with [Emre](https://github.com/bounswe/bounswe2024group11/wiki/Emre-K%C4%B1l%C4%B1%C3%A7) and [Arda](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural).| Mobile| 120 min | 100 min | 
 | Updated project plan. It can be seen in [here](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)| Mobile| 60 min | 60 min | 
 | Documented [mobile meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Frontend-Mobile-Meeting-%231).| Documentation | 15 min | 15 min | 
