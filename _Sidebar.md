@@ -69,16 +69,39 @@
 
 ## 🔎 Research
 
-- [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Helpful-Resources)
+- [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
 
 - [Git Tutorial](https://github.com/bounswe/bounswe2024group11/wiki/Git-Tutorial)
+
+- [How to Connect Django to MySQL](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Connect-Django-to-MySQL)
+
+- [How to Initialize a Backend App Using Django REST Framework](https://github.com/bounswe/bounswe2024group11/wiki/How-to-initialize-a-backend-app-using-Django-REST-Framework)
+
+- [How to Prepare Your Local PC for the Backend Development](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Prepare-Your-Local-PC-for-the-Backend-Development)
+
+- [How to Store Image Fields](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Store-Image-Fields)
+
+- [Open API Specifications as in Swagger UI](https://github.com/bounswe/bounswe2024group11/wiki/Open-API-Specifications-as-in-Swagger-UI)
+
+- [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Helpful-Resources)
+
 - [Repo Research](https://github.com/bounswe/bounswe2024group11/wiki/Repository-Research)
-- [Well Designed Documented API](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's)
+
 - [Semantic Search](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search)
-- [Wikidata API](https://github.com/bounswe/bounswe2024group11/wiki/WikiData-API)
-- [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
+
 - [SPARQL Research](https://github.com/bounswe/bounswe2024group11/wiki/SPARQL)
+
+- [Tutorial on How to Write and Use Swagger API](https://github.com/bounswe/bounswe2024group11/wiki/Tutorial-on-How-to-Write-and-Use-Swagger-API)
+
+- [Tutorial to Write Tests For Django REST API endpoints](https://github.com/bounswe/bounswe2024group11/wiki/Tutorial-to-Write-Tests-For-Django-REST-API-endpoints)
+
 - [Use Case Diagrams Research](https://github.com/bounswe/bounswe2024group11/wiki/Use-Case-Diagrams-Research)
+
+- [Using Bruno to test API](https://github.com/bounswe/bounswe2024group11/wiki/Using-Bruno-to-test-API)
+
+- [Well Designed Documented API](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's)
+
+- [Wikidata API](https://github.com/bounswe/bounswe2024group11/wiki/WikiData-API)
 
 ## 🗂️ Templates
 
