@@ -59,15 +59,16 @@
 
 | Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
+| Researched sequence diagrams | Research | 2 hour |
 | Modified [Meeting Notes Template](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-Notes-Template) as discussed [here](https://github.com/bounswe/bounswe2024group11/discussions/120) | Repo | 10 minutes |
 | Watched and implemented the tutorial on Django REST from this [link](https://www.youtube.com/watch?v=cJveiktaOSQ) | Research | 35 minutes |
 | Cloned the repository to the local archive. | Repo | 15 minutes |
-|Drew the sequence diagram of [follow user](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Yunus-Ka%C4%9Fan-Ayd%C4%B1n)) with Muhammet Emin Çiftçi.| Design |45 minutes|
+|Drew the sequence diagram of [follow user](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Yunus-Ka%C4%9Fan-Ayd%C4%B1n)) with Muhammet Emin Çiftçi.| Design |1 hour|
 | Documented [Weekly Sync #12](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2312) | Documentation | 20 minutes |
 | Documented [Backend Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%231) | Documentation | 20 minutes |
 | Researched Django to database connection, and documented it on wiki [page](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Connect-Django-to-MySQL). | Research - Repo | 1 hour |
 | Documented [Backend Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%232) | Documentation | 20 minutes |
-| Connected backend to hosted database with Muhammed Emin Arayıcı. | Implementation (BE) | 1 hour |
+| Connected backend to hosted database with Muhammed Emin Arayıcı. | Implementation (BE) | 3 hour |
 | Documented [Backend Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%233) | Documentation | 25 minutes |
 | Documented [Weekly Sync #13](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2312) | Documentation | 20 minutes |
 
@@ -77,17 +78,17 @@
 | Task | Type | Time Taken |
 | :-------- | :-----:  | -----: |
 | Learned how to store image fields and documented it on wiki [page](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Store-Image-Fields).| Research - Repo | 1.5 hour |
-| Reviewed [Well Documented API Specifications](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's) | Repo | 30 minutes |
-| Researched Django user model | Research | 35 minutes |
-| Researched and documented [Open API specifications as in Swagger UI](https://github.com/bounswe/bounswe2024group11/wiki/Open-API-Specifications-as-in-Swagger-UI) | Research | 1 hour |
+| Reviewed [Well Documented API Specifications](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's) | Repo | 1 hour |
+| Researched Django user model | Research | 1.5 hour |
+| Researched and documented [Open API specifications as in Swagger UI](https://github.com/bounswe/bounswe2024group11/wiki/Open-API-Specifications-as-in-Swagger-UI) | Research | 2 hour |
 | Documented [Backend Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%234) | Documentation | 25 minutes |
-| Reviewed [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) | Repo | 20 minutes |
+| Reviewed [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements) | Repo | 1 hour |
 | Documented [Weekly Sync #14](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2314) | Documentation | 20 minutes |
 | Documented [Backend Meeting #5](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%235) | Documentation | 25 minutes |
-| [Modified Response Codes](https://github.com/bounswe/bounswe2024group11/issues/277) by proper ones with Mücahit Erdoğan Ünlü | Implementation (BE) | 2 hours |
-| Modified Unit Tests for Response Codes with Mücahit Erdoğan Ünlü | Implementation (BE) | 30 minutes |
+| [Modified Response Codes](https://github.com/bounswe/bounswe2024group11/issues/277) by proper ones with Mücahit Erdoğan Ünlü | Implementation (BE) | 4 hours |
+| Modified Unit Tests for Response Codes with Mücahit Erdoğan Ünlü | Implementation (BE) | 1.5 hour |
 | Took lecture notes and documented it on its [discussion page](https://github.com/bounswe/bounswe2024group11/discussions/76#discussioncomment-9273074)|Documentation |1.5 hour|
-Updated Sidebar with Proper Research Pages [[link](https://github.com/bounswe/bounswe2024group11/issues/336)]|Repo|10 minutes|
+Updated Sidebar with Proper Research Pages [[link](https://github.com/bounswe/bounswe2024group11/issues/336)]|Repo| 25 minutes|
 
 
 
