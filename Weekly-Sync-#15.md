@@ -58,6 +58,7 @@
 | 7  | Write links to meeting notes specifically pertaining to the practice application to milestone report.  | Yunus Kağan Aydın | May 3, 15:00 |
 | 8  | Write lessons learned from the evaluation of tools and processes used for team management to milestone report.  | TBD   | May 3, 15:00 |
 | 9  | Write challenges encountered and strategies you used to address them to milestone report.  | TBD   | May 3, 15:00 |
+| 10  | Document the Weekly Sync 15 notes  | Yunus Kağan Aydın   | May 1, 23:59 |
 
 
 
