@@ -12,7 +12,8 @@ Swagger provides a way to document APIs in a machine-readable format, typically 
 
 # Step-by-Step Guide on How To Implement
 1) `pip install drf_yasg`
-2) in `urls.py` add
+2) add `    'drf_yasg',` to `INSTALLED_APPS = [ ... ]` in settings.py
+3) in `urls.py` add
 ```
 schema_view = get_schema_view(
     openapi.Info(
@@ -29,7 +30,7 @@ schema_view = get_schema_view(
 
 and `path('swagger/', schema_view.with_ui('swagger', cache_timeout=0), name='schema-swagger-ui')` to `urlpatterns` list.
 
-3) * in `views.py` file
+4) * in `views.py` file
 `from drf_yasg.utils import swagger_auto_schema` and `from drf_yasg import openapi`
 and at the beginning of each API endpoint, add swagger_auto_schema:
 ```
