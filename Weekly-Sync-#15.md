@@ -49,25 +49,19 @@
 
 |    | Action     | Responsible | Deadline  |
 |----|------------|-------------|-----------|
-| 1  | Write the summary of the project and its current status to milestone report.  | TBD   | April 29, 23:59 |
-| 1  | Write the summary of the project and its current status to milestone report.  | TBD   | April 29, 23:59 |
-| 1  | Write the summary of the project and its current status to milestone report.  | TBD   | April 29, 23:59 |
-| 2  | Creating json file. | TBD   | April 29, 23:59 |
+| 1  | Write the summary of the project and its current status to milestone report.  | TBD   | May 3, 15:00 |
+| 2  | Write URL to the GitHub code repository and the specific release tag to milestone report.  | TBD   | May 3, 15:00 |
+| 3  | Write URL to the deployed application using Docker to milestone report.  | TBD   | May 3, 15:00 |
+| 4  | Write instructions for building and deploying the application using Docker to milestone report.  | TBD   | May 3, 15:00 |
+| 5  | Write internal links to the design diagrams(wiki pages) to milestone report.  | TBD   | May 3, 15:00 |
+| 6  | Write internal links to the updated project plan (including RAM) to milestone report.  | TBD   | May 3, 15:00 |
+| 7  | Write links to meeting notes specifically pertaining to the practice application to milestone report.  | TBD   | May 3, 15:00 |
+| 8  | Write lessons learned from the evaluation of tools and processes used for team management to milestone report.  | TBD   | May 3, 15:00 |
+| 9  | Write Challenges encountered and strategies you used to address them to milestone report.  | TBD   | May 3, 15:00 |
 
 
-1-Summary of the project and its current status
-2-URL to the GitHub code repository and the specific release tag
-3-URL to the deployed application using Docker
-4-Instructions for building and deploying the application using Docker
-5-Internal links to the design diagrams (class, use case, sequence ; internal means
-links to the wiki pages)
-6-Internal links to the updated project plan (including RAM)
-7-Links to meeting notes specifically pertaining to the practice application
-8-Lessons learned from the evaluation of tools and processes used for team
-management
-9-Challenges encountered and strategies you used to address them
+
 
 ##  📝 Additional Notes
 
 <!-- Provide any additional information if needed -->
-Our whole team will meet at CmpE Lounge tomorrow(April 27) morning.
