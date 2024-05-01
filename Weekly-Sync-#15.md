@@ -55,9 +55,9 @@
 | 4  | Write instructions for building and deploying the application using Docker to milestone report.  | TBD   | May 3, 15:00 |
 | 5  | Write internal links to the design diagrams(wiki pages) to milestone report.  | TBD   | May 3, 15:00 |
 | 6  | Write internal links to the updated project plan (including RAM) to milestone report.  | TBD   | May 3, 15:00 |
-| 7  | Write links to meeting notes specifically pertaining to the practice application to milestone report.  | TBD   | May 3, 15:00 |
+| 7  | Write links to meeting notes specifically pertaining to the practice application to milestone report.  | Yunus Kağan Aydın | May 3, 15:00 |
 | 8  | Write lessons learned from the evaluation of tools and processes used for team management to milestone report.  | TBD   | May 3, 15:00 |
-| 9  | Write Challenges encountered and strategies you used to address them to milestone report.  | TBD   | May 3, 15:00 |
+| 9  | Write challenges encountered and strategies you used to address them to milestone report.  | TBD   | May 3, 15:00 |
 
 
 
