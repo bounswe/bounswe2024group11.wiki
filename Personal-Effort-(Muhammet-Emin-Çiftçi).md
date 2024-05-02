@@ -86,4 +86,4 @@
 | Added functionalities to the buttons on sign up page for mobile.| Mobile| 60 min | 60 min | 
 | Added local storage functions and fetch methods with [Emre](https://github.com/bounswe/bounswe2024group11/wiki/Emre-K%C4%B1l%C4%B1%C3%A7) and [Arda](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural).| Mobile| 120 min | 100 min | 
 | Updated project plan. It can be seen in [here](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)| Mobile| 60 min | 60 min | 
-| Documented [mobile meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Frontend-Mobile-Meeting-%231).| Documentation | 15 min | 15 min | 
+| Documented [mobile meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Mobile-Meeting-%231).| Documentation | 15 min | 15 min | 
