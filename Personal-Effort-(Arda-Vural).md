@@ -78,10 +78,9 @@
 | Watched the video tutorial about React Native [link](https://www.youtube.com/watch?v=Mhy5_DpSDhM&ab_channel=ZeroToMastery) | Research| 15 min | 15 min |
 | Learnt, installed and started React Native project.| Research | 1 hour | 1 hour |
 | Cloned the repository to local. | Repo | 10 min | 15 min |
-| Researched and learned how to write enpoints for API | Research | 1 hour | 1.5 hours |
 | Researched and Found a Suitable UI [Library](https://reactnativepaper.com/)| Research | 2 hours | 1 hour |
 | Attended meeting [weekly sync #13 ](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2313) | Meeting | 45 minutes | 1 hour |
-| Attended front-end ad front-end mobile meeting. | Meeting | 1 hour | 1 hour |
+| Attended front-end and mobile meeting. | Meeting | 1 hour | 1 hour |
 
 ## Week 11: April 23 - April 29
 | Task                                                      | Type      | Estimated Time | Time Taken |
