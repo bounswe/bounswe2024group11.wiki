@@ -1,5 +1,8 @@
 # Customer Milestone 2
 
+<img width="1920" alt="Milestone #2" src="https://github.com/bounswe/bounswe2024group11/assets/68506701/fb679ebe-b745-4bba-bb8c-5facdfc31f90">
+
+
 <!-- To be changed -->
 
 This is the second milestone report for the `bounswe2024group11` team.
