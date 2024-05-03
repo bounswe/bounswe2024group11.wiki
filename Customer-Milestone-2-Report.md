@@ -372,27 +372,28 @@ Building the `.apk` version from the mobile app is very different from building 
 | Ümit Can Evleksiz |
 |:-----------------|
 | (DES) Created UI designs for web and mobile in [Figma](https://www.figma.com/file/BefZiYhQw14Bo1euCuhyBh/Mockups?type=design&node-id=0%3A1&mode=design&t=QSPVmRnJrJ4AbZs4-1). Collaborated with Hasan Kerem and Arayici for web designs and with Emre for mobile designs. |
-| (DES) Helped M. Arayici refine Use Case Diagrams. Spotted a few points to improve |
-| (DES) Reviewed Sequence Diagrams. Did not contribute as much as I should've :( |
-| (DES) Went over Class Diagrams with Emre and Hasan Kerem, suggested a few changes. |
+| (DES) Helped M. Arayici refine [Use Case Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Use-Case-Diagrams). Spotted a few points to improve |
+| (DES) Reviewed [Sequence Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams). Did not contribute as much as I should've :( |
+| (DES) Went over [Class Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Class-Diagrams) with Emre and Hasan Kerem, suggested a few changes. |
 | (DOCS) Wrote a [readme file](https://github.com/bounswe/bounswe2024group11/blob/main/backend/README.md) for backend & containerization with the help of Arayici |
 | (DOCS) Helped Mucahit write [readme file](https://github.com/bounswe/bounswe2024group11/blob/main/web/README.md) for frontend application |
+| Created a [WebP Document](https://github.com/bounswe/bounswe2024group11/discussions/240) |
 | (VC) Made semantic decisions on the version control such as PRs and branches. Discussed how to resolve a conflict, how to review and contribute to PRs etc. |
-| (FE) Led the frontend project, discussed several design decisions with Hasan Kerem. Decisions settled on include: Language (TS), Tooling (Vite), UI Library (Mantine), Styling Approach (Utility classes with TailwindCSS) |
-| (FE) Bootstrapped the frontend application. |
-| (FE) Configured PostCSS, Tailwind and MantineUI for them to work together. |
-| (FE) Wrote custom button and inlineLink component for the FE. |
-| (FE) Helped Hasan Kerem write a imageLink component. |
-| (FE) Added typesafe-react-router and configured it in the FE. |
-| (FE) Implemented Login and Register routes with Hasan Kerem |
-| (FE) Wrote actions and loaders from the routes Home, Login, and Register. Loaders are the functions to be invoked whenever a route is transitioned to and the actions are the functions to be invoked whenever a non-GET (POST, PUT, PATCH, etc) request is made into some endpoint. Loaders help fetching data on each route render, and actions help respond to user form submission (search, enter login credentials etc.) |
-| (FE) Discussed and determined the routes and query parameters to be used in the FE. |
-| (FE) Defined schemas for User, Login, Register, and Error |
-| (FE) Wrote an InfoBox component the display the data coming from WikiData. |
-| (MOB) Helped the mobile team on using React Contexts API and unified color palette. |
+| (FE) Led the frontend project, discussed several design decisions with Hasan Kerem. Decisions settled on include: Language (TS), Tooling (Vite), UI Library (Mantine), Styling Approach (Utility classes with TailwindCSS) [My all FE Issues](https://github.com/bounswe/bounswe2024group11/issues?q=label%3A%22app%3A+fe%22++assignee%3Aumitcan07) |
+| (FE) [Bootstrapped](https://github.com/bounswe/bounswe2024group11/issues/167) the frontend application. |
+| (FE) Configured PostCSS, Tailwind and MantineUI for them to work together. [An Issue](https://github.com/bounswe/bounswe2024group11/issues/238) |
+| (FE) Wrote custom button, inlineLink, checkbox [components](https://github.com/bounswe/bounswe2024group11/tree/main/web/src/components) for the FE. |
+| (FE) Helped Hasan Kerem write an [imageLink](https://github.com/bounswe/bounswe2024group11/blob/main/web/src/components/ImageLink.tsx) component. |
+| (FE) Added typesafe-react-router and configured it in the FE. [Issue](https://github.com/bounswe/bounswe2024group11/issues/214) |
+| (FE) Implemented Login and Register [routes](https://github.com/bounswe/bounswe2024group11/tree/main/web/src/routes) with Hasan Kerem |
+| (FE) Wrote [actions and loaders](https://github.com/bounswe/bounswe2024group11/tree/main/web/src/routes) from the routes Home, Login, and Register. Loaders are the functions to be invoked whenever a route is transitioned to and the actions are the functions to be invoked whenever a non-GET (POST, PUT, PATCH, etc) request is made into some endpoint. Loaders help fetching data on each route render, and actions help respond to user form submission (search, enter login credentials etc.) |
+| (FE) Discussed and determined the routes and query parameters to be used in the FE. [Issue Link](https://github.com/bounswe/bounswe2024group11/issues/215) |
+| (FE) Defined [schemas](https://github.com/bounswe/bounswe2024group11/tree/main/web/src/schema) for User, Login, Register, and Error |
+| (FE) Wrote an [InfoBox component](https://github.com/bounswe/bounswe2024group11/blob/main/web/src/components/InfoBox.tsx) the display the data coming from WikiData. |
+| (MOB) Helped the mobile team on using React [Contexts](https://github.com/bounswe/bounswe2024group11/tree/main/mobile/context) API and unified color palette. |
 | (MOB) Reviewed the general syntax of HTML, React Native and JS within a sandbox environment with Emre |
-| (BE) Introduced Bruno, an open-source Postman alternative that keeps the query and configuration data on the repository. Created a guide document about it. |
-| (BE) Introduced different response codes to the backend team and regularized our error responses 
+| (BE) Introduced [Bruno](https://github.com/bounswe/bounswe2024group11/issues/270), an open-source Postman alternative that keeps the query and configuration data on the repository. Created a guide [document](https://github.com/bounswe/bounswe2024group11/wiki/Using-Bruno-to-test-API) about it. |
+| (BE) Introduced different response codes to the backend team and regularized our error responses. This was sneaked into [this PR](https://github.com/bounswe/bounswe2024group11/pull/331) |
 
 
 > Challenges Faced: 
@@ -404,7 +405,6 @@ Building the `.apk` version from the mobile app is very different from building 
 > - I teamed up with Hasan Kerem in front-end, he was eager to learn new stuff. My responsibility also included the thought process behind my implementation to him. So we have written most of our code together. 
 > - The tasks on the diagrams were inherently a litte bit vague. I opened the document but was struggling to add value into them. It was not all clear as to what to add, how to refine it etc. Diagrams were definitely my greates weakness on this milestone. I re ad through a lot of forum posts especially on user diagrams but I still found it difficult to add value to our documents. |
 > - All the issues I was assigned can be found [here](https://github.com/bounswe/bounswe2024group11/issues?q=is%3Aissue+assignee%3Aumitcan07)
-
 
 <br />
 
