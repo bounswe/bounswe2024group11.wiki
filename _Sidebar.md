@@ -48,6 +48,7 @@
 ## 📍 Milestones
 
 - [Milestone 1 Report](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-1-Report)
+- [Milestone 2 Report](https://github.com/bounswe/bounswe2024group11/wiki/Customer-Milestone-2-Report)
 
 ## 📚 Resources
 
