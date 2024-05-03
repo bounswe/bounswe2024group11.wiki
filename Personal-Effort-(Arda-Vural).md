@@ -52,7 +52,7 @@
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%238) for weekly sync.| Meeting | 1 hour | 50 minutes | 
 | Attended the [diagrams meeting](https://github.com/bounswe/bounswe2024group11/wiki/Diagrams-Meeting ) for further clarification | Meeting | 30 minutes | 30 minutes |
-| Researched and learned how to create a use-case and class diagram using ChatGPT and [tutorials](https://www.youtube.com/@lucid_software)| Research | 2 hours | 1.5 hours |
+| Researched and learned how to create a use-case using [tutorials](https://www.youtube.com/@lucid_software)| Research | 2 hours | 1.5 hours |
 | Researched and learned how to create a class diagram through [tutorials](https://www.youtube.com/@lucid_software)| Research | 1 hour | 1 hour |
 
 
