@@ -134,8 +134,10 @@ You can view each student's personal efforts page [here](https://github.com/boun
 
 <br />
 
+
 | Muhammed Emin Arayıcı |
 |:-----------------|
+|![asd](https://github.com/bounswe/bounswe2024group11/assets/72305188/4adf845f-3d24-46ea-8872-1d8890d3c37e)|
 | Researched how to initialize a Django app, a React app, and a React Native app. Initialized the backend, web, and mobile apps during a weekly meeting. [issue1](https://github.com/bounswe/bounswe2024group11/issues/160) [issue2](https://github.com/bounswe/bounswe2024group11/issues/161) |
 | Adjusted appropriate `.gitignore` files for each app. | 
 | Learn advanced Git techniques to enhance version control practices, such as creaitng a branch. |
