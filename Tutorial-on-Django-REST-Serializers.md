@@ -64,7 +64,7 @@ class CreateUserSerializer(serializers.ModelSerializer):
 # [Serializer Relations](https://www.django-rest-framework.org/api-guide/relations/)
 Relational fields are used to represent model relationships. They can be applied to ForeignKey, ManyToManyField and OneToOneField relationships, as well as to reverse relationships, and custom relationships such as GenericForeignKey.
 
-````python
+```python
 class AlbumSerializer(serializers.ModelSerializer):
     tracks = serializers.PrimaryKeyRelatedField(many=True, read_only=True)
 
