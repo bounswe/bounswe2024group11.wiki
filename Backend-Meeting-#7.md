@@ -58,7 +58,7 @@
 ##  📝 Additional Notes
 
 <!-- Provide any additional information if needed -->
-Emre Kılıç joined us as aa precious guest from mobile team.
+Emre Kılıç joined us as a precious guest from mobile team.
 
 
 We'll have a sync in order to check our work at 17.00.
