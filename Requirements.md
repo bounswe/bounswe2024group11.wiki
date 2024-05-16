@@ -29,10 +29,10 @@ like counter, a list of people that liked the post. Each post is linked to a spe
 * 1.1.1.2 Registered users shall be able to log in to the system by providing username and password.
 
 * 1.1.1.3 Registered users shall be able to reset their passwords.
-  * 1.1.1.3.1 Registered users shall receive email when they reset their passwords.
+  * 1.1.1.3.1 Registered users should receive email when they reset their passwords.
 
 * 1.1.1.4 Registered users shall be able to delete their accounts.
-  * 1.1.1.4.1 Registered users shall receive email when they delete their accounts.
+  * 1.1.1.4.1 Registered users should receive email when they delete their accounts.
 * 1.1.1.5 Registered users shall be able to log out from the system.
 
 * 1.1.1.6 Registered users should have a profile page.
