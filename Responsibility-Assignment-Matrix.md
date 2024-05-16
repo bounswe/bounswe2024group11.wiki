@@ -96,4 +96,18 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | Build the mobile app into an apk file | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Create Search InfoBoxes | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
 | Search API calls in mobile | 🟨| ⬜ | 🟥 | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 
+| Milestone 2 |
+| Create Profile Page | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Create Post Component | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Create Post Feed | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Create Modal For Create Post | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Create Modal For Edit Post | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Connect Delete Post to Backend | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Connect Like Post to Backend | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Connect Bookmark Post to Backend | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Create Modal For User Followers/Following List | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Connect Following/Follower List Modals to Backend | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Update Backend Connection of Login, Register, and Search | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
+| Create Profile Action and Loader | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Make Dropdown Components Functional | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
 
