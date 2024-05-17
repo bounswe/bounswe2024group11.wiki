@@ -92,4 +92,20 @@ Updated Sidebar with Proper Research Pages [[link](https://github.com/bounswe/bo
 
 
 
+## Week 12/13: May 7 - May 17
+
+| Task | Type | Time Taken |
+| :-------- | :-----:  | -----: |
+|Researched how to store image fields for posts.[issue](https://github.com/bounswe/bounswe2024group11/issues/344)|Research|1 hour|
+| Documented [Weekly Sync #15](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2315) | Documentation | 20 minutes |
+| Documented [Weekly Sync #16](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2316) | Documentation | 20 minutes |
+| Documented [Backend Meeting #6](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%236) | Documentation | 20 minutes |
+| Documented [Backend Meeting #7](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%237) | Documentation | 20 minutes |
+| Change API structure for login and signup endpoint. [PR](https://github.com/bounswe/bounswe2024group11/pull/354) | Implementation | 2 hours |
+| Merged the new backend to the previous backend. [PR](https://github.com/bounswe/bounswe2024group11/pull/413)  | Implementation | 1.5 hour|
+| Merged the develop-backend into develop. [PR](https://github.com/bounswe/bounswe2024group11/pull/425)  | Implementation | 25 minutes|
+| Helped Emre Kılıç to connect the mobile to backend with Muhammed Emin Arayıcı. [PR](https://github.com/bounswe/bounswe2024group11/pull/431)  | Implementation | 25 minutes|
+
+
+
 
