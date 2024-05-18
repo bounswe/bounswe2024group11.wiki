@@ -110,4 +110,8 @@ There is a current discussion going on about RAM, [#122](https://github.com/boun
 | Update Backend Connection of Login, Register, and Search | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 
 | Create Profile Action and Loader | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
 | Make Dropdown Components Functional | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Implement WikiData Search Endpoint | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ | 🟥 | ⬜ | 🟨 | ⬜ | 
+| Create A Wiki Widget Component | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Create Empty State | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
+| Create Page Header | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | 
 
