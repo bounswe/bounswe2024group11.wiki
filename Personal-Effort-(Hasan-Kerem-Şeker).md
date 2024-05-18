@@ -93,3 +93,12 @@
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Replaced Dialog with Toast Notification component. [Issue](https://github.com/bounswe/bounswe2024group11/issues/339), [Pr](https://github.com/bounswe/bounswe2024group11/commit/a6e66b79ffd9fb7807761338285bac6d1d6bb97b)  |  | N/A | N/A |
 | Update project structure in readme [Issue](https://github.com/bounswe/bounswe2024group11/issues/342) |  | N/A | N/A |
+| Created the Initial Post Component.  [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
+|Created Initial Profile Page UI [Issue](https://github.com/bounswe/bounswe2024group11/issues/394), [Pr1](https://github.com/bounswe/bounswe2024group11/pull/369), [Pr2](https://github.com/bounswe/bounswe2024group11/pull/433) |  | N/A | N/A |
+|Created Initial Post Feed UI  [Issue](https://github.com/bounswe/bounswe2024group11/issues/395), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
+
+| Create Post Component [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
+| Create Post Component [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
+| Create Post Component [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
+| Create Post Component [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
+| Create Post Component [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
