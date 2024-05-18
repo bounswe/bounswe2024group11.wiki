@@ -48,6 +48,23 @@ sequenceDiagram
 
 ```
 
+## View Post
+
+```mermaid
+sequenceDiagram
+Registered User->>ContentController: getPost(post)
+ContentController->>+Database: retrieve post from database
+Database-->>ContentController: post
+alt success
+    ContentController->>Wikidata: getInfoBox(qid: String)
+    Wikidata-->>ContentController: success
+    ContentController-->>Registered User: success
+else failure
+    Database-->>-ContentController: failure
+    ContentController-->>Registered User: failure
+end
+```
+
 ## Bookmark Post
 
 ```mermaid
