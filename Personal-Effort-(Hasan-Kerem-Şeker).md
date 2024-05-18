@@ -87,3 +87,9 @@
 | Attended the [group meeting](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2314)| Meeting | 1 hour | 50 minutes | 
 | Designed [Initial Homepage](https://github.com/bounswe/bounswe2024group11/issues/318) and [Ümit Can Evleksiz](https://github.com/umitcan07) helped to do styling | Frontend | 1 hour | 1 hour | 
 |[Implemented custom keyboard focus styling](https://github.com/bounswe/bounswe2024group11/issues/325) with [Ümit Can Evleksiz](https://github.com/umitcan07) | Frontend | 1 hour | 1 hour |
+
+## Week 11-12-13
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Replaced Dialog with Toast Notification component. [Issue](https://github.com/bounswe/bounswe2024group11/issues/339), [Pr](https://github.com/bounswe/bounswe2024group11/commit/a6e66b79ffd9fb7807761338285bac6d1d6bb97b)  |  | N/A | N/A |
+| Update project structure in readme [Issue](https://github.com/bounswe/bounswe2024group11/issues/342) |  | N/A | N/A |
