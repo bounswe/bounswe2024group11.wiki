@@ -23,8 +23,6 @@ sequenceDiagram
 
     RegisteredUser -->> SearchEngine : selected WikiData_Entity
 
-    SearchEngine ->> SearchEngine : updateSearchHistory(WikiData_Entity)
-
     SearchEngine ->> WikiData : get_keywords(WikiData_Entity)
     Activate WikiData
 
@@ -40,7 +38,6 @@ sequenceDiagram
     ContentController -->> SearchEngine : return List<Post>
     Deactivate ContentController
 
-    SearchEngine ->> SearchEngine : weight(post_list, weights)
 
     SearchEngine ->> RegisteredUser : filter(post_list, filter)
     Deactivate SearchEngine
