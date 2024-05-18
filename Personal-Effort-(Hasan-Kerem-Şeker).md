@@ -91,14 +91,11 @@
 ## Week 11-12-13
 | Task                                                      | Type      | Estimated Time | Time Taken |
 |-----------------------------------------------------------|-----------|----------------|------------|
-| Replaced Dialog with Toast Notification component. [Issue](https://github.com/bounswe/bounswe2024group11/issues/339), [Pr](https://github.com/bounswe/bounswe2024group11/commit/a6e66b79ffd9fb7807761338285bac6d1d6bb97b)  |  | N/A | N/A |
-| Update project structure in readme [Issue](https://github.com/bounswe/bounswe2024group11/issues/342) |  | N/A | N/A |
-| Created the Initial Post Component.  [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
-|Created Initial Profile Page UI [Issue](https://github.com/bounswe/bounswe2024group11/issues/394), [Pr1](https://github.com/bounswe/bounswe2024group11/pull/369), [Pr2](https://github.com/bounswe/bounswe2024group11/pull/433) |  | N/A | N/A |
-|Created Initial Post Feed UI  [Issue](https://github.com/bounswe/bounswe2024group11/issues/395), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
+| Replaced Dialog with Toast Notification component. [Issue](https://github.com/bounswe/bounswe2024group11/issues/339), [Pr](https://github.com/bounswe/bounswe2024group11/commit/a6e66b79ffd9fb7807761338285bac6d1d6bb97b)  | Frontend | N/A | N/A |
+| Update project structure in readme. [Issue](https://github.com/bounswe/bounswe2024group11/issues/342) | Frontend | N/A | N/A |
+| Created the Initial Post Component. [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) | Frontend | N/A | N/A |
+|Created Initial Profile Page UI. [Issue](https://github.com/bounswe/bounswe2024group11/issues/394), [Pr1](https://github.com/bounswe/bounswe2024group11/pull/369), [Pr2](https://github.com/bounswe/bounswe2024group11/pull/433) | Frontend | N/A | N/A |
+|Created Initial Post Feed UI. [Issue](https://github.com/bounswe/bounswe2024group11/issues/395), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) | Frontend | N/A | N/A |
+| Created Modal UI For Create Post. [Issue](https://github.com/bounswe/bounswe2024group11/issues/396), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) | Frontend | N/A | N/A |
+| Implemented WikiData Search Endpoint with [Mücahit Erdoğan Ünlü](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC) and [Ümit Can Evleksiz](https://github.com/bounswe/bounswe2024group11/wiki/%C3%9Cmit-Can-Evleksiz). [Issue](https://github.com/bounswe/bounswe2024group11/issues/424), [Pr](https://github.com/bounswe/bounswe2024group11/pull/426) | Backend | N/A | N/A |
 
-| Create Post Component [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
-| Create Post Component [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
-| Create Post Component [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
-| Create Post Component [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
-| Create Post Component [Issue](https://github.com/bounswe/bounswe2024group11/issues/393), [Pr](https://github.com/bounswe/bounswe2024group11/pull/369) |  | N/A | N/A |
