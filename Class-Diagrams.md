@@ -119,13 +119,11 @@ classDiagram
         +getPostList() List~Post~
     }
     class SearchEngine{
-        -search_history: List~String~
         -contentcontroller: ContentController
         -wikidata_client : WikiData
         + updateSearchHistory(search: String) int
         + filter(post_list:List~Post~, filter: Filter) List~Post~
         + createFilter(author: String, from_date: Date, to_date: Date) Filter
-        + weight(post_list:List~Post~,weights: List~int~) List~Post~
     }
     class Filter {
         -author: String
@@ -145,7 +143,6 @@ classDiagram
 
     class InfoBox{
         -key_value_pairs: Hashmap~String, String~
-        -weights: List~int~
         
         +getKey_value_pairs() Hashmap~String, String~
         +setKey_value_pairs(pairs: Hashmap~String, String~) int
