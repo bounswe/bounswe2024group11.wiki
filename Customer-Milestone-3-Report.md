@@ -297,8 +297,488 @@ password : ozibaba
 
 <br />
 
-
 ### Muhammed Emin Arayıcı 
+
+---
+__Need to be Revised__
+#### 3 Important Issues
+
+- [Updating UML Diagrams](https://github.com/bounswe/bounswe2024group11/issues/284)
+- [Dockerization & Deployment of Web Application](https://github.com/bounswe/bounswe2024group11/issues/306)
+- Issue3](https://github.com/bounswe/bounswe2024group11/issues/458)
+
+#### 3 Important Pull Requests
+
+- [Merge Backend v2](https://github.com/bounswe/bounswe2024group11/pull/413): We have developed and tested an alternative backend after facing some seriuous issues on the previous one without deleting it. This PR brings the new backend to the old pipeline. This is probably the most important PR of theis project.
+- [Merge develop-backend into backend](https://github.com/bounswe/bounswe2024group11/pull/425)
+- [add authorization rules and unique constraints for like, bookmark and follow endpoints](https://github.com/bounswe/bounswe2024group11/pull/387)
+
+---
+__Need to be Revised__
+#### Wiki Documentations
+- I haven't prepared any wiki documentation for describing my contributions, however, I have prepared a [README file](https://github.com/bounswe/bounswe2024group11/blob/Group11-Practice-App-Release-v0.2/README.md) for root directory of our repository which describes the steps of the deployment of the application for building and running the application.
+
+---
+#### Description of API Functions Implemented
+
+I have contributed to the implementation of some ViewSets and some APIViews,  which play significant role on the functionality of the backend service. Here is the full list of the endpoints I've implemented/contributed to the implementation:
+
+1. PostViewSet
+2. LikeViewSet
+3. BookmarkViewSet
+4. FollowViewSet
+5. UserViewSet
+6. UserProfileView
+7. UserRegistrationView
+
+Viewsets are great for handling CRUD operations for models. These viewsets encapsulated the logic for querying and manipulating the data, providing a clean and organized structure for the backend code. This modular approach also facilitated easier maintenance and expansion of the API functionalities. This is why I chose to go with ViewSets for most of the endpoints.
+
+Also, I define routes for the ViewSets by using rest_framework's DefaultRouter object, which simplifies the URL definitions of a ViewSet and standardizes URL definitions across the ViewSets.
+
+Here is a basic example:
+
+If you define your ViewSet like the following example,
+
+```python
+from django.urls import path
+from rest_framework.routers import DefaultRouter
+
+router = DefaultRouter()
+router.register(r"posts", PostViewSet)
+# router.register(r"likes", LikeViewSet) # you can add other ViewSet routes similarly
+
+urlpatterns = [
+    path("", include(router.urls)),
+    ... # define your other routes
+]
+```
+
+Then, you can reach the following endpoints immediately,
+1. `/posts/` with `POST` method to create new Post objects
+2. `/posts/` with `GET` method to list all Post objects
+3. `/posts/<id>/` with `GET` method to retrieve a specific Post object
+4. `/posts/<id>/` with `PUT` or `PATCH` methods to fully or partially update a specific Post object, respectively
+5. `/posts/<id>/` with `DELETE` method to delete a specific Post object
+
+
+##### 1. Post ViewSet
+
+- This endpoint is used to create, list, retrieve, update, and delete the Posts.
+- Following steps demonstrate an example for each of them.
+
+###### 1.1. Create a Post
+
+A new post can be created by calling the following endpoint.
+
+```bash
+curl -X POST http://164.90.189.150/api/v2/posts/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+-d '{
+    "title": "Spiderman",
+    "content":"The revenge of the Spiderman will be great...",
+    "image_src": "https://unsplash.com/photos/a-close-up-of-a-spider-man-with-glowing-eyes-PXjQaGxi4JA",
+    "qid": "Q79037",
+    "qtitle": "Spider-Man"
+}'
+```
+
+Below, you can see the response of this API call.
+
+```bash
+{
+    "id": 22,
+    "author_profile": {
+        "id": 6,
+        "username": "memin41",
+        "email": "memin41@gmail.com",
+        "fullname": "Muhammet",
+        "picture": "https://i.ibb.co/kHBtv0g/zenith.png",
+        "biography": "Please update your biography."
+    },
+    "like_count": 0,
+    "bookmark_count": 0,
+    "liked_by": [],
+    "is_liked": false,
+    "is_bookmarked": false,
+    "is_following": false,
+    "title": "Spiderman",
+    "content": "The revenge of the Spiderman will be great...",
+    "image_src": "https://unsplash.com/photos/a-close-up-of-a-spider-man-with-glowing-eyes-PXjQaGxi4JA",
+    "qid": "Q79037",
+    "qtitle": "Spider-Man",
+    "created_at": "2024-05-19T07:27:28.301442Z",
+    "updated_at": "2024-05-19T07:27:28.301486Z",
+    "author": 6
+}
+```
+
+###### 1.2. Retrieve a Post
+
+You can retrieve the information about a post by calling the following endpoint with the ID of the post, which is `22` in our example. 
+
+> You can find the ID of your newly created post from the response of the previous create command. The `id` is the field you need to look at.
+
+```bash
+curl -X GET http://164.90.189.150/api/v2/posts/22/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+```
+
+Below, you can see the response of this API call.
+
+```bash
+{
+    "id": 22,
+    "author_profile": {
+        "id": 6,
+        "username": "memin41",
+        "email": "memin41@gmail.com",
+        "fullname": "Muhammet",
+        "picture": "https://i.ibb.co/kHBtv0g/zenith.png",
+        "biography": "Please update your biography."
+    },
+    "like_count": 0,
+    "bookmark_count": 0,
+    "liked_by": [],
+    "is_liked": false,
+    "is_bookmarked": false,
+    "is_following": false,
+    "title": "Spiderman",
+    "content": "The revenge of the Spiderman will be great...",
+    "image_src": "https://unsplash.com/photos/a-close-up-of-a-spider-man-with-glowing-eyes-PXjQaGxi4JA",
+    "qid": "Q79037",
+    "qtitle": "Spider-Man",
+    "created_at": "2024-05-19T07:27:28.301442Z",
+    "updated_at": "2024-05-19T07:27:28.301486Z",
+    "author": 6
+}
+```
+
+###### 1.3. List all Post
+
+You can get the all posts by calling the following endpoint. 
+
+> Please note that we've override the default `GET` function of the ViewSet, so this endpoint does not return all posts actually. Instead, it returns all the posts the current user creates and the posts from the people he follows. In other words, this endpoint returns the posts the user created and the feed he will see in the home page.
+
+```bash
+curl -X GET http://164.90.189.150/api/v2/posts/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+```
+
+Below, you can see the response of this API call. Since this user has some previous actions, it returns other posts as well. Please identify the post we just created at the end.
+
+```bash
+[
+    {
+        "id": 4,
+        "author_profile": {
+            "id": 6,
+            "username": "memin41",
+            "email": "memin41@gmail.com",
+            "fullname": "Muhammet",
+            "picture": "https://i.ibb.co/kHBtv0g/zenith.png",
+            "biography": "Please update your biography."
+        },
+        "like_count": 1,
+        "bookmark_count": 0,
+        "liked_by": [
+            "umit"
+        ],
+        "is_liked": false,
+        "is_bookmarked": false,
+        "is_following": false,
+        "title": "The Amazing Spider-Man: Birth of Venom",
+        "content": "Dive into the origin story of one of Spider-Man's most formidable foes, Venom. This collection includes the first appearance of the black suit that eventually becomes Venom, offering a thrilling journey through Spidey's battles with this iconic villain.",
+        "image_src": "https://www.marvel.com/comics/collection/2275/the_amazing_spider-man_birth_of_venom_trade_paperback",
+        "qid": "Q79037",
+        "qtitle": "Spider-Man",
+        "created_at": "2024-05-17T06:30:34.632861Z",
+        "updated_at": "2024-05-17T06:30:34.632910Z",
+        "author": 6
+    },
+    {
+        "id": 5,
+        "author_profile": {
+            "id": 6,
+            "username": "memin41",
+            "email": "memin41@gmail.com",
+            "fullname": "Muhammet",
+            "picture": "https://i.ibb.co/kHBtv0g/zenith.png",
+            "biography": "Please update your biography."
+        },
+        "like_count": 3,
+        "bookmark_count": 1,
+        "liked_by": [
+            "memin41",
+            "ozankrk",
+            "Tatü"
+        ],
+        "is_liked": true,
+        "is_bookmarked": false,
+        "is_following": false,
+        "title": "My Favorite Spider-Man Story Arc",
+        "content": "Just finished reading \"The Amazing Spider-Man: Birth of Venom\" and it was incredible! The origin of Venom is so well done, and the black suit saga is a must-read for any Spidey fan. Highly recommend it!",
+        "image_src": "https://www.artmajeur.com/medias/standard/k/o/konstantin1/artwork/17051995_f1a1bdec-1101-445e-b9b9-cb1f195c6981.jpg",
+        "qid": "Q79037",
+        "qtitle": "Spider-Man",
+        "created_at": "2024-05-17T06:51:49.392587Z",
+        "updated_at": "2024-05-17T06:51:49.392650Z",
+        "author": 6
+    },
+    ...
+    ...
+    {
+        "id": 22,
+        "author_profile": {
+            "id": 6,
+            "username": "memin41",
+            "email": "memin41@gmail.com",
+            "fullname": "Muhammet",
+            "picture": "https://i.ibb.co/kHBtv0g/zenith.png",
+            "biography": "Please update your biography."
+        },
+        "like_count": 0,
+        "bookmark_count": 0,
+        "liked_by": [],
+        "is_liked": false,
+        "is_bookmarked": false,
+        "is_following": false,
+        "title": "Spiderman",
+        "content": "The revenge of the Spiderman will be great...",
+        "image_src": "https://unsplash.com/photos/a-close-up-of-a-spider-man-with-glowing-eyes-PXjQaGxi4JA",
+        "qid": "Q79037",
+        "qtitle": "Spider-Man",
+        "created_at": "2024-05-19T07:27:28.301442Z",
+        "updated_at": "2024-05-19T07:27:28.301486Z",
+        "author": 6
+    }
+]
+```
+
+###### 1.4. Update a Post
+
+Content of a post can be updated by using the following endpoint. You can either a partial or a full update. A simple partial update example is here: 
+
+```bash
+curl -X PATCH http://164.90.189.150/api/v2/posts/22/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+-d '{
+    "content":"The biggest revenge: Rise of the Spiderman"
+}'
+```
+
+Below, you can see the response of this API call.
+
+```bash
+{
+    "id": 22,
+    "author_profile": {
+        "id": 6,
+        "username": "memin41",
+        "email": "memin41@gmail.com",
+        "fullname": "Muhammet",
+        "picture": "https://i.ibb.co/kHBtv0g/zenith.png",
+        "biography": "Please update your biography."
+    },
+    "like_count": 0,
+    "bookmark_count": 0,
+    "liked_by": [],
+    "is_liked": false,
+    "is_bookmarked": false,
+    "is_following": false,
+    "title": "Spiderman",
+    "content": "The biggest revenge: Rise of the Spiderman",
+    "image_src": "https://unsplash.com/photos/a-close-up-of-a-spider-man-with-glowing-eyes-PXjQaGxi4JA",
+    "qid": "Q79037",
+    "qtitle": "Spider-Man",
+    "created_at": "2024-05-19T07:27:28.301442Z",
+    "updated_at": "2024-05-19T07:52:39.680687Z",
+    "author": 6
+}
+```
+
+###### 1.5. Delete a Post
+
+A specific Post can be deleted by calling the following endpoint with the Post id, which is `22` in this example.
+
+```bash
+curl -X DELETE http://164.90.189.150/api/v2/posts/22/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+```
+
+Below, you can see the response of this API call.
+
+```bash
+{
+    "res": "Post deleted successfully."
+}
+```
+
+##### 2. Like ViewSet
+
+- This endpoint is used to create and delete Like objects. In other words, like and unlike a post.
+- Following steps demonstrate an example for each of them.
+
+###### 2.1. Like a Post
+
+A post can be liked by calling the following endpoint with the Id of the Post you want to like, which is `23` in this example.
+
+```bash
+curl -X POST http://164.90.189.150/api/v2/likes/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+-d '{
+    "post": "23"
+}'
+```
+
+Below, you can see the response of this API call.
+
+```bash
+{
+    "id": 24,
+    "created_at": "2024-05-19T08:02:31.668395Z",
+    "user": 6,
+    "post": 23
+}
+```
+
+###### 2.2. Unlike a Post
+
+A previously liked Post can be unliked by calling the following endpoint with the Like object id, which is `24` in this example.
+
+```bash
+curl -X DELETE http://164.90.189.150/api/v2/posts/24/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+```
+
+This endpoint returns a `204` response without a body.
+
+##### 3. Bookmark ViewSet
+
+- This endpoint is used to create and delete Bookmark objects. In other words, bookmark and unbookmark a post.
+- Following steps demonstrate an example for each of them.
+
+###### 3.1. Bookmark a Post
+
+A post can be bookmarked by calling the following endpoint with the Id of the Post you want to bookmark, which is `23` in this example.
+
+```bash
+curl -X POST http://164.90.189.150/api/v2/likes/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+-d '{
+    "post": "23"
+}'
+```
+
+Below, you can see the response of this API call.
+
+```bash
+{
+    "id": 10,
+    "created_at": "2024-05-19T08:10:15.381830Z",
+    "user": 6,
+    "post": 23
+}
+```
+
+###### 3.2. Unbookmark a Post
+
+A previously bookmarked Post can be unbbokmarked by calling the following endpoint with the Bookmark object id, which is `10` in this example.
+
+```bash
+curl -X DELETE http://164.90.189.150/api/v2/posts/10/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+```
+
+This endpoint returns a `204` response without a body.
+
+##### 4. Follow ViewSet
+
+- This endpoint is used to create and delete Follow objects. In other words, follow and unfollow a user.
+- Following steps demonstrate an example for each of them.
+
+###### 4.1. Follow a User
+
+A user can be followed by calling the following endpoint with the ID of the user you want to follow, which is `17` in this example.
+
+```bash
+curl -X POST http://164.90.189.150/api/v2/follows/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+-d '{
+    "following": "17"
+}'
+```
+
+Below, you can see the response of this API call.
+
+```bash
+{
+    "id": 14,
+    "follower_username": "memin41",
+    "following_username": "jonathan",
+    "created_at": "2024-05-19T08:17:20.961809Z",
+    "follower": 6,
+    "following": 17
+}
+```
+
+###### 4.2. Unfollow a User
+
+A previously followed user can be unfollowed by calling the following endpoint with the __User__ ID, which is `17` in this example.
+
+```bash
+curl -X DELETE http://164.90.189.150/api/v2/follows/17/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+```
+
+This endpoint returns a `204` response without a body.
+
+
+##### 5. UserRegistration APIView
+
+- This endpoint is used to create a new user.
+- Following steps demonstrate an example for it.
+
+###### 5.1. Create a New User
+
+A user can be created by calling the following endpoint.
+
+```bash
+curl -X POST http://164.90.189.150/api/v2/register/ \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
+-d '{
+    "username":"jonathan",
+    "email":"jonathan@email.com",
+    "fullname": "Jonathan Hogwards ",
+    "password":"mattmatt"
+}'
+```
+
+Below, you can see the response of this API call.
+
+```bash
+{
+    "username": "jonathan",
+    "email": "jonathan@email.com"
+}
+```
+
+> Please note that I don't demonstrate how to use UserViewSet and UserProfile APIView since they are not used by the client applications. Our backend use their serializers inside other serializers. The view of them are created for checking and debugging purposes only.
+
+#### Other Significant Work
+
+#### Challenges Faced
 
 
 <br />
