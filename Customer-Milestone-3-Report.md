@@ -560,9 +560,108 @@ class MuteViewSetTest(APITestCase):
 
 #### 3 Important Issues
 
+**[404](https://github.com/bounswe/bounswe2024group11/issues/404)**: Remove user context, use auth loader
+**[405](https://github.com/bounswe/bounswe2024group11/issues/405)**: Loader and actions for profiles.
+**[406](https://github.com/bounswe/bounswe2024group11/issues/406)**: Make dropdown menu functional on navbar
+
 #### 3 Important Pull Requests
 
+**[Create post, view post, and post edit delete](https://github.com/bounswe/bounswe2024group11/pull/369)**
+This PR was created by Hasan Kerem to kickstart the Feed of our web application. We have collaboratively put effort to make it the final result that we can use. You can see the relevant discussions, screenshots and commit messages; hence all the digital footprint about the posts' evolution.
+
+**[Profile Page](https://github.com/bounswe/bounswe2024group11/pull/433)**
+This PR involves work done to get our profile page on the web app functional. It involves creating conditional renderings for different types of viewers (owner of the profile, someone else), adding relevant components to make it feature-fledged, using the styling from the theme to make it coherent and using fetcher forms to make it send requests to the backend.
+
+**[Connections and Refinements](https://github.com/bounswe/bounswe2024group11/pull/438)**
+This PR was created to make `develop` branch sync with the current `develop-web`. It includes work done for refining post component, profile component; creating a navbar and user dropdown component and making them more functional alongside with other design & behavior changes. 
+
 #### Wiki Documentations
+
+I haven't primarily focused on documentation in this milestone as the things to complete were way bigger challenge. However I helped M. Emin to modify our `login` and `register` actions to comply with the new backend api.
+
+PR Links: [#440](https://github.com/bounswe/bounswe2024group11/pull/440) [#444](https://github.com/bounswe/bounswe2024group11/pull/444)
+Issue Links: [#439](https://github.com/bounswe/bounswe2024group11/issues/439) [#443](https://github.com/bounswe/bounswe2024group11/issues/443)
+
+#### Description of API Functions Implemented
+
+Since I have been responsible for client side application, I did not take a big role on creating server endpoints to consume. 
+
+I have created an endpoint (`/v2/info`) with Hasan Kerem for searching the WikiData. This returns essential information about a given hero (defined with `qid`) as a key value pairs so that we can use in web app. Here is the PR Link: [#426](https://github.com/bounswe/bounswe2024group11/pull/426)
+
+
+<img height=600 
+src="https://github.com/bounswe/bounswe2024group11/assets/68506701/ee4e9090-f618-4027-a03f-ab436098b2e7" />
+
+
+I was also involved in deciding the schema for various endpoints like `/users`, `profiles/`, `/user-profile`, `search/` so that we can sync backend with frontend.
+
+The response is the following
+```
+email:string
+title:string
+fullname:string
+picture:string
+biography:string
+```
+
+#### Description of Unit Tests
+
+- I have not written any unit tests, I have handled the response coming from backend to provide a better UX for the users. This includes chechking for response status, validating the schema with valibot and displaying a notification component on the web app when necessary.
+
+#### Frontend APIs
+
+The most prominent API used in frontend was the types api provided with Typescript, a superscript of Javascript. We created our application fully type-safe. Understanding general types and inferred types were quite crucial for app to reliably work
+
+Another important 3rd party API was `react-router` & `react-router-typesafe` to create frontend routes in a solid and digestible manner.
+
+We have also managed to create schema validation for some of the endpoints. For that purpose we have used `valibot`.
+An example schema:
+
+```ts
+const postSchema = object({
+	author: number(),
+	author_profile: any(),
+	bookmark_count: number(),
+	content: string(),
+	created_at: string(),
+	id: number(),
+	image_src: nullable(string()),
+	is_bookmarked: boolean(),
+	is_following: boolean(),
+	is_liked: boolean(),
+	like_count: number(),
+	title: string(),
+	qid: nullable(string()),
+	qtitle: nullable(string()),
+	updated_at: string(),
+	liked_by: nullable(array(string())),
+});
+```
+
+#### Description of Other Significant Work 
+
+| Ümit Can Evleksiz |
+|:-----------------|
+| (REPO) Created [issue templates](https://github.com/bounswe/bounswe2024group11/issues/new/choose) and [template configurator](https://github.com/bounswe/bounswe2024group11/tree/main/.github/ISSUE_TEMPLATE) |
+| (REPO) Created our [Wiki home page](https://github.com/bounswe/bounswe2024group11/wiki) (landing page) and modified as we progress. i.e. add team members' bio and efforts. Created \_Footer and \_Sidebar pages and took care of them. Created image assets for the Wiki, and the Milestone Report.
+| (DES) Created Figma team, invited team members in it, and initalized our Figma project, Designed an application logo, made design & branding decisions for the app. These are mentioned in the [Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens). |
+| (DES) Designed 20+ [ui screens](https://github.com/bounswe/bounswe2024group11/wiki/Mockup-Screens), designed subpages and modals to fit the 5 [user scenarios](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2). Modified designs and provided design assets to help desktop and mobile application development. The designs can be found at our [Figma document](https://www.figma.com/file/BefZiYhQw14Bo1euCuhyBh/Mockups?type=design&node-id=0%3A1&mode=design&t=QSPVmRnJrJ4AbZs4-1). Collaborated with Hasan Kerem and Arayici for web designs and with Emre for mobile designs. |
+| (DES) Helped M. Arayici refine [Use Case Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Use-Case-Diagrams). Spotted a few points to improve. Reviewed [Sequence Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams). Made minor refinements on [Class Diagrams]() |
+| (DOCS) Wrote a [readme file](https://github.com/bounswe/bounswe2024group11/blob/main/backend/README.md) for backend & containerization with the help of Arayici. Also helped Mucahit write [readme file](https://github.com/bounswe/bounswe2024group11/blob/main/web/README.md) for frontend application |
+| (FE) Led the frontend project, discussed several design decisions with Hasan Kerem. Decisions settled on include: Language (TS), Tooling (Vite), UI Library (Mantine), Styling Approach (Utility classes with TailwindCSS), Schema Validation (Valibot) etc. [My all FE Issues](https://github.com/bounswe/bounswe2024group11/issues?q=label%3A%22app%3A+fe%22++assignee%3Aumitcan07) |
+| (FE) Configured PostCSS, Tailwind and MantineUI for them to work together. [An Issue](https://github.com/bounswe/bounswe2024group11/issues/238) Also created a type-safe router structure in the application |
+| (FE) Wrote custom button, inlineLink, checkbox [components](https://github.com/bounswe/bounswe2024group11/tree/main/web/src/components) for the FE. |
+| (FE) Added typesafe-react-router and configured it in the FE. [Issue](https://github.com/bounswe/bounswe2024group11/issues/214) |
+| (FE) Implemented Login and Register [routes](https://github.com/bounswe/bounswe2024group11/tree/main/web/src/routes) with Hasan Kerem |
+| (FE) Wrote [actions and loaders](https://github.com/bounswe/bounswe2024group11/tree/main/web/src/routes) from the routes Home, Login, and Register, Profile Loaders are the functions to be invoked whenever a route is transitioned to and the actions are the functions to be invoked whenever a non-GET (POST, PUT, PATCH, etc) request is made into some endpoint. Loaders help fetching data on each route render, and actions help respond to user form submission (search, enter login credentials etc.) |
+| (BE) Introduced different response codes to the backend team and regularized our error responses. This was sneaked into [this PR](https://github.com/bounswe/bounswe2024group11/pull/331) |
+| (FE) Worked on post component, made it better functional and more appealing. Assigned actions to the buttons in it. |
+| (FE) Worked on profile page, implemented a conditional rendering logic, created forms to edit information, and a layout to make it coherent with the home page. 
+| (FE) Created a navbar component that includes a search dropdown, a search query, auth actions and app logo.
+| (BE) Worked on the `/info` endpoint with Hasan Kerem. [PR](https://github.com/bounswe/bounswe2024group11/pull/426)
+| (FE) Created a WikiWidget component to be able to use semantic information coming from `/info` endpoint. 
+| (FE) Created a component for New Post modal, created another modal for the "see who liked this post" screen. Unfortunately this is not to be seen in the deployed application due to some build failures on our CI/CD.
+| (FE) Various frontend tasks include [438](https://github.com/bounswe/bounswe2024group11/pull/438) [#451](https://github.com/bounswe/bounswe2024group11/pull/451) [#452](https://github.com/bounswe/bounswe2024group11/pull/451)
 
 <br />
 
