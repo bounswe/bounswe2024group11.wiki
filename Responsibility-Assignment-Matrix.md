@@ -25,5 +25,4 @@ This page contains our Responsibility Assignment Matrix with five different role
 
 ## Responsibility Assignment Matrix
 | Initials                                                           | AV  | CŞ  | HKŞ | MEA | MEÇ | MEÜ | OOK | ÜCE | YKA | 
-|--------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| 
+|--------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|
