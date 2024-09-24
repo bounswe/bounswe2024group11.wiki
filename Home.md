@@ -82,6 +82,7 @@ Our project plan could be accessed as a Gantt Chart and Network Chart from the c
 | 2024-05-09 | [Weekly Sync #16](https://github.com/bounswe/bounswe2024group11/wiki/Weekly-Sync-%2316) |
 | 2024-05-10 | [Mobile Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Mobile-Meeting-%232) |
 | 2024-05-14 | [Backend Meeting #7](https://github.com/bounswe/bounswe2024group11/wiki/Backend-Meeting-%237) |
+| 2024-09-24 | [Lab Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%231) |
 
 ## 📚 Resources
 
