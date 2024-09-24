@@ -41,7 +41,7 @@ In any case, find the essential info below though 👇
 ## 📚 Resources
 
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
-- [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Home)
+- [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)
 - [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Home)
 
 ## 🔎 Research
