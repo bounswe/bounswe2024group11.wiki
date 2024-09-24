@@ -39,6 +39,7 @@
 | 3 | Wiki is updated.       |
 | 4 | General plan is created for the project.       |
 | 5 | Old project is moved to /archive.       |
+| 6 | Old issues are closed.       |
 
 
 ## 📅 General Plan
