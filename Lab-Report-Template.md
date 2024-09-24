@@ -6,7 +6,7 @@
 
 | 📆 Date       | 📍 Location    | ⏰ Time  | ⌛ Duration  |
 |---------------|----------------|----------|-------------|
-| e.g. Sep 24, 2024  | e.g. Google Meet    | e.g. 15:00    | e.g. 2 hours  |
+| e.g. Sep 24, 2024  | e.g. BM B3    | e.g. 15:00    | e.g. 2 hours  |
 
 ## 🧑🏼‍💻 Participants
 
