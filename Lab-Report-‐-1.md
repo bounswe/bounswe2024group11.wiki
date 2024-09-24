@@ -28,21 +28,17 @@
 |  ✅  | Yunus Kağan Aydın      | 
 
 
-## 📌 Work 
+## 📌 Tasks
 
 <!--- Provide the information about what to do, who took which task, the responsibilities of each member etc. -->
 <!--- Use ✅ for finished actions -->
 <!--- Use ⬜️ for unfinished actions -->
 
-|    | Action     | Task |
-|----|------------|-------------|-----------|
-| 10 | Action #10 | Member #10  |
-| 10 | Action #10 | Member #10  | 
-| 10 | Action #10 | Member #10  |
-| 10 | Action #10 | Member #10  |
-| 10 | Action #10 | Member #10  |
-| 10 | Action #10 | Member #10  |
-| 10 | Action #10 | Member #10  |
+|    | Responsible    | Task |
+|----|------------|-------------|
+| 1 | Member #1| Task #1  |
+| 2 | Member #10 | Task #2  |
+
 
 ##  📝 Additional Notes
 
