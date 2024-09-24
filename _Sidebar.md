@@ -29,7 +29,7 @@ Upcoming App Logo and Project Name
 
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
 - [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/General-Project-Plan)
-- [Requirements]() UPDATE LINK
+- [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
 
 ## 🔎 Research
 
