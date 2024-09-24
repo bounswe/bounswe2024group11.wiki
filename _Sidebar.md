@@ -67,3 +67,4 @@ Upcoming App Logo and Project Name
 
 - [Personal Efforts Template](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Efforts-Template)
 - [Issue Templates](https://github.com/bounswe/bounswe2024group11/tree/main/.github/ISSUE_TEMPLATE)
+- [Lab Report Template](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-Template)
