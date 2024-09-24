@@ -18,7 +18,7 @@ Upcoming App Logo and Project Name
 
 ## 📆 Meeting Notes
 
-- []()
+- [Lab Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%231)
 
 ## 📍 Milestones
 
