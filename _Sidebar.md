@@ -1,0 +1,69 @@
+# BOUNSWE2024 - G11
+[//]: # (<img width="28" align="center" alt="Logo" src="https://i.ibb.co/NZZRX1C/Zenith.png"> `Zenith App`)
+Upcoming App Logo and Project Name
+
+## ⏳ Status
+
+**Forming the Team**
+
+## 🧑🏼‍💻 Team
+
+- [Team Members](https://github.com/bounswe/bounswe2024group11/wiki/Team-Members)
+
+- [Mail Addresses](https://github.com/bounswe/bounswe2024group11/wiki/Member-Mail-Adresses)
+
+- [Responsibility Assignment Matrix]() UPDATE LINK
+
+- [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)
+
+## 📆 Meeting Notes
+
+- []()
+
+## 📍 Milestones
+
+- []()
+
+
+## 📚 Resources
+
+- [Responsibility Assignment Matrix]() UPDATE LINK
+- [Project Plan]() UPDATE LINK
+- [Requirements]() UPDATE LINK
+
+## 🔎 Research
+
+- [Criteria for Domain Evaluation](https://github.com/bounswe/bounswe2024group11/wiki/Criteria-of-Domain-Evaluation)
+
+- [Git Tutorial](https://github.com/bounswe/bounswe2024group11/wiki/Git-Tutorial)
+
+- [How to Connect Django to MySQL](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Connect-Django-to-MySQL)
+
+- [How to Initialize a Backend App Using Django REST Framework](https://github.com/bounswe/bounswe2024group11/wiki/How-to-initialize-a-backend-app-using-Django-REST-Framework)
+
+- [How to Prepare Your Local PC for the Backend Development](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Prepare-Your-Local-PC-for-the-Backend-Development)
+
+- [How to Store Image Fields](https://github.com/bounswe/bounswe2024group11/wiki/How-to-Store-Image-Fields)
+
+- [Open API Specifications as in Swagger UI](https://github.com/bounswe/bounswe2024group11/wiki/Open-API-Specifications-as-in-Swagger-UI)
+
+- [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Helpful-Resources)
+
+- [Tutorial on How to Write and Use Swagger API](https://github.com/bounswe/bounswe2024group11/wiki/Tutorial-on-How-to-Write-and-Use-Swagger-API)
+
+- [Tutorial to Write Tests For Django REST API endpoints](https://github.com/bounswe/bounswe2024group11/wiki/Tutorial-to-Write-Tests-For-Django-REST-API-endpoints)
+
+- [Use Case Diagrams Research](https://github.com/bounswe/bounswe2024group11/wiki/Use-Case-Diagrams-Research)
+
+- [Using Bruno to test API](https://github.com/bounswe/bounswe2024group11/wiki/Using-Bruno-to-test-API)
+
+- [Well Designed Documented API](https://github.com/bounswe/bounswe2024group11/wiki/Well-Designed-Documented-API's)
+
+- [Wikidata API](https://github.com/bounswe/bounswe2024group11/wiki/WikiData-API)
+
+## 🗂️ Templates
+
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-Notes-Template)
+
+- [Personal Efforts Template](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Efforts-Template)
+- [Issue Templates](https://github.com/bounswe/bounswe2024group11/tree/main/.github/ISSUE_TEMPLATE)
