@@ -50,7 +50,7 @@
 |    | Action     | Responsible | Deadline  |
 |----|------------|-------------|-----------|
 | 1  | Organize repository by moving the old project under archive.   | Ümit Can Evleksiz| Sep 24, 20:00 |
-| 2  | Update communication plan. | Yunus Kağan Aydın   | Sep 24, 20:00 |
+| 2  | Update communication plan. | TBD   | Sep 24, 20:00 |
 | 3  | Update personal pages. | Everyone   | Sep 24, 20:00 |
 | 4  | Update general plan. | TBD   | Sep 24, 20:00 |
 | 5  | Document the Lab Meeting #1 notes.  | Yunus Kağan Aydın   | Sep 24, 20:00 |
