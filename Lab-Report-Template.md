@@ -40,7 +40,6 @@
 | 5 | Objective #5       |
 
 
-## 📅 General Plan
 
 
 ##  📝 Additional Notes
