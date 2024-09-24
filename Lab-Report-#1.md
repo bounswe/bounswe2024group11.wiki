@@ -34,10 +34,10 @@
 
 |   | Objective          |
 |---|--------------------|
-| 1 | Objective #1       |
-| 2 | Objective #2       |
-| 3 | Objective #3       |
-| 4 | Objective #4       |
+| 1 | Lab report template and lab report is documented.     |
+| 2 | Meeting note is documented.     |
+| 3 | Wiki is updated.       |
+| 4 | General plan is created for the project.       |
 | 5 | Objective #5       |
 
 
