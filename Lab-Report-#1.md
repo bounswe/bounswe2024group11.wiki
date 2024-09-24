@@ -38,7 +38,7 @@
 | 2 | Meeting note is documented.     |
 | 3 | Wiki is updated.       |
 | 4 | General plan is created for the project.       |
-| 5 | Objective #5       |
+| 5 | Old project is moved to /archive.       |
 
 
 ## 📅 General Plan
