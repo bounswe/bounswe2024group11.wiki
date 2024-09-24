@@ -34,9 +34,10 @@
 |   | Objective          |
 |---|--------------------|
 | 1 | Discussed about organizing previous repo to archive.      |
-| 2 | Discussed about removing previous issues from Zenith project      |
-| 3 | Discussed about organizing wiki with new communication plan, personal pages, general plan.       |
-| 4 | Discussed about filling the lab report.       |
+| 2 | Discussed about modifying communication plan with new Date/Time by the poll that Hasan Kerem Şeker opened in [when2meet](https://www.when2meet.com/?26655446-7gkxp).      |
+| 3 | Discussed about removing previous issues from Zenith project      |
+| 4 | Discussed about organizing wiki with new communication plan, personal pages, general plan.       |
+| 5 | Discussed about filling the lab report.       |
 
 
 
@@ -50,7 +51,7 @@
 |    | Action     | Responsible | Deadline  |
 |----|------------|-------------|-----------|
 | 1  | Organize repository by moving the old project under archive.   | Ümit Can Evleksiz| Sep 24, 20:00 |
-| 2  | Update communication plan. | TBD   | Sep 24, 20:00 |
+| 2  | Update communication plan. | Ozan Karakaya - Muhammed Emin Arayıcı - Hasan Kerem Şeker| Sep 24, 20:00 |
 | 3  | Update personal pages. | Everyone   | Sep 24, 20:00 |
 | 4  | Update general plan. | TBD   | Sep 24, 20:00 |
 | 5  | Document the Lab Meeting #1 notes.  | Yunus Kağan Aydın   | Sep 24, 20:00 |
