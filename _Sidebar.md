@@ -17,7 +17,7 @@ Upcoming App Logo and Project Name
 - [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)
 
 ## 📆 Lab Reports
-- [Lab Report 1](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%E2%80%90-1)
+- [Lab Report #1](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%231)
 
 ## 📆 Meeting Notes
 
