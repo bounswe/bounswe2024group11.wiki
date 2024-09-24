@@ -6,7 +6,7 @@
 
 | 📆 Date       | 📍 Location    | ⏰ Time  | ⌛ Duration  |
 |---------------|----------------|----------|-------------|
-| e.g. Feb 24, 2024  | e.g. Google Meet    | e.g. 20:00    | e.g. 30 minutes  |
+| Sep 24, 2024  | B3 Classroom    | 15.00    | 2 hours  |
 
 ## 🧑🏼‍💻 Participants
 
