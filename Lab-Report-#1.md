@@ -18,7 +18,6 @@
 |-------|------------------------|   
 |  ✅  | Arda Vural             | 
 |  ✅  | Ceydanur Şen           | 
-|  ✅  | Emre Kılıç             | 
 |  ✅  | Hasan Kerem Şeker      | 
 |  ✅  | Muhammed Emin Arayıcı  | 
 |  ✅  | Muhammet Emin Çiftçi   | 
@@ -32,38 +31,15 @@
 
 <!--- Provide the information about objective tasks to be discussed on -->
 
-|   | Objective          |
-|---|--------------------|
-| 1 | Lab report template and lab report is documented.     |
-| 2 | Meeting note is documented.     |
-| 3 | Wiki is updated.       |
-| 4 | General plan is created for the project.       |
-| 5 | Old project is moved to /archive.       |
-| 6 | Old issues are closed.       |
+|   | Objective          | Issues |
+|---|--------------------| ----|
+| 1 | Lab report template and lab report is documented.     | [Issue-1](https://github.com/bounswe/bounswe2024group11/issues/468), [Issue-2](https://github.com/bounswe/bounswe2024group11/issues/469) |
+| 2 | Meeting note is documented.     | [Issue](https://github.com/bounswe/bounswe2024group11/issues/463) |
+| 3 | Wiki is updated.       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/465) |
+| 4 | General plan is created for the project.       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/467) |
+| 5 | Old project is moved to /archive.       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/460) |
+| 6 | Old issues and branches are closed.       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/461) |
 
-
-## 📅 General Plan
-### Stage 1 - October 22
-This stage is planned for 4 weeks. It will include the deliverables below.
-* User & Functional Requirements
-* System Requirements
-* UI Mock-Ups
-* User Scenarios
-* UML Diagrams (Use Case, Class, Sequence)
-* Finalized Project Plan
-* Implementation of Fundamental User Functionalities (Register, Login, etc.)
-
-### Stage 2 - November 26
-* Implementation of Core Functionalities
-* New Features' Design
-* Scenario Testing
-* CI/CD Implementation
-* Deployment of QA & Prod Environments
-
-### Stage 3 - December 17
-* Implementation of New Features
-* Bug-Fix
-* Deployment Performance Improvements
 
 ##  📝 Additional Notes
 
