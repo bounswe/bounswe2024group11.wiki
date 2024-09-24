@@ -27,6 +27,22 @@
 |  ✅  | Ümit Can Evleksiz      | 
 |  ✅  | Yunus Kağan Aydın      | 
 
+## 📅 General Plan
+
+
+## 📅 Agenda
+
+<!--- Provide the information about objective tasks to be discussed on -->
+
+|   | Objective          |
+|---|--------------------|
+| 1 | Objective #1       |
+| 2 | Objective #2       |
+| 3 | Objective #3       |
+| 4 | Objective #4       |
+| 5 | Objective #5       |
+
+
 
 ## 📌 Tasks
 
@@ -34,10 +50,10 @@
 <!--- Use ✅ for finished actions -->
 <!--- Use ⬜️ for unfinished actions -->
 
-|    | Responsible    | Task |
-|----|------------|-------------|
-| 1 | Member #1| Task #1  |
-| 2 | Member #10 | Task #2  |
+|    | Tasks |
+|----|------------|
+| 1 |  Task #1  |
+| 2 |  Task #2  |
 
 
 ##  📝 Additional Notes
