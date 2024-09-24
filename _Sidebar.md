@@ -12,7 +12,7 @@ Upcoming App Logo and Project Name
 
 - [Mail Addresses](https://github.com/bounswe/bounswe2024group11/wiki/Member-Mail-Adresses)
 
-- [Responsibility Assignment Matrix]() UPDATE LINK
+- [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
 
 - [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)
 
