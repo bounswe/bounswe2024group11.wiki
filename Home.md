@@ -36,7 +36,7 @@ In any case, find the essential info below though 👇
 
 | Date       | Meeting Notes Link                                       |
 |------------|----------------------------------------------------------|
-| 2024-09-24 | [Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Home) |
+| 2024-09-24 | [Lab Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%231) |
 
 ## 📚 Resources
 
