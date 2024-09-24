@@ -2,7 +2,7 @@
 
 | Participants | Location    | Purpose       | Date/Time                           | Example |
 |:--------------|:-------------|:---------------|:-------------------------------------|-----|
-| Everyone     | Google Meet | Weekly Sync   | Wednesday 8 pm  (formerly Saturday 8pm)    | [Meeting #6](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%236)  | 
+| Everyone     | Google Meet | Weekly Sync   | To Be Announced Later    | [Meeting #6](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%236)  | 
 
 Members are encouraged to meet in person with each other and feel free to discuss parts of the project, just like squads in SWD teams. These meetings, despite not being specified above, will also be displayed in the Wiki.
 
