@@ -32,6 +32,12 @@ In any case, find the essential info below though 👇
 
 👉 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Home)
 
+## Lab Reports
+
+| Date       | Lab Report Link                                       |
+|------------|----------------------------------------------------------|
+| 2024-09-24 | [Lab Report #1](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%231) |
+
 ## 📆 Meeting Notes
 
 | Date       | Meeting Notes Link                                       |
