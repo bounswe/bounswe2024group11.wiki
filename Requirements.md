@@ -59,11 +59,15 @@
 </details>
 <details>
   <summary>1.1.3 Quiz Requirements</summary>
-Burada kaldık
+
 * 1.1.3.1 Create
-  * 1.1.3.1.1 Registered users shall be able to create quizzes by providing quiz questions belonging the same type as the quiz.
-  * 1.1.3.1.2 Users shall be able to see the creator of the quiz.
-  * 1.1.3.1.3 Users shall be able to link their posts to a comics item by providing a tag
+  * 1.1.3.1.1 Registered users shall be able to create quizzes by providing quiz questions. <!-- belonging the same type as the quiz. ????-->
+  * 1.1.3.1.2 Users should be able to see the creator of the quiz.
+  * 1.1.3.1.3 Users shall take quizzes at their levels.
+  * 1.1.3.1.4 Users shall be able to create questions within a quiz by providing a question format, a question word, and the options?
+<!--
+Editing and Deleting of quizzes can be added if time permits
+-->
 
 </details>
    
