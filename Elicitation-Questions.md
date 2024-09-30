@@ -5,6 +5,7 @@
 3. > people can search previous questions based on words and see related question posts as a result
 
 Should users make a full-text search or just a keyword search (e.g. Lexvo words)? [1.1.2.4.1]
+Or semantic search?
 
 4. Do the formats belong to the questions or quizzes? [1.1.3.1.1]
 
