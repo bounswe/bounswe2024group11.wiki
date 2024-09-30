@@ -27,13 +27,15 @@
 </details>
 
 <details>
-  <summary>1.1.2 Question Requirements</summary>
+  <summary>1.1.2 Forum Requirements</summary>
 
-* 1.1.2.1 Create
+* 1.1.2.1 Question
   * 1.1.2.1.1 Registered users shall be able to create questions by providing a title and text.
-  * 1.1.2.1.2 Users shall be able to see the author of the question.
-  * 1.1.2.1.3 Registered users shall be able to answer the question.
-  * 1.1.2.1.4 Registered users shall be able to link their questions utilizing Linked Data.
+  * 1.1.2.1.2 Users should be able to see the author of the question.
+  * 1.1.2.1.3 Registered users shall be able to link their questions utilizing Linked Data.
+<!--
+* Editing and Deleting of forum questions can be added if time permits
+
 
 * 1.1.2.2 Like
   * 1.1.2.2.1 Users should be able to see how many people have liked the questions and answers.
@@ -45,6 +47,8 @@
   * 1.1.2.3.1 Users should be able to see how many people have bookmarked the questions and answers.
   * 1.1.2.3.2 Registered users should be able to bookmark a questions and answers.
   * 1.1.2.3.3 Registered users should be able to unbookmark a questions and answers.
+
+-->
 
 * 1.1.2.4 Search
   * 1.1.2.4.1 Users shall be able to search previous questions based on words and see related questions as a result by typing words on the search bar.
