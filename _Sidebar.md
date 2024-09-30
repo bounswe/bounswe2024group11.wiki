@@ -3,8 +3,8 @@
 Upcoming App Logo and Project Name
 
 ## ⏳ Status
-
-**Forming the Team**
+* **Software Requirements Specification**
+* _Forming the Team_
 
 ## 🧑🏼‍💻 Team
 
