@@ -8,7 +8,7 @@ In any case, find the essential info below though 👇
 
 ## 🧱 About Project
 
-#### [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Home)
+#### [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
 
 #### [Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Home)
 
@@ -30,7 +30,7 @@ In any case, find the essential info below though 👇
 | Ümit Can Evleksiz      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/%C3%9Cmit-Can-Evleksiz) | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Home)  |
 | Yunus Kağan Aydın      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Yunus-Ka%C4%9Fan-Ayd%C4%B1n) | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Home)  |
 
-👉 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Home)
+👉 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix)
 
 ## Lab Reports
 
@@ -48,7 +48,7 @@ In any case, find the essential info below though 👇
 
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
 - [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)
-- [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Home)
+- [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
 
 ## 🔎 Research
 
