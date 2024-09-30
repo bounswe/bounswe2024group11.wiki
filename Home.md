@@ -58,3 +58,6 @@ In any case, find the essential info below though 👇
 - [Semantic Search](https://github.com/bounswe/bounswe2024group11/wiki/Semantic-Search)
 - [Wikidata API](https://github.com/bounswe/bounswe2024group11/wiki/WikiData-API)
 - [SPARQL Research](https://github.com/bounswe/bounswe2024group11/wiki/SPARQL)
+
+## Old Home Page
+- [Old Home Page](https://github.com/bounswe/bounswe2024group11/wiki/Old-Home-Page)
