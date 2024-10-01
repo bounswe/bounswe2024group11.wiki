@@ -18,7 +18,6 @@
 |-------|------------------------|   
 |  ✅  | Arda Vural             | 
 |  ✅  | Ceydanur Şen           | 
-|  ✅  | Emre Kılıç             | 
 |  ✅  | Hasan Kerem Şeker      | 
 |  ✅  | Muhammed Emin Arayıcı  | 
 |  ✅  | Muhammet Emin Çiftçi   | 
