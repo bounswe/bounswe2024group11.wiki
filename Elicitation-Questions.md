@@ -37,6 +37,9 @@ Or semantic search?
 
 18. 
 a. Should users make transition between levels with their points gained from solving quizzes?
+
 b. Should levels have equivalent point boundaries?
+
 c. Should users be ranked by an implemented ELO system?
+
 d. Should all users have a default amount of points after registration? If so, should points be equal for all levels?
