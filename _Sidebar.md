@@ -18,6 +18,7 @@ Upcoming App Logo and Project Name
 
 ## 📆 Lab Reports
 - [Lab Report #1](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%231)
+- [Lab Report #2](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%232)
 
 ## 📆 Meeting Notes
 
