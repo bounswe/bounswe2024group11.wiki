@@ -26,5 +26,11 @@ This page contains our Responsibility Assignment Matrix with five different role
 ## Responsibility Assignment Matrix
 | Initials                                                           | AV  | CŞ  | HKŞ | MEA | MEÇ | MEÜ | OOK | ÜCE | YKA | 
 |--------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Create Elicitation Questions |⬜ |⬜ |🟨 |⬜ |🟨 |🟨 |🟩 |⬜ |🟨 | 
-| Create Requirements |⬜ |⬜ |🟨 |⬜ |🟨 |🟨 |🟩 |⬜ |🟨 | 
+| Create Requirements and Elicitation Questions                      |🟨   |🟨    |🟨 |🟥  |🟨   |🟨  |🟨   |🟨    |🟨 | 
+| Implementing Linked Data Logic                                     |🟨   |🟥    |⬜ |⬜  |⬜   |🟨  |⬜   |⬜   |⬜ | 
+| Devops                                                             |⬜   |⬜    |⬜ |🟨  |⬜   |⬜  |🟥   |⬜   |⬜ | 
+| Backend                                                             |🟨   |🟨    |⬜ |⬜  |🟨   |🟥  |🟨   |⬜   |⬜ | 
+| Mobile                                                             |⬜   |⬜    |⬜ |🟥  |⬜   |⬜  |⬜   |⬜   |🟨 | 
+| Web                                                                |⬜   |⬜    |🟥 |⬜  |⬜   |⬜  |⬜   |🟨   |⬜ | 
+| W3C Standard                                                        |⬜   |⬜    |🟨 |⬜  |⬜   |⬜  |⬜   |🟥   |⬜ |            
+
