@@ -34,3 +34,11 @@ Or semantic search?
 16. Should forum questions be labeled manually?
 
 17. Should a standard such as IEEE or ISO be strictly followed in this project?
+
+18. Should users make transition between levels with their points gained from solving quizzes?
+
+19. Should levels have equivalent point boundaries?
+
+20. Should users be ranked by an implemented ELO system?
+
+21. Should all users have a default amount of points after registration? If so, should points be equal for all levels?
