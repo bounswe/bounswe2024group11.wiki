@@ -1,0 +1,12 @@
+## Week 1: September, 23-29
+
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| [Removed old artifacts](https://github.com/bounswe/bounswe2024group11/issues/461) from last semester's project. | Repo | 30 minutes | 30 minutes |
+| [Created general plan](https://github.com/bounswe/bounswe2024group11/issues/467) of the project, can be viewed [here](https://github.com/bounswe/bounswe2024group11/wiki/General-Project-Plan). | General | 45 minutes | 1 hour |
+
+## Week 2: September 30 - October 6
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| [Reviewed SRS](https://github.com/bounswe/bounswe2024group11/issues/471) and noted few elicitation questions. | General | 1 hour | 1 hour |
+| Discussed elicitation questions and requirements with customer and [modified](https://github.com/bounswe/bounswe2024group11/issues/479) Elicitation Questions [page](https://github.com/bounswe/bounswe2024group11/wiki/Elicitation-Questions). | General, Repo | 1 hour | 2 hours |
