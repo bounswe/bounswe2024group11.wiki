@@ -6,6 +6,7 @@
 | Research good Backend Practices. [issue](https://github.com/bounswe/bounswe2024group11/issues/472) | Research | 1 hour |
 
 ## Week 1: 24-30 September
-| Task                                                      | Type      | Time Taken |
+| Task                                                      | Type      | Estimated Time | Time Taken |
 |-----------------------------------------------------------|-----------|------------|
-| Work on requirements with Muhammed Emin Arayıcı [issue](https://github.com/bounswe/bounswe2024group11/issues/471) | Requirements | 2 hours |
+| Work on requirements with Muhammed Emin Arayıcı [issue](https://github.com/bounswe/bounswe2024group11/issues/471) | Requirements | 2 hours | 2 hours |
+| Write down the Glossary for the Requirements | Requirements | 45 min | - |
