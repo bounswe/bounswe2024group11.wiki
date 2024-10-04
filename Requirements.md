@@ -23,11 +23,27 @@
 
 * 1.1.1.6 Registered users should have a profile page.
   * 1.1.1.6.1 Registered users should be able to edit their profile.
-  * 1.1.1.6.2 Registered users should be able to change their proficiency level in English in their profile. 
+  * 1.1.1.6.2 Registered users should be able to change their proficiency level in English.
+  * 1.1.1.6.2 Registered users should be able to put up a profile picture. <!-- can be edited -->
+  * 1.1.1.6.3 Registered users should be able to put up a biography. <!-- can be edited -->
 </details>
 
 <details>
-  <summary>1.1.2 Forum Requirements</summary>
+  <summary>1.1.2 Quiz Requirements</summary>
+
+* 1.1.3.1 Create
+  * 1.1.3.1.1 Registered users shall be able to create quizzes by providing quiz questions. <!-- belonging the same type as the quiz. ????-->
+  * 1.1.3.1.2 Users should be able to see the creator of the quiz.
+  * 1.1.3.1.3 Users shall take quizzes at their levels.
+  * 1.1.3.1.4 Users shall be able to create questions within a quiz by providing a question format, a question word, and the options?
+<!--
+Editing and Deleting of quizzes can be added if time permits
+-->
+
+</details>
+
+<details>
+  <summary>1.1.3 Forum Requirements</summary>
 
 * 1.1.2.1 Question
   * 1.1.2.1.1 Registered users shall be able to create questions by providing a title and text.
@@ -57,19 +73,7 @@
   * 1.1.2.1.5 Registered users shall be able to answer the questions by providing a text.
 
 </details>
-<details>
-  <summary>1.1.3 Quiz Requirements</summary>
 
-* 1.1.3.1 Create
-  * 1.1.3.1.1 Registered users shall be able to create quizzes by providing quiz questions. <!-- belonging the same type as the quiz. ????-->
-  * 1.1.3.1.2 Users should be able to see the creator of the quiz.
-  * 1.1.3.1.3 Users shall take quizzes at their levels.
-  * 1.1.3.1.4 Users shall be able to create questions within a quiz by providing a question format, a question word, and the options?
-<!--
-Editing and Deleting of quizzes can be added if time permits
--->
-
-</details>
    
 ### 1.2 System Requirements
 
