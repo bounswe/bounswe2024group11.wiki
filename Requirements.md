@@ -32,9 +32,8 @@ BY PROVIDING:
 
 * 1.1.2.1 Registered users shall be able to create quizzes.
 * 1.1.2.2 Registered users shall be able to create quiz questions.
-* 1.1.2.3 Registered users should be able to duplicate a quiz previously created.
+* 1.1.2.3 Registered users should be able to duplicate a quiz previously created in order to edit it.
 * 1.1.2.4 Registered users shall be able to delete quizzes created by themselves.
-* 1.1.2.5 Registered users shall not be able to edit quizzes. ??? (Varligi soru isareti, sorulari editlemeyip metadata editleyebilir mi?)
 * 1.1.2.6 Users shall be able to view any quizzes.
 * 1.1.2.7 Registered users shall be able to take quizzes at their difficulty levels.
 * 1.1.2.8 Users should be able to search quizzes semantically.
@@ -48,6 +47,8 @@ NOTE:
 BY PROVIDING:
 - quiz: title, tags, description, difficulty level, question format
 - question: a question word, and the options?
+- 1.1.2.5 Registered users shall not be able to edit quizzes. ??? (Varligi soru isareti, sorulari editlemeyip metadata editleyebilir mi?) (shall not'lar req'in parçası değil ancak bir notun parçası olabilir. çünkü burada ne yapabileceğini yazıyoruz)
+
 
 </details>
 
