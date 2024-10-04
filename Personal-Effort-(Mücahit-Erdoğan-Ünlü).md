@@ -9,4 +9,4 @@
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
 | Work on requirements with Muhammed Emin Arayıcı [issue](https://github.com/bounswe/bounswe2024group11/issues/471) | Requirements | 2 hours | 2 hours |
-| Write down the Glossary for the Requirements [issue](https://github.com/bounswe/bounswe2024group11/issues/481) | Requirements | 45 min | - |
+| Write down the Glossary for the Requirements [issue](https://github.com/bounswe/bounswe2024group11/issues/481) | Requirements | 45 min | 53 min |
