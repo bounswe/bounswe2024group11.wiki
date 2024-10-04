@@ -1,3 +1,6 @@
+# Description
+This is a Software Requirements Specification document for CMPE451 class. The previous year's requirements document is moved to [previous requirements](https://github.com/bounswe/bounswe2024group11/wiki/%5BOLD%5DRequirements)
+
 ## 📗 Glossary
 <!--- at the end, alphabetically sort --->
 * __Forum:__ It is where registered users post and answer questions about English. 
@@ -18,6 +21,8 @@
 * __Duel:__ A registered user can challenge another registered user to solve the same quiz and declare the winner with the highest point.
 * __Leaderboard:__ Registered users can see their global ranking at their proficiency level.
 * __Daily Quest Streak:__ Registered users have a counter for the consequent days that they solved at least one quiz.
+
+
 NOTE:
 Glossary'de bazı yerler ayrıntılı olmuş olabilir. Sadeleşmeye gidilebilir.
 ## 🧱 1. Functional Requirements
