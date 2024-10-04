@@ -102,4 +102,4 @@ Additional notes:
 
 6. When creating a new quiz, correct answers should come from Lexvo (or the platform what you use) automatically. For the type 3 questions (matching a word with its sense), the wrong options also come from the Lexvo.
 
-7. Babel.net is OK to use.
+7. Babelnet.org is OK to use.
