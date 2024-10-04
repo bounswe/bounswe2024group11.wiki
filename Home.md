@@ -10,6 +10,8 @@ In any case, find the essential info below though 👇
 
 #### [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
 
+#### [Elicitation Questions](https://github.com/bounswe/bounswe2024group11/wiki/Elicitation-Questions)
+
 #### [Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Home)
 
 #### [User Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Home)
