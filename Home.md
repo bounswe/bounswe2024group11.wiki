@@ -16,7 +16,7 @@ In any case, find the essential info below though 👇
 
 #### [User Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Home)
 
-#### [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Home)
+#### [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)
 
 ## 🧑🏼‍💻 Contributors
 
