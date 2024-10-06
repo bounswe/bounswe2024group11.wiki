@@ -50,9 +50,22 @@ Sequence Diagrams illustrate the order of interactions between objects and compo
 ## **UI/UX Design**
 This task covers the process of creation of screens according the proceeding design steps that will constitute the overall application. It is important to note that this task is conducted just after the Software Design process. This work package completes the End of the Design Phase specified by our team.
 
-## **Task 4**
+## **Implementation**
+### Authentication
+This task involves implementing a secure user authentication system that manages user access and permissions. It includes creating functionalities for user registration, login, logout, and password management. The authentication process ensures that only authorized users can access specific parts of the system, protecting sensitive data and maintaining the integrity of the application.
+### Pages
+#### Profile Pages
+#### Quiz Pages
+#### Forum Pages
+### Semantic Search
+### Gamification
+### Test & Bugfixing
 
-## **Task 5**
+
+## **DevOps**
+### Initialization of CI/CD pipeline
+### First Deployment
+### Last Deployment
 
 # Milestones
 
