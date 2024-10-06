@@ -26,10 +26,11 @@ Upcoming App Logo and Project Name
 - [Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231-(CMPE451))
 - [Lab Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%232)
 - [Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%232-(CMPE451))
+- [Project Plan Meeting](https://github.com/bounswe/bounswe2024group11/wiki/Project-Planning-Meeting-Notes)
 
 ## 📍 Milestones
 
-- []()
+- [Customer Milestone #1](https://github.com/bounswe/bounswe2024group11/milestone/5)
 
 
 ## 📚 Resources
