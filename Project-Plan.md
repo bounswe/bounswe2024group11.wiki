@@ -15,11 +15,40 @@
 
 # Task Explanations
 
-## **Task 1**
+## **Requirements**
+### 1. Requirements Elicitation
+This sub-task involves engaging with customers to gather details about the project to better undestand the needs of the project. Detailed questions are asked to understand the end-users' needs, preferences, and expectations. 
 
-## **Task 2**
+[Requirements Elicitation](https://github.com/bounswe/bounswe2024group11/wiki/Elicitation-Questions)
+### 2. Software Requirements Specification (SRS)
+This sub-task involves creating a comprehensive document that outlines all the functional and non-functional requirements of the software. The SRS serves as a reference for designing, developing, and testing throughout the project.
 
-## **Task 3**
+[Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
+### 3. Project Planning
+This sub-task involves defining the overall project plan, including time and task assignments. It helps the team understand the project's scope and the sequence of activities required to complete it successfully.
+### 4. Scenarios
+This sub-task involves developing various scenarios to explore how the system should behave in different situations. Scenarios help in understanding user interactions and system responses under varying conditions.
+### 5. Mockups
+This sub-task involves creating visual representations of the application screens, providing a preliminary look at how the application will appear and function. Mockups serve as a valuable tool for visualizing the user interface and getting feedback before moving into the design and development stages.
+
+## **Software Design**
+This task covers where team creates UML Diagrams for different aspects of the project such as Use-Case, Class Diagrams, Sequence Diagrams for program behaviors. Here can be assessed as last point before the UI/UX Design.
+
+
+### 1. Use-Case Diagram
+This diagram models the system's functional requirements by outlining interactions between users and the system itself. It represents high-level functionalities and helps in understanding the scope of the system.
+
+
+### 2. Class Diagram
+The Class Diagram is a structural diagram that represents the static view of an application. It shows classes, their attributes, methods, and the relationships among the classes.
+
+
+### 3. Sequence Diagram
+Sequence Diagrams illustrate the order of interactions between objects and components in the system over time. They are essential for understanding how processes and communication flow in the system.
+
+
+## **UI/UX Design**
+This task covers the process of creation of screens according the proceeding design steps that will constitute the overall application. It is important to note that this task is conducted just after the Software Design process. This work package completes the End of the Design Phase specified by our team.
 
 ## **Task 4**
 
