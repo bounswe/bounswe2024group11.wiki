@@ -32,5 +32,7 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Backend                                                             |🟨   |🟨    |⬜ |⬜  |🟨   |🟥  |🟨   |⬜   |⬜ | 
 | Mobile                                                             |⬜   |⬜    |⬜ |🟥  |⬜   |⬜  |⬜   |⬜   |🟨 | 
 | Web                                                                |⬜   |⬜    |🟥 |⬜  |⬜   |⬜  |⬜   |🟨   |⬜ | 
-| W3C Standard                                                        |⬜   |⬜    |🟨 |⬜  |⬜   |⬜  |⬜   |🟥   |⬜ |            
+| W3C Standard                                                        |⬜   |⬜    |🟨 |⬜  |⬜   |⬜  |⬜   |🟥   |⬜ |
+| Class Diagrams                                                      |🟨   |🟨    |⬜ |⬜  |⬜   |🟥  |⬜   |⬜   |⬜ |                                                    
+| Use Case Diagrams                                                  |⬜   |⬜    |⬜ |⬜  |🟨   |⬜  |🟥   |⬜   |⬜ |           
 
