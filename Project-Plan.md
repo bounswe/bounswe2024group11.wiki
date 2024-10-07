@@ -1,17 +1,28 @@
 # Description 
-- This page displays how it is planned to proceed throughout the development process of Zenith App.
+- This page displays how it is planned to proceed throughout the development process of Zamazingo App.
 
 - For project plan tracking, ProjectLibre is mainly used and general scheme of the project is divided into subtasks.
 
 - Necessary charts describing the process and general partition tasks of projects are listed and explained at the bottom of this page.
 
-- You can find the ProjectLibre file of the project plan in our repository as named Zenith_Project_Plan.pod [here](https://github.com/bounswe/bounswe2024group11). 
+- You can find the ProjectLibre file of the project plan in our repository as named Project_Plan.pod [here](https://github.com/bounswe/bounswe2024group11). 
 
 # Project Plan Scheme (Gantt Chart & Network Chart)
 
 ## Gantt Chart 
+![Project_Plan-1](https://github.com/user-attachments/assets/f99a724d-a261-4c04-baff-9c59329d4d65)
+
+- Here general tasks and their corresponding sub-tasks are shown through the expected timeline of the project. It is important to note that there will be more detailed sub-tasks as the project is developed. There will be parts to be added and parts to be changed while implementing the app.
+- In order to catch expected deadlines required by CmpE451 course schedules, non-sequential tasks shall be executed in parallel and those tasks are displayed in Gantt Chart.
+- As an another important note, specified deadlines for tasks and overall project can show elastic behaviors as a result of CmpE451 Course's state of affairs throughout the semester. Therefore, deadlines for tasks include possible error margins for latencies, especially for implementation task. 
 
 ## Network Chart
+![Project_Plan_other-1](https://github.com/user-attachments/assets/6284cdc8-e0a6-4fda-88b0-10e2cc3997bd)
+
+- In Network Chart, dependencies among the general are displayed. 
+- Software Design and UI/UX tasks are not linked with sequential dependency since UI/UX Design task should start to be executed while Software Design task is in process as the team planned. 
+- For the implementation phase of the project, there will be three different teams for each branch and these teams will always be in contact through their development actions. Specification of the tasks these teams will perform is not displayed in the current project plan since design phase is still in progress.
+- Additional to requirements, design, and implementation phases, DevOps is also a part of the project planning. It will be one of the center aspects of the project.
 
 # Task Explanations
 
