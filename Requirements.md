@@ -66,18 +66,18 @@ Glossary'de bazı yerler ayrıntılı olmuş olabilir. Sadeleşmeye gidilebilir.
   <summary>1.1.3 Forum Requirements</summary>
 
 * 1.1.3.1 Registered users shall be able to create forum questions.
-* 1.1.3.1 Registered users shall be able to link keywords in the questions to the corresponding linked data source.
-* 1.1.3.2 Registered users shall be able to answer forum questions.
-* 1.1.3.3 Users shall be able to view any forum questions.
-* 1.1.3.4 Users shall be able to search forum questions semantically.
-* 1.1.3.5 Registered users should be able to upvote forum questions.
-* 1.1.3.6 Registered users should be able to downvote forum questions.
-* 1.1.3.5 Registered users should be able to upvote forum answers.
-* 1.1.3.5 Registered users should be able to downvote forum answers.
-* 1.1.3.7 Users should be able to view the number of upvotes and downvotes of forum questions and their answers.
-* 1.1.3.8 Registered users should be able to bookmark forum questions.
-* 1.1.3.9 Registered users should be able to unbookmark forum questions that they currently bookmark.
-* 1.1.3.10 Registered users shall be able to view a forum feed.
+* 1.1.3.2 Registered users shall be able to link keywords in the questions to the corresponding linked data source.
+* 1.1.3.3 Registered users shall be able to answer forum questions.
+* 1.1.3.4 Users shall be able to view any forum questions.
+* 1.1.3.5 Users shall be able to search forum questions semantically.
+* 1.1.3.6 Registered users should be able to upvote forum questions.
+* 1.1.3.7 Registered users should be able to downvote forum questions.
+* 1.1.3.8 Registered users should be able to upvote forum answers.
+* 1.1.3.9 Registered users should be able to downvote forum answers.
+* 1.1.3.10 Users should be able to view the number of upvotes and downvotes of forum questions and their answers.
+* 1.1.3.11 Registered users should be able to bookmark forum questions.
+* 1.1.3.12 Registered users should be able to unbookmark forum questions that they currently bookmark.
+* 1.1.3.13 Registered users shall be able to view a forum feed.
 
 </details>
 
