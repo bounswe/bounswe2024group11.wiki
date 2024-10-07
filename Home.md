@@ -50,6 +50,7 @@ In any case, find the essential info below though 👇
 | 2024-10-01 | [Lab Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%232) |
 | 2024-10-04 | [Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%232-(CMPE451)) |
 | 2024-10-05 | [Project Plan Meeting](https://github.com/bounswe/bounswe2024group11/wiki/Project-Planning-Meeting-Notes) |
+| 2024-10-07 | [Frontend Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Frontend-Meeting-%231-(CMPE451)) |
 
 ## 📚 Resources
 
