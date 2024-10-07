@@ -109,11 +109,40 @@ Glossary'de bazı yerler ayrıntılı olmuş olabilir. Sadeleşmeye gidilebilir.
 
 </details>
 
+
 ## ✨ 2. Non-functional Requirements
 
-* 2.1 W3C
-* 2.2 The platform should comply with EU's General Data Protection Regulation (GDPR) and Turkiye Republic's Kişisel Verileri Koruma Kanunu (KVKK).
-* 2.3 The platform shall be mobile compatible.
-* 2.4 The platform shall comply with all major Chromium-based and Webkit-based browsers.
+### 2.1 Web Standards & Guidelines
 
-<!--- 3. Additional notes for future (will be deleted) --->
+* 2.1.1 All interactive elements within the web application, such as buttons, links, and form controls, shall comply with the [WAI-ARIA 1.2 Standards](https://www.w3.org/TR/wai-aria-1.2/). 
+
+> This includes, but is not limited to, the appropriate use of role, aria-label, aria-describedby, and other ARIA attributes to enhance accessibility for screen readers and assistive technologies. For instance, in the quiz application, each interactive question option should be assigned a role="radio" to indicate its function to users with screen readers.
+
+* 2.1.2 All static content, whether user-generated or not, shall adhere to the [WCAG 2.1 Standards](https://www.w3.org/TR/WCAG21/). 
+> This includes meeting the guidelines for text alternatives, color contrast, keyboard navigation, and focus states to ensure that all users, including those with disabilities, can perceive, understand, navigate, and interact with the content effectively. For instance, all images should have descriptive alt text, and links should provide clear context even when read out of sequence.
+
+* 2.1.3 All vector images used in the web application shall comply with the [Scalable Vector Graphics (SVG) 2 Standards](https://www.w3.org/TR/SVG2/).
+
+> This includes ensuring that SVGs are accessible, scalable, and properly optimized for performance.  For instance, each SVG should include a <title> element that describes the graphic's purpose, making it accessible to screen readers, and use viewBox to maintain proper scaling across different screen sizes.
+
+### 2.2 Data & Privacy
+
+* 2.2.1 The platform shall comply with the [General Data Protection Regulation (GDPR)](https://gdpr.eu/) requirements to ensure that all personal data is processed lawfully, transparently, and for a specific purpose. This includes obtaining explicit user consent before collecting personal data and providing users with the ability to access, modify, or delete their information.
+
+* 2.2.2 The platform shall adhere to the [Law on the Protection of Personal Data (KVKK)](https://kvkk.gov.tr/) to safeguard user data in accordance with Turkish data protection regulations. This includes ensuring data minimization, accuracy, and implementing appropriate security measures to prevent unauthorized access or breaches.
+
+* 2.2.3 The platform shall provide clear and concise privacy policies that explain how user data is collected, stored, processed, and shared.
+
+
+### 2.3 Compatibility
+
+* 2.3.1 The platform shall be fully compatible with mobile devices, ensuring that the user interface is responsive and adaptable to various screen sizes and orientations, including smartphones and tablets.
+
+* 2.3.2 The web application shall support cross-browser compatibility, functioning correctly on the latest versions of all major browsers, including Google Chrome, Mozilla Firefox, Safari, Microsoft Edge, and Opera of the respected latest versions on the date of 01.01.2024.
+
+* 2.3.3 The platform shall be optimized for performance on both desktop and mobile devices, ensuring fast load times and smooth interactions even on slower network connections (e.g., 3G or 4G).
+
+* 2.3.4 The web application shall support accessibility tools and technologies, including screen readers, keyboard navigation, and voice recognition software, to ensure a seamless experience for users with disabilities.
+
+* 2.3.5 The platform shall be compatible with different operating systems, including but not limited to Windows, macOS, iOS, and Android, to maximize reach and usability across different devices.
+
