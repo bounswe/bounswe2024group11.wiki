@@ -57,4 +57,26 @@ Ali Overby is a middle schooler passionate about cars. He enjoys learning in fun
 
 ## Mock-ups
 
-> SOON
+#### Get in Quiz Page
+
+![#1 Small](https://github.com/user-attachments/assets/dc27b79e-bfc2-4b88-9746-ea51a4de0c6a)
+
+#### Select one with a good rating
+
+![#2 Small](https://github.com/user-attachments/assets/1ae9f325-9c48-48b8-ae52-43de607928a0)
+
+#### Take the quiz
+
+![#3 Small](https://github.com/user-attachments/assets/0f50721c-f053-473f-a48f-da7014ad91e4)
+
+#### See the result
+
+![#4 Small](https://github.com/user-attachments/assets/169d1ffb-4e6d-48ea-aa75-ac16a75ab547)
+
+#### Review the quiz
+
+![#5 Small](https://github.com/user-attachments/assets/b19b1897-6c7f-445b-95c1-859f4faa8e15)
+
+#### Rate the quiz
+
+![#6 Small](https://github.com/user-attachments/assets/bd54dc48-1b70-4814-9d0c-a8010b8114fe)
