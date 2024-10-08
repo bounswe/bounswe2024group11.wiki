@@ -1,5 +1,7 @@
 # Explore & Register 
 
+![photo](https://plus.unsplash.com/premium_photo-1658506724186-63a705425f89?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
+
 ## Persona & Story
 
 Alex Johnson is a university student passionate about learning new languages, especially those spoken in regions he plans to visit one day. He has a busy schedule with classes and a part-time job, so he often studies during short breaks between his commitments. Alex has tried several language-learning apps before, but he often felt they lacked interactive features and a strong community. Recently, a friend mentioned a new app that combines language quizzes with community-driven forums for discussion and practice. Alex is interested but hesitant to register without first exploring the app's features, as he has encountered platforms in the past that didn't live up to his expectations.
