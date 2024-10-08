@@ -45,8 +45,8 @@
 
 |    | Action     | Responsible | Deadline  |
 |----|------------|-------------|-----------|
-| 1  | Updating project plan.  | TBD   | Oct 8, 23:59 |
-| 2  | Updating requirements.  | TBD  | Oct 8, 23:59 |
+| 1  | Updating project plan.  | Muhammet Emin Çiftçi - Ceydanur Şen - Muhammed Emin Arayıcı   | Oct 8, 23:59 |
+| 2  | Updating requirements.  | Muhammed Emin Arayıcı  | Oct 8, 23:59 |
 | 3  | Documenting the meeting notes.  | Yunus Kağan Aydın   | Oct 4, 23:59 |
 
 ##  📝 Additional Notes
