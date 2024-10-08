@@ -1,0 +1,53 @@
+# Explore & Register 
+
+## Persona & Story
+
+Alex Johnson is a university student passionate about learning new languages, especially those spoken in regions he plans to visit one day. He has a busy schedule with classes and a part-time job, so he often studies during short breaks between his commitments. Alex has tried several language-learning apps before, but he often felt they lacked interactive features and a strong community. Recently, a friend mentioned a new app that combines language quizzes with community-driven forums for discussion and practice. Alex is interested but hesitant to register without first exploring the app's features, as he has encountered platforms in the past that didn't live up to his expectations.
+
+### Goals
+
+- Alex wants to explore the forum to see if there are any engaging discussions or questions related to the languages he's interested in learning.
+- He wants to check if there are quizzes available for his target languages to gauge his skill level.
+- If he finds the content valuable, he plans to register on the platform.
+- He wants to ensure that the login process is straightforward and that his account is secure.
+
+
+### Pre-conditions
+
+- None, as Alex is visiting the platform for the first time.
+
+## Scenario
+
+- Forum Page
+> Alex lands on the forum page and browses through the latest discussions. He spots a question about learning the nuances of French idioms, a language he's currently studying.
+
+- Get in a Forum Question
+> He clicks on the question to read the discussion thread and finds several interesting tips and explanations from native speakers and language enthusiasts. He likes how active and helpful the community is.
+
+- Quizzes Page
+> Curious to test his knowledge, Alex navigates to the quizzes page to see what language-related quizzes are available.
+
+- Search for a Quiz Tag 
+> He searches for a quiz tag related to "French vocabulary" to check if there are any quizzes that match his current learning level.
+
+- See Quizzes, Press “Take Quiz”
+> He finds a quiz titled "Test Your French Vocabulary: Intermediate Level" and clicks "Take Quiz" to challenge himself.
+
+- Register Page
+> Since he is not a registered user yet, he has to register to take the quiz. He is convinced to sign up. He enters his personal details on the registration page, hoping to unlock more features and connect with fellow language learners.
+
+- Log in Page
+> After completing the registration, Alex logs into the app seamlessly.
+
+---
+
+### Requirements Covered
+
+- 1.1.1.1 Users shall be able to register the system.
+- 1.1.1.2 Registered users shall be able to log in to the system.
+- 1.1.2.6 Users shall be able to view any quizzes.
+- 1.1.2.10 Users should be able to search quizzes semantically.
+
+### Mockups
+
+> SOON
