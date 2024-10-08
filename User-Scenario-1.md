@@ -9,7 +9,7 @@ Alex Johnson is a university student passionate about learning new languages, es
 ### Goals
 
 - Alex wants to explore the forum to see if there are any engaging discussions or questions related to the languages he's interested in learning.
-- He wants to check if there are quizzes available for his target languages to gauge his skill level.
+- He wants to check if there are quizzes available for his interests to increase his Turkish level.
 - If he finds the content valuable, he plans to register on the platform.
 - He wants to ensure that the login process is straightforward and that his account is secure.
 
@@ -21,7 +21,7 @@ Alex Johnson is a university student passionate about learning new languages, es
 ## Scenario
 
 - Get in the Forum Page
-> Alex lands on the forum page and browses through the latest discussions. He spots a question about learning the nuances of French idioms, a language he's currently studying.
+> Alex lands on the forum page and browses through the latest discussions. He spots a question about learning the nuances of Turkish idioms, a language he's currently studying.
 
 - Get in a Forum Question
 > He clicks on the question to read the discussion thread and finds several interesting tips and explanations from native speakers and language enthusiasts. He likes how active and helpful the community is.
@@ -30,10 +30,10 @@ Alex Johnson is a university student passionate about learning new languages, es
 > Curious to test his knowledge, Alex navigates to the quizzes page to see what language-related quizzes are available.
 
 - Search for a Quiz Tag 
-> He searches for a quiz tag related to "French vocabulary" to check if there are any quizzes that match his current learning level.
+> He searches for a quiz tag related to "Cycling" to check if there are any quizzes that match his current learning level.
 
 - See Resultant Quizzes
-> He finds a quiz titled "Test Your French Vocabulary: Intermediate Level"
+> He finds a quiz titled "Test Your Turkish Vocabulary: Cycling (Intermediate Level)"
 
 - Press “Take Quiz”
 > Clicks "Take Quiz" to challenge himself just to find out he cannot take the quiz without registering.
