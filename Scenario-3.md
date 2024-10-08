@@ -5,13 +5,6 @@
 ![image](https://github.com/bounswe/bounswe2024group11/assets/95296467/3f07b87d-d511-4b34-a697-95a017e7f279)
 -->
 
-Quiz Page
-Select one with a good rating
-Solve questions
-See the result
-Rate the quiz (3/5)
-Review questions. 
-
 Ali Overby is a middle schooler passionate about cars. He enjoys learning in fun, engaging ways, preferring apps that feel like games. Focused on improving his English skills, he dreams of reading and discussing cars globally. He picks quizzes with high ratings for enjoyment but gets frustrated by mistakes, immediately reviewing and correcting them. Ali is motivated by progress, seeking improvement with each use, and enjoys challenging himself to achieve better results.
 
 ## Goals 
@@ -48,21 +41,15 @@ Ali Overby is a middle schooler passionate about cars. He enjoys learning in fun
 
 ## Acceptance Criteria 
 
-- 1.1.1.1 Users shall be able to register the system by providing a username, email, and password.
-
-- 1.1.1.4 Registered users shall be able to delete their accounts.
-
-- 1.1.2.1.3 Users shall be able to see the author of the post.
-
-- 1.1.2.2.1 Users shall be able to see how many people have liked the post.
-
-- 1.1.2.2.2 Users shall be able to see who liked the post.
-
-- 1.1.3.2.1 Users shall be able to search in the posts.
+- 1.1.2.6 Users shall be able to view any quizzes.
+- 1.1.2.7 Registered users shall be able to take quizzes only at their difficulty levels.
+- 1.1.2.8 Registered users shall be able to see previous quizzes they took.
+- 1.1.2.11 Registered users should be able to rate the quizzes they took.
+- 1.1.2.12 Registered users shall be able to see the creator of quizzes.
+- 1.1.2.13 Registered users shall be able to view a quiz feed.
+- 1.2.1.2 The system shall give users scores based on the number of questions answered correctly in each quiz.
 
 
-<!--
 ## Mock-ups
 
-MOCKUPS HERE
--->
+> SOON
