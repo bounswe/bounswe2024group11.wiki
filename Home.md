@@ -24,6 +24,8 @@ In any case, find the essential info below though 👇
 
 #### [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)
 
+#### [UML Use Case Diagram](https://github.com/bounswe/bounswe2024group11/wiki/UML-Use-Case-Diagram)
+
 #### [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)
 
 ## 🧑🏼‍💻 Contributors
