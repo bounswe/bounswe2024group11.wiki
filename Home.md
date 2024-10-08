@@ -14,7 +14,7 @@ In any case, find the essential info below though 👇
 
 #### [Mockup Screens](https://github.com/bounswe/bounswe2024group11/wiki/Home)
 
-#### [Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Home)
+#### Scenario 1
 
 #### Scenario 2
 
