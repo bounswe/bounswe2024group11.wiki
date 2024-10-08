@@ -55,10 +55,12 @@ Glossary'de bazı yerler ayrıntılı olmuş olabilir. Sadeleşmeye gidilebilir.
 * 1.1.2.5 Registered users shall be able to edit difficulty levels, titles, descriptions, and tags of the quizzes created by themselves.
 * 1.1.2.6 Users shall be able to view any quizzes.
 * 1.1.2.7 Registered users shall be able to take quizzes only at their difficulty levels.
-* 1.1.2.8 Users should be able to search quizzes semantically.
-* 1.1.2.9 Registered users should be able to rate the quizzes they took.
-* 1.1.2.10 Registered users shall be able to see the creator of quizzes.
-* 1.1.2.11 Registered users shall be able to view a quiz feed.
+* 1.1.2.8 Registered users shall be able to see previous quizzes they took.
+* 1.1.2.9 Registered users should be able to see their global ranking at their proficiency level.
+* 1.1.2.10 Users should be able to search quizzes semantically.
+* 1.1.2.11 Registered users should be able to rate the quizzes they took.
+* 1.1.2.12 Registered users shall be able to see the creator of quizzes.
+* 1.1.2.13 Registered users shall be able to view a quiz feed.
 
 </details>
 
@@ -97,8 +99,9 @@ Glossary'de bazı yerler ayrıntılı olmuş olabilir. Sadeleşmeye gidilebilir.
 <details>
   <summary>1.2.1 Gamification Requirements</summary>
 
-* 1.2.1.1 The system should give users badges.
-* 1.2.1.2 The system should give users scores based on the number of questions answered correctly in each quiz.
+* 1.2.1.1 The system shall give users badges.
+* 1.2.1.2 The system shall give users scores based on the number of questions answered correctly in each quiz.
+* 1.2.1.3 The system should have a mascot.
 
 </details>
 
