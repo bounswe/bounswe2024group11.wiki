@@ -55,4 +55,21 @@ Alex Johnson is a university student passionate about learning new languages, es
 
 ### Mockups
 
-> SOON
+![IMG_9545](https://github.com/user-attachments/assets/f47630da-fda9-449e-ac37-4bc8ff129c43)
+
+
+> Get in the Forum Page
+
+> Get in a Forum Question
+
+> Get in Quizzes Page
+
+> Search for a Quiz Tag 
+
+> See Resultant Quizzes
+
+> Press “Take Quiz”
+
+> Register to the application
+
+> Log in to the app
