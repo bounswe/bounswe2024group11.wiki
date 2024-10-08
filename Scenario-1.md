@@ -20,28 +20,28 @@ Alex Johnson is a university student passionate about learning new languages, es
 
 ## Scenario
 
-- Get in the Forum Page
+#### Get in the Forum Page
 > Alex lands on the forum page and browses through the latest discussions. He spots a question about learning the nuances of Turkish idioms, a language he's currently studying.
 
-- Get in a Forum Question
+#### Get in a Forum Question
 > He clicks on the question to read the discussion thread and finds several interesting tips and explanations from native speakers and language enthusiasts. He likes how active and helpful the community is.
 
-- Get in Quizzes Page
+#### Get in Quizzes Page
 > Curious to test his knowledge, Alex navigates to the quizzes page to see what language-related quizzes are available.
 
-- Search for a Quiz Tag 
+#### Search for a Quiz Tag 
 > He searches for a quiz tag related to "Cycling" to check if there are any quizzes that match his current learning level.
 
-- See Resultant Quizzes
+#### See Resultant Quizzes
 > He finds a quiz titled "Test Your Turkish Vocabulary: Cycling (Intermediate Level)"
 
-- Press “Take Quiz”
+#### Press “Take Quiz”
 > Clicks "Take Quiz" to challenge himself just to find out he cannot take the quiz without registering.
 
-- Get in Register Page
+#### Register to the application
 > He has already been convinced to sign up. He enters his personal details on the registration page, hoping to unlock more features and connect with fellow language learners.
 
-- Log in Page
+#### Log in to the app
 > After completing the registration, Alex logs into the app seamlessly.
 
 ---
