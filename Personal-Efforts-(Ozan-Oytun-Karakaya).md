@@ -10,3 +10,8 @@
 |-----------------------------------------------------------|-----------|----------------|------------|
 | [Reviewed SRS](https://github.com/bounswe/bounswe2024group11/issues/471) and noted few elicitation questions. | General | 1 hour | 1 hour |
 | Discussed elicitation questions and requirements with customer and [modified](https://github.com/bounswe/bounswe2024group11/issues/479) Elicitation Questions [page](https://github.com/bounswe/bounswe2024group11/wiki/Elicitation-Questions). | General, Repo | 1 hour | 2 hours |
+
+## Week 3: October, 7-13
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Created User Scenario 4 & 5 during lab meeting 3. | Design, Repo | 2 hours | 2 hours |
