@@ -20,23 +20,26 @@ Alex Johnson is a university student passionate about learning new languages, es
 
 ## Scenario
 
-- Forum Page
+- Get in the Forum Page
 > Alex lands on the forum page and browses through the latest discussions. He spots a question about learning the nuances of French idioms, a language he's currently studying.
 
 - Get in a Forum Question
 > He clicks on the question to read the discussion thread and finds several interesting tips and explanations from native speakers and language enthusiasts. He likes how active and helpful the community is.
 
-- Quizzes Page
+- Get in Quizzes Page
 > Curious to test his knowledge, Alex navigates to the quizzes page to see what language-related quizzes are available.
 
 - Search for a Quiz Tag 
 > He searches for a quiz tag related to "French vocabulary" to check if there are any quizzes that match his current learning level.
 
-- See Quizzes, Press “Take Quiz”
-> He finds a quiz titled "Test Your French Vocabulary: Intermediate Level" and clicks "Take Quiz" to challenge himself.
+- See Resultant Quizzes
+> He finds a quiz titled "Test Your French Vocabulary: Intermediate Level"
 
-- Register Page
-> Since he is not a registered user yet, he has to register to take the quiz. He is convinced to sign up. He enters his personal details on the registration page, hoping to unlock more features and connect with fellow language learners.
+- Press “Take Quiz”
+> Clicks "Take Quiz" to challenge himself just to find out he cannot take the quiz without registering.
+
+- Get in Register Page
+> He has already been convinced to sign up. He enters his personal details on the registration page, hoping to unlock more features and connect with fellow language learners.
 
 - Log in Page
 > After completing the registration, Alex logs into the app seamlessly.
