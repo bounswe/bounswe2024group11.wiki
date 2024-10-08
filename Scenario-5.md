@@ -57,4 +57,4 @@ Vince is a gymnast in his university's sports club and he visits Bogazici Univer
 
 ### Mockups
 
-> SOON
+![mock1](https://github.com/user-attachments/assets/4ec3d405-4599-45ad-b67a-112b44b02e3c)
