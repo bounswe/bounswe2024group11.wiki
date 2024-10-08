@@ -25,19 +25,24 @@ Ali Overby is a middle schooler passionate about cars. He enjoys learning in fun
 
 ## Scenario
 
-- Ali opens the app and goes to the quiz feed to find an interesting quiz to take.
+#### Get in Quiz Page
+> Ali opens the app and goes to the quiz feed to find an interesting quiz to take.
 
-- After scrolling through the quizzes, he finds one with a high rating and taps on it.
+#### Select one with a good rating
+> After scrolling through the quizzes, he finds one with a high rating and taps on it.
 
-- Ali starts solving the questions, carefully reading each one and answering to the best of his ability.
+#### Take the quiz
+> Ali starts solving the questions, carefully reading each one and answering to the best of his ability.
 
-- Once he completes the quiz, Ali views his results to see how well he did.
+#### See the result
+> Once he completes the quiz, Ali views his results to see how well he did.
 
-- He notices he made a few mistakes, so he reviews each mistake, reads the correct answers, and makes sure he understands them.
+#### Review the quiz
+> He notices he made a few mistakes, so he reviews each mistake, reads the correct answers, and makes sure he understands them.
 
-- After reviewing his performance, Ali rates the quiz out of 5 stars based on how much fun he had and how helpful it was.
+#### Rate the quiz
+> After reviewing his performance, Ali rates the quiz out of 5 stars based on how much fun he had and how helpful it was.
 
-- Feeling like he learned something new, Ali is ready to take on another quiz to continue improving his English skills.
 
 ## Acceptance Criteria 
 
