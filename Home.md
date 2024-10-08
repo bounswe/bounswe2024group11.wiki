@@ -48,7 +48,7 @@ In any case, find the essential info below though 👇
 |------------|----------------------------------------------------------|
 | 2024-09-24 | [Lab Report #1](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%231) |
 | 2024-10-01 | [Lab Report #2](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%232) |
-| 2024-10-08 | [Lab Report #2](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%233) |
+| 2024-10-08 | [Lab Report #3](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%233) |
 
 ## 📆 Meeting Notes
 
