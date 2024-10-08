@@ -13,7 +13,7 @@ This is a Software Requirements Specification document for CMPE451 class. The pr
 * __Tag:__ A tag is one or multiple words with a unique Linked Data ID. 
 * __User:__ A user is anyone regardless of being registered.
 * __Registered User:__ A registered user is anyone who has an account with a unique username. They register with a username and a password. They log in with their username and password.
-* __Profile:__ A profile is where users can see each others' biographies, badges, proficiency levels, followers, followings, the quizzes that they created, and the forum questions or answers that they posted. Registered users can also see their own duels and bookmarked forum questions and quizzes. (profile'ın bu kadar ayrıntılı olmasına gerek yok)
+* __Profile:__ A profile is where users can see each others' biographies, badges, proficiency levels, followers, followings, the quizzes that they created, and the forum questions or answers that they posted. Registered users can also see their own duels and bookmarked forum questions and quizzes. <!--(profile'ın bu kadar ayrıntılı olmasına gerek yok)-->
 * __Badge:__ A badge is a reward that is given to registered users when they achieve a milestone.
 * __Proficiency Level:__ Proficiency levels show users' and quizzes difficulty level as beginner (A), intermediate (B), and advanced (C). They are used to match users with their level of quizzes.
 * __Forum Feed:__ A forum feed is where users see newly posted forum questions. There are 2 types of forum feeds: 1) users see newly posted questions, 2) Registered users see questions of their following users and following tags.
@@ -22,9 +22,11 @@ This is a Software Requirements Specification document for CMPE451 class. The pr
 * __Leaderboard:__ Registered users can see their global ranking at their proficiency level.
 * __Daily Quest Streak:__ Registered users have a counter for the consequent days that they solved at least one quiz.
 
-
+<!--
 NOTE:
 Glossary'de bazı yerler ayrıntılı olmuş olabilir. Sadeleşmeye gidilebilir.
+-->
+
 ## 🧱 1. Functional Requirements
 
 ### 1.1 User Requirements
