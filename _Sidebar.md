@@ -33,6 +33,16 @@ Upcoming App Logo and Project Name
 
 - [Customer Milestone #1](https://github.com/bounswe/bounswe2024group11/milestone/5)
 
+## 📚 User Scenarios
+- [User Scenario 1 - Explore and Register](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1)
+- [User Scenario 2 - Search for a Quiz & Create a Quiz](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2)
+- [User Scenario 3 - Take & Review a Quiz](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3)
+- [User Scenario 4 - Search Forum & Bookmark & Upvote & Answer](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4)
+- [User Scenario 5 - User Badges ](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)
+- [User Scenario Template](https://github.com/bounswe/bounswe2024group11/wiki/User-Scenario-Template)
+
+
+
 
 ## 📚 Resources
 
