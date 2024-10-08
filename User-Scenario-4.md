@@ -1,4 +1,4 @@
-# Explore & Register 
+# Search Forum & Bookmark & Upvote & Answer
 
 ## Persona & Story
 
@@ -10,7 +10,7 @@ Kadriye is a business analyst from Ankara. She’s been using a Turkish-to-Engli
 
 - Kadriye wants to search among questions on forum by providing related keywords.
 - Kadriye wants to bookmark a forum question after getting into the related question.
-- Kadriye wants to upvote/downvote an answer of a forum question.
+- Kadriye wants to upvote an answer of a forum question.
 - Kadriye wants to create an answer for a forum question.
 
 ### Pre-conditions
@@ -42,7 +42,6 @@ Kadriye is a business analyst from Ankara. She’s been using a Turkish-to-Engli
 - 1.1.3.4 Users shall be able to view any forum questions.
 - 1.1.3.5 Users shall be able to search forum questions semantically.
 - 1.1.3.8 Registered users should be able to upvote forum answers.
-- 1.1.3.9 Registered users should be able to downvote forum answers.
 - 1.1.3.11 Registered users should be able to bookmark forum questions.
 
 ### Mockups
