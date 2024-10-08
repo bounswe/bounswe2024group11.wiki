@@ -13,17 +13,17 @@
 
 ## Scenario
 
-### Step 1
+- Step 1
 
-P1
+> Details (Optional)
 
-### Step 2
+- Step 2
 
-P2
+> Details (Optional)
 
-### Step 3
+- Step 3
 
-P3
+> Details (Optional)
 
 ---
 
