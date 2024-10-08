@@ -51,4 +51,4 @@ In order to make his lectures more appealing and measure his students' knowledge
 
 ### Mockups
 
-> SOON
+![Screenshot from 2024-10-08 16-45-22](https://github.com/user-attachments/assets/e8c5ecf2-bd7f-400f-bc5c-1dcc165ee0a5)
