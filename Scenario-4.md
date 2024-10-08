@@ -46,4 +46,4 @@ Kadriye is a business analyst from Ankara. She’s been using a Turkish-to-Engli
 
 ### Mockups
 
-> SOON
+![mock2](https://github.com/user-attachments/assets/04b0e1ff-fff3-429b-80f6-96fb1a7348fa)
