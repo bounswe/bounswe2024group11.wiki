@@ -16,7 +16,7 @@ In any case, find the essential info below though 👇
 
 #### Scenario 1
 
-#### Scenario 2
+#### [Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/User-Scenario-2)
 
 #### [Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3)
 
