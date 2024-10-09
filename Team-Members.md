@@ -91,7 +91,7 @@
 ### Ümit Can Evleksiz
 
 <p align="left">
-<img src="https://uploads.audi-mediacenter.com/system/production/media/106752/images/f7f5fc4907a3576fda61c8f90ff2236dd6df610f/A218485_web_2880.jpg?1698489249" width="240"/>
+<img src="https://www.aracbul.com/storage/107375/conversions/audi-a8-l-2019-gBig.webp" width="240"/>
 </p>
 
 [🧑🏼‍💻 Bio Page](https://github.com/bounswe/bounswe2024group11/wiki/%C3%9Cmit-Can-Evleksiz) | [⚡️ Personal Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(%C3%9Cmit-Can-Evleksiz)) | [Github](https://www.github.com/umitcan07) | [LinkedIn](https://www.linkedin.com/in/umitcanevleksiz/)
