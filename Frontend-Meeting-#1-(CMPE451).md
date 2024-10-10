@@ -45,7 +45,7 @@
 | 2  | Writing scenarios.  | Hasan Kerem Şeker - Muhammed Emin Arayıcı - Ümit Can Evleksiz - Yunus Kağan Aydın  | Oct 10, 23:59 |
 | 3  | Creating user interfaces from scenarios.  |  Hasan Kerem Şeker - Muhammed Emin Arayıcı - Ümit Can Evleksiz - Yunus Kağan Aydın  | Oct 13, 23:59 | 
 | 4  | Modifying user requirements by additions.   | Muhammed Emin Arayıcı   | Oct 10, 23:59 | 
-| 5  | Changing gamification requirements to "shall". Additions can be made.  | TBD   | Oct 10, 23:59 |  
+| 5  | Changing gamification requirements to "shall". Additions can be made.  | Muhammed Emin Arayıcı   | Oct 10, 23:59 |  
 | 6  | Drawing quiz icon and forum icon. | TBD   | Oct 10, 23:59  | 
 | 7  | Documenting the Frontend Meeting #1 notes. | Yunus Kağan Aydın   | Oct 7, 23:59 |
 
