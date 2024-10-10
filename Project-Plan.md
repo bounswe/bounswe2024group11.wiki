@@ -80,12 +80,121 @@ This task involves implementing a secure user authentication system that manages
 
 # Milestones
 
+## Dev Milestone 1
+
+Date: 11/10/2024
+
+This milestone covers the Software Requirements Specification (SRS) phase. 
+
+Deliverables of this milestone:
+* 1. Project requirements
+* 2. Elicitation questions for requirements
+* 3. Project Plan
+* 4. Scenarios
+* 5. Mockups
+
+## Dev Milestone 2
+
+Date: 18/10/2024
+
+This milestone covers the design phase, which consists of software design and UI/UX design.
+
+Deliverables of this milestone:
+
+* 1. UML Diagrams
+  * 1.1. Use Case Diagram
+  * 1.2. Class Diagram
+  * 1.3. Sequence Diagram
+* 2. UI/UX Design
+
 ## Customer Milestone 1
 
-## Group Milestone 1
+Date: 22/10/2024
+
+This milestone covers Dev Milestone 1, Dev Milestone 2, and some basic implementation from Dev Milestone 3.
+
+Deliverables of this milestone:
+
+* 1. Project requirements
+* 2. Elicitation questions for requirements
+* 3. Project Plan
+* 4. Scenarios
+* 5. Mockups
+* 6. UML Diagrams
+  * 6.1. Use Case Diagram
+  * 6.2. Class Diagram
+  * 6.3. Sequence Diagram
+* 7. UI/UX Design
+* 8. Authentication (simple login & registration)
+* 9. Basic web & mobile screens with mock data
+
+## Dev Milestone 3
+
+Date: 28/10/2024
+
+This milestone covers the first deployment.
+
+Deliverables of this milestone:
+
+* 1. Authentication (simple login & registration)
+* 2. A working CI/CD pipeline
+* 3. Deployed web application & ready to use Android application
+
+## Dev Milestone 4
+
+Date: [Tentative] 20/11/2024
+
+This milestone covers the basic MVP-level application.
+
+Deliverables of this milestone:
+
+* 1. Core quiz features
+* 2. Core forum features
+* 3. Simple semantic search for quizzes & forum questions
+* 4. Fair implementation of gamification elements
+* 5. Deployed web application & ready to use Android application
 
 ## Customer Milestone 2
 
-## Group Milestone 2
+Date: 26/11/2024
+
+This milestone basically covers Dev Milestone 4 and some profile features.
+
+Deliverables of this milestone:
+
+* 1. Core quiz features
+* 2. Core forum features
+* 3. Core profile features & simple user-to-user interactions
+* 4. Simple semantic search for quizzes & forum questions
+* 5. Fair implementation of gamification elements
+* 6. Deployed web application & ready to use Android application
+
+## Dev Milestone 5
+
+Date: 05/12/2024
+
+This milestone covers the implementation of the complete set of features of the application, which may have bugs.
+
+Deliverables of this milestone:
+
+* 1. Quiz features
+* 2. Forum features
+* 3. Profile features & user-to-user interactions
+* 4. Semantic search for quizzes & forum questions
+* 5. Gamification
+* 6. Deployed web application & ready to use Android application
 
 ## Customer Milestone 3
+
+Date: 17/12/2024
+
+This milestone covers the complete implementation of the application, including testing & bug fixing steps.
+
+Deliverables of this milestone:
+
+* 1. Quiz features
+* 2. Forum features
+* 3. Profile features & user-to-user interactions
+* 4. Semantic search for quizzes & forum questions
+* 5. Gamification
+* 6. Deployed web application & ready to use Android application
