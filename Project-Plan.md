@@ -39,8 +39,20 @@ This sub-task involves creating a comprehensive document that outlines all the f
 This sub-task involves defining the overall project plan, including time and task assignments. It helps the team understand the project's scope and the sequence of activities required to complete it successfully.
 ### 4. Scenarios
 This sub-task involves developing various scenarios to explore how the system should behave in different situations. Scenarios help in understanding user interactions and system responses under varying conditions.
+
+[Scenario-1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1)
+
+[Scenario-2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2)
+
+[Scenario-3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3)
+
+[Scenario-4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4)
+
+[Scenario-5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)
 ### 5. Mockups
 This sub-task involves creating visual representations of the application screens, providing a preliminary look at how the application will appear and function. Mockups serve as a valuable tool for visualizing the user interface and getting feedback before moving into the design and development stages.
+Mockups can be seen under every related scenario.
+
 
 ## **Software Design**
 This task covers where team creates UML Diagrams for different aspects of the project such as Use-Case, Class Diagrams, Sequence Diagrams for program behaviors. Here can be assessed as last point before the UI/UX Design.
@@ -49,9 +61,14 @@ This task covers where team creates UML Diagrams for different aspects of the pr
 ### 1. Use-Case Diagram
 This diagram models the system's functional requirements by outlining interactions between users and the system itself. It represents high-level functionalities and helps in understanding the scope of the system.
 
+[Use-Case Diagram](https://github.com/bounswe/bounswe2024group11/wiki/UML-Use-Case-Diagram)
+
 
 ### 2. Class Diagram
 The Class Diagram is a structural diagram that represents the static view of an application. It shows classes, their attributes, methods, and the relationships among the classes.
+
+[Class Diagram](https://github.com/bounswe/bounswe2024group11/wiki/Class-Diagrams)
+
 
 
 ### 3. Sequence Diagram
@@ -65,18 +82,29 @@ This task covers the process of creation of screens according the proceeding des
 ### Authentication
 This task involves implementing a secure user authentication system that manages user access and permissions. It includes creating functionalities for user registration, login, logout, and password management. The authentication process ensures that only authorized users can access specific parts of the system, protecting sensitive data and maintaining the integrity of the application.
 ### Pages
+This section of the project involves creating the core pages and functionalities of the Zamazingo App. Each page corresponds to a specific feature or section of the app that users will interact with.
 #### Profile Pages
+This task involves implementing profile pages which allow users to view and manage their personal information, preferences, and activities. These pages will likely include options for editing personal details, uploading profile pictures, and displaying user statistics (e.g., quiz performance, badges, or gamification levels).
 #### Quiz Pages
+This task involves developing the core quiz functionality and interface for users to take quizzes. The quiz pages are one of the central features of the Zamazingo App, where users can participate in quizzes, create new ones, and view results.
 #### Forum Pages
+This task involves building forum pages which are designed to facilitate discussions between users. These pages allow users to ask questions, share knowledge, and discuss topics related to quizzes and learning. 
 ### Semantic Search
+This task involves implementing semantic search functionality which will improve the relevance and accuracy of search results in both quizzes and the forum. Unlike traditional keyword-based search, semantic search understands the context and meaning behind the user's input. Linked data will be used to achieve this sub-task.
 ### Gamification
+Gamification is a crucial part of the app, designed to increase user engagement by rewarding their activity and participation. The goal is to make learning and interaction more enjoyable by incorporating game-like elements.
 ### Test & Bugfixing
+This task involves to be ensure thorough testing of all features and resolve any bugs before deployment.
 
 
 ## **DevOps**
+DevOps is the backbone of the continuous integration and deployment process, ensuring that the development team can release new features quickly and efficiently.
 ### Initialization of CI/CD pipeline
+The Continuous Integration/Continuous Deployment (CI/CD) pipeline is one of the first steps in DevOps. It allows the team to automatically test and deploy code changes.
 ### First Deployment
+This step is the first official deployment of the app to a staging or production environment, which will likely include core features like authentication and a few basic pages.
 ### Last Deployment
+The last deployment marks the end of the development cycle, with the app being fully ready for users. This will include all features and bug fixes.
 
 # Milestones
 
