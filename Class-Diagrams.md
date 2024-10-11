@@ -1,17 +1,35 @@
-# Description
-
 ```mermaid
 classDiagram
     class Model{
         
     }
-    
     class ModelSerializer{
         
     }
     class ModelViewset{
         
     }
+    
+    class BabelNetClient {
+        -String api_key
+        -String base_url
+        +BabelNetClient(api_key)
+        +fetch_synsets(keyword: String) : JSON
+        +parse_response(response: JSON) : List
+    }
+
+    class BabelNetAPI {
+        +get_synsets(keyword: String, api_key: String) : JSON
+    }
+
+    BabelNetClient --> BabelNetAPI : sends requests to
+    BabelNetClient --> QuizViewset : searches
+    BabelNetClient --> ForumQuestionViewset : searches
+    
+    User "M" --> "M" QuizViewset : makes requests
+    User "M" --> "M" ForumQuestionViewset : makes requests
+    
+    
     class User{
         -userController: UserController
         -username: String
@@ -56,6 +74,7 @@ classDiagram
         quiz_tag_id: String
         quiz_tag_name: String
     }
+    
     %% write all controller functions
     class QuizController{
         +create() Quiz
@@ -73,6 +92,12 @@ classDiagram
         queryset: List(Quiz)
         serializer_class: QuizSerializer
     }
+    class QuizFeedViewset{
+        user_id: String
+        queryset: List(Quiz)
+        serializer_class: QuizSerializer
+    }
+    QuizSerializer "1" o-- "1" QuizFeedViewset : uses
     QuizSerializer "1" o-- "1" QuizViewset : uses
     
     class QuizQuestion{
@@ -81,6 +106,7 @@ classDiagram
         answer: String
         choices: List(String)
     }
+    User "M" --> "M" Quiz : creates
     class QuizQuestionController{
         +create() QuizQuestion
         +all(): List(QuizQuestion)
@@ -99,31 +125,46 @@ classDiagram
         serializer_class: QuizQuestionSerializer
     }
     QuizQuestionSerializer "1" o-- "1" QuizQuestionViewset : uses
-
-    
-
     
         
     class ForumQuestion{
         forumQuestion_id: String
         user_id: String
         content: String
-        upVoteNumber: Integer
-        downVoteNumber: Integer
-        answer_list:List(forumAnswer_id)
+        tag_name: String
+        tag_id: String
     }
     class ForumQuestionController{
         +create() ForumQuestion
         +all(): List(ForumQuestion)
     }
     
-     ForumQuestion "M" o-- "1" ForumQuestionController : controls
+    ForumQuestion "M" o-- "1" ForumQuestionController : controls
+    
+    class ForumQuestionSerializer{
+        upVoteNumber: Integer
+        downVoteNumber: Integer
+        answer_list:List(forumAnswer_id)
+        model: ForumQuestion
+        fields: all
+    }
+    ForumQuestion "1" *-- "1" ForumQuestionSerializer : serializes
+    
+    class ForumQuestionViewset{
+        queryset: List(ForumQuestion)
+        serializer_class: ForumQuestionSerializer
+    }
+    class ForumQuestionFeedViewset{
+        user_id: String
+        queryset: List(ForumQuestion)
+        serializer_class: ForumQuestionSerializer
+    }
+    ForumQuestionSerializer "1" o-- "1" ForumQuestionFeedViewset : uses
+    ForumQuestionSerializer "1" o-- "1" ForumQuestionViewset : uses
     
     class ForumAnswer{
         forumAnswer_id: String
         user_id: String
-        upVoteNumber: Integer
-        downVoteNumber: Integer
     }
     class ForumAnswerController{
         +create() ForumAnswer
@@ -132,20 +173,146 @@ classDiagram
         
     ForumAnswer "M" o-- "1" ForumAnswerController : controls
     ForumQuestion "M" *-- "0" ForumAnswer : has
-        
-    class UserBookmarkedPosts {
-        user_id : String
-        forumQuestion_id : String
-    }
-    class UserBookmarkedPostsController{
-        +create() UserBookmarkedPosts
-        +all(): List(UserBookmarkedPosts)
-    }
-        UserBookmarkedPosts "M" o-- "1" UserBookmarkedPostsController : controls
-    User "1" *-- "M" UserBookmarkedPosts : has
-    ForumQuestion  "1" *-- "M" UserBookmarkedPosts : has
-
     
+    class ForumAnswerSerializer{
+        upVoteNumber: Integer
+        downVoteNumber: Integer
+        model: ForumAnswer
+        fields: all
+    }
+    ForumAnswer "1" *-- "1" ForumAnswerSerializer : serializes
+    
+    class ForumAnswerViewset{
+        queryset: List(ForumAnswer)
+        serializer_class: ForumAnswerSerializer
+    }
+    ForumAnswerSerializer "1" o-- "1" ForumAnswerViewset : uses
+        
+    class ForumQuestionBookmark {
+        user_id : String
+        question_id : String
+    }
+    class ForumQuestionVote{
+        user_id: String
+        question_id: String
+        upvote: Boolean
+    }
+    class ForumAnswerVote{
+        user_id: String
+        answer_id: String
+        upvote: Boolean
+    }
+    class ForumQuestionBookmarkController{
+        +create() ForumQuestionBookmark
+        +all(): List(ForumQuestionBookmark)
+    }
+    class ForumQuestionVoteController{
+        +create() ForumQuestionVote
+        +all(): List(ForumQuestionVote)
+    }
+    class ForumAnswerVoteController{
+        +create() ForumAnswerVote
+        +all(): List(ForumAnswerVote)
+    }
+    ForumQuestionBookmark "M" o-- "1" ForumQuestionBookmarkController : controls
+    ForumQuestionVote "M" o-- "1" ForumQuestionVoteController : controls
+    ForumAnswerVote "M" o-- "1" ForumAnswerVoteController : controls
+    User "1" *-- "M" ForumQuestionBookmark : bookmarks
+    User "1" *-- "M" ForumQuestionVote : votes
+    User "1" *-- "M" ForumAnswerVote : votes
+    ForumQuestion  "M" *-- "M" ForumQuestionBookmark : gets bookmarked
+    ForumQuestion  "M" *-- "M" ForumQuestionVote : gets voted
+    ForumQuestion  "M" *-- "M" ForumAnswerVote : gets voted
+    
+    class ForumQuestionBookmarkSerializer{
+        model: ForumQuestionBookmark
+        fields: all
+    }
+    class ForumQuestionVoteSerializer{
+        model: ForumQuestionVote
+        fields: all
+    }
+    ForumQuestionVote "1" *-- "1" ForumQuestionVoteSerializer : serializes
+    ForumQuestionVote "1" *-- "1" ForumQuestionBookmarkSerializer : serializes
+    
+    class ForumQuestionBookmarkViewset{
+        queryset: List(ForumQuestionBookmark)
+        serializer_class: ForumQuestionBookmarkSerializer
+    }
+    class ForumQuestionVoteViewset{
+        queryset: List(ForumQuestionVote)
+        serializer_class: ForumQuestionVoteSerializer
+    }
+    ForumQuestionVoteSerializer "1" o-- "1" ForumQuestionVoteViewset : uses
+    ForumQuestionBookmarkSerializer "1" o-- "1" ForumQuestionBookmarkViewset : uses
+    
+    
+    class Follow{
+        follower_id: String
+        following_id: String
+    }
+    class Block{
+        blocker_id: String
+        blocked_id: String
+    }
+    class FollowController{
+        +create() Follow
+        +all(): List(Follow)
+    }
+    class BlockController{
+        +create() Block
+        +all(): List(Block)
+    }
+    Follow "M" o-- "1" FollowController : controls
+    Block "M" o-- "1" BlockController : controls
+    
+    class FollowSerializer{
+        model: Follow
+        fields: all
+    }
+    class BlockSerializer{
+        model: Block
+        fields: all
+    }
+    Follow "1" *-- "1" FollowSerializer : serializes
+    Block "1" *-- "1" BlockSerializer : serializes
+    
+    class ForumQuestionViewset{
+        queryset: List(ForumQuestion)
+        serializer_class: ForumQuestionSerializer
+    }
+    class FollowViewset{
+        queryset: List(Follow)
+        serializer_class: FollowSerializer
+    }
+    class BlockViewset{
+        queryset: List(Block)
+        serializer_class: BlockSerializer
+    }
+    FollowSerializer "1" o-- "1" FollowViewset : uses
+    BlockSerializer "1" o-- "1" BlockViewset : uses
+    
+    
+    
+    
+    class Router {
+        +route: "/quizzes/" => QuizView
+        +route: "/quizzes/id/" => QuizDetailView
+    }
+
+    class QuizView {
+        +list_quizzes()
+        +create_quiz()
+    }
+
+    class QuizDetailView {
+        +get_quiz(id)
+        +update_quiz(id)
+        +delete_quiz(id)
+    }
+
+    Router --> QuizView
+    Router --> QuizDetailView
 
 ```
 
