@@ -1,14 +1,52 @@
 ```mermaid
 classDiagram
     class Model{
-        
+        +save(self, *args, **kwargs): NONE
+        +delete(self, *args, **kwargs): NONE
+        +__str__(self): String
+        +get_absolute_url(self): String
+        +full_clean(self, exclude=None, validate_unique=True): NONE
+        +refresh_from_db(self, using=None, fields=None): NONE
+        +get_FOO_display(self): String
+        +prepare_database_save(self, field): Prepared instance
+        +natural_key(self): Tuple
+        +clean(self): NONE
+        +save_base(self, raw=False, using=None, force_insert=False, force_update=False, update_fields=None): NONE
+        +validate_unique(self, exclude=None): NONE
+        +serializable_value(self, field_name): Serialized field value
+        +_meta: Metadata(of model)
+          
     }
+     note for Model "The Model class is inherited by all custom model classes in this class diagram."
     class ModelSerializer{
+        + __init__(self, *args, **kwargs): NONE
+        +create(self, validated_data): MODEL
+        +update(self, instance, validated_data): MODEL
+        +to_representation(self, instance): Dictionary
+        +to_internal_value(self, data): Dictionary
+        +validate(self, attrs): Dictionary
+        +is_valid(self, raise_exception=False): Boolean
+        +save(self, **kwargs): MODEL
+        +run_validation(self, data): Dictionary
+        +get_fields(self): Dictionary
+        +get_validators(self): List
+        
         
     }
+    note for ModelSerializer "The ModelSerializer class is inherited by all custom serializer classes in this class diagram."
     class ModelViewset{
+        +list(self, request, *args, kwargs): JSON
+        +retrieve(self, request, *args, kwargs): JSON
+        +create(self, request, *args, **kwargs): JSON
+        +update(self, request, *args, kwargs): JSON
+        +destroy(self, request, *args, **kwargs): JSON
+        +partial_update(self, request, *args, **kwargs): JSON
         
     }
+    note for ModelViewset "The ModelViewSet class is inherited by all custom viewset classes in this class diagram."
+ 
+
+    
     
     class BabelNetClient {
         -String api_key
@@ -233,7 +271,7 @@ classDiagram
         fields: all
     }
     ForumQuestionVote "1" *-- "1" ForumQuestionVoteSerializer : serializes
-    ForumQuestionVote "1" *-- "1" ForumQuestionBookmarkSerializer : serializes
+    ForumQuestionBookmark "1" *-- "1" ForumQuestionBookmarkSerializer : serializes
     
     class ForumQuestionBookmarkViewset{
         queryset: List(ForumQuestionBookmark)
