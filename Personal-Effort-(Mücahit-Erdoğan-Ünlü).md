@@ -16,3 +16,4 @@
 |-----------------------------------------------------------|-----------|------------|-----|
 | Write a scenario and create the mockup with Muhammed Emin Arayıcı [issue](https://github.com/bounswe/bounswe2024group11/issues/501) | Scenario & Mockups | 45 mins | 45 mins |
 | Work on Class Diagrams with Arda Vural [issue](https://github.com/bounswe/bounswe2024group11/issues/484) | Design | 2 hours | 2 hours |
+| Work on Class Diagrams | Design | 2 hours | - |
