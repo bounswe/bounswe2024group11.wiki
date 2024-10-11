@@ -5,8 +5,14 @@
 | Research Lexvo. [issue](https://github.com/bounswe/bounswe2024group11/issues/473) | Research | 1 hour |
 | Research good Backend Practices. [issue](https://github.com/bounswe/bounswe2024group11/issues/472) | Research | 1 hour |
 
-## Week 1: 24-30 September
+## Week 2: 1-7 October
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
 | Work on requirements with Muhammed Emin Arayıcı [issue](https://github.com/bounswe/bounswe2024group11/issues/471) | Requirements | 2 hours | 2 hours |
 | Write down the Glossary for the Requirements [issue](https://github.com/bounswe/bounswe2024group11/issues/481) | Requirements | 45 min | 53 min |
+
+## Week 2: 8-14 October
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----|
+| Write a scenario and create the mockup with Muhammed Emin Arayıcı [issue](https://github.com/bounswe/bounswe2024group11/issues/501) | Scenario & Mockups | 45 mins | 45 mins |
+| Work on Class Diagrams with Arda Vural [issue](https://github.com/bounswe/bounswe2024group11/issues/484) | Design | 2 hours | 2 hours |
