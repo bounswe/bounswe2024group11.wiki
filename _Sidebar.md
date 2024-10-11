@@ -3,7 +3,9 @@
 Upcoming App Logo and Project Name
 
 ## ⏳ Status
-* **Software Requirements Specification**
+* **Design**
+* _Scenarios & Mockups_
+* _Software Requirements Specification_
 * _Forming the Team_
 
 ## 🧑🏼‍💻 Team
