@@ -35,6 +35,20 @@ sequenceDiagram
     QuizViewset-->>Registered User: failure
     end
 ```
+## Create Forum Question
+```mermaid
+sequenceDiagram
+    Registered User->>+BabelNetClient: fetch_synsets(keyword)
+    BabelNetClient->>+BabelNetAPI:get_synsets(keyword, api_key)
+    BabelNetAPI-->>BabelNetClient: entity list
+    BabelNetClient-->>Registered User: entity list
+    Registered User->>+ForumQuestionViewset: create(ForumQuestion)
+    alt 
+    ForumQuestionViewset-->>Registered User: success
+    else
+    ForumQuestionViewset-->>Registered User: failure
+    end
+```
 
 
 
