@@ -49,6 +49,21 @@ sequenceDiagram
     ForumQuestionViewset-->>Registered User: failure
     end
 ```
+```mermaid
+sequenceDiagram
+
+    Registered User->>+BabelNetClient: fetch_synsets(keyword)
+    BabelNetClient->>+BabelNetAPI:get_synsets(keyword, api_key)
+    BabelNetAPI-->>BabelNetClient: entity list
+    BabelNetClient-->>Registered User: entity list
+    Registered User->>+ForumQuestionFeedViewset: get(entityId)
+    
+    alt 
+    ForumQuestionFeedViewset-->>Registered User: success
+    else
+    ForumQuestionFeedViewset-->>Registered User: failure
+    end
+```
 
 
 
