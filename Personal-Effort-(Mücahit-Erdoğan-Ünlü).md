@@ -21,4 +21,4 @@
 | Create token obtain and register endpoints for simple-jwt | Implementation(Backend) | 1 hour | 45 min |
 | Create swagger for token obtain and register endpoints | Documentation(Backend) | 30 min | 30 min |
 | Add unit tests for token obtain and register endpoints | Tests(Backend) | 30 min | 30 min |
-| Work on Sequence Diagrams with Ceyda Nur Şen [issue](https://github.com/bounswe/bounswe2024group11/issues/518) | Design | 45 min | - |
+| Work on Sequence Diagrams with Ceydanur Şen [issue](https://github.com/bounswe/bounswe2024group11/issues/518) | Design | 45 min | - |
