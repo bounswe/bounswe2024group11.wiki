@@ -22,3 +22,4 @@
 | Create swagger for token obtain and register endpoints | Documentation(Backend) | 30 min | 30 min |
 | Add unit tests for token obtain and register endpoints | Tests(Backend) | 30 min | 30 min |
 | Work on Sequence Diagrams with Ceydanur Şen [issue](https://github.com/bounswe/bounswe2024group11/issues/518) | Design | 45 min | 1.5 hour |
+| Create the issue and understand requirements for babelnet tag retrieval with Ceydanur Şen [issue](https://github.com/bounswe/bounswe2024group11/issues/519) | Implementation(Linked Data) | 10 min | 20 min |
