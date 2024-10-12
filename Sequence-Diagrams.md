@@ -1,3 +1,21 @@
+## Viewset To Database
+This is a generic sequence. Other models follows this.
+```mermaid
+sequenceDiagram
+    Viewset->>+Serializer: create(RequestObject)
+    Serializer->>+Model: create(SerialObject)
+    Model->>+Database: create(ModelObject)
+    alt saving is successful
+    Database-->>Model: success
+    Model-->>Serializer: success
+    Serializer-->>Viewset: success
+    else
+    Database-->>Model: failure
+    Model-->>Serializer: failure
+    Serializer-->>Viewset: failure
+    end
+```
+
 ## Create Quiz
 
 ```mermaid
