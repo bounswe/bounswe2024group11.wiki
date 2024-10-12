@@ -28,8 +28,8 @@ sequenceDiagram
     BabelNetClient-->>Registered User: translation list
     end
     end
-    alt saving is successful
     Registered User->>+QuizViewset: create(QuizQuestion)
+    alt saving is successful
     QuizViewset-->>Registered User: success
     else
     QuizViewset-->>Registered User: failure
