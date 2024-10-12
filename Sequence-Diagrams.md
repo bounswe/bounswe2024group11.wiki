@@ -2,17 +2,20 @@
 This is a generic sequence. Other models follows this.
 ```mermaid
 sequenceDiagram
-    Viewset->>+Serializer: create(RequestObject)
+    Viewset->>+Controller: create(RequestObject)
+    Controller->>+Serializer: create(RequestObject)
     Serializer->>+Model: create(SerialObject)
     Model->>+Database: create(ModelObject)
     alt saving is successful
     Database-->>Model: success
     Model-->>Serializer: success
-    Serializer-->>Viewset: success
+    Serializer-->>Controller: success
+    Controller-->>Viewset: success
     else
     Database-->>Model: failure
     Model-->>Serializer: failure
     Serializer-->>Viewset: failure
+    Controller-->>Viewset: failure
     end
 ```
 
