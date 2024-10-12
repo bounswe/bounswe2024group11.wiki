@@ -1,3 +1,39 @@
+## Create Quiz
+
+```mermaid
+sequenceDiagram
+    loop For each Quiz Question
+    loop For question word for each question choice
+    Registered User->>+BabelNetClient: fetch_synsets(keyword)
+    BabelNetClient->>+BabelNetAPI:get_synsets(keyword, api_key)
+    BabelNetAPI-->>BabelNetClient: translation list
+    BabelNetClient-->>Registered User: translation list
+    end
+    end
+    alt saving is successful
+    Registered User->>+QuizViewset: create(QuizQuestion)
+    QuizViewset-->>Registered User: success
+    else
+    QuizViewset-->>Registered User: failure
+    end
+```
+
+
+
+
+
+
+
+
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+# OLD DIAGRAMS
+
+
 
 ## Search Post
 
@@ -175,27 +211,6 @@ sequenceDiagram
 
     Deactivate Registered User
 
-```
-
-## Create Post
-
-```mermaid
-sequenceDiagram
-    Registered User->>+Feed: populateFeed()
-    Feed->>+ Database: get posts 
-    Activate Registered User
-    alt saving is successful
-        Database-->>Feed: Post list
-        Feed-->>Registered User: Post list
-        Registered User->>+Feed: create(text: String, author: RegisteredUser, title: String, image: Image)
-        Feed->>+ Database: save create action into database
-        Database-->>Feed: success
-        Feed-->>Registered User: success
-    else failure
-        Database-->>-Feed: failure
-        Feed-->>-Registered User: failure
-    end
-    Deactivate Registered User
 ```
 
 ## Update Profile
