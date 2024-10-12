@@ -49,6 +49,7 @@ sequenceDiagram
     ForumQuestionViewset-->>Registered User: failure
     end
 ```
+## Semantic Search for Forum
 ```mermaid
 sequenceDiagram
 
