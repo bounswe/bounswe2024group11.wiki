@@ -100,55 +100,6 @@ sequenceDiagram
 ----------------------------------------------------------------------------
 # OLD DIAGRAMS
 
-
-
-## Search Post
-
-```mermaid
-sequenceDiagram
-    participant RegisteredUser
-    participant SearchEngine
-    participant WikiData
-    participant ContentController
-    participant Database
-
-    Activate RegisteredUser
-
-    RegisteredUser ->> SearchEngine : search keyword, createFilter()
-    Activate SearchEngine
-
-    SearchEngine ->> WikiData : query(keyword)
-    Activate WikiData
-
-    WikiData -->> SearchEngine : return List<WikiData_Entity>
-    Deactivate WikiData
-
-    SearchEngine ->> RegisteredUser : ask for WikiData_Entity selection
-
-    RegisteredUser -->> SearchEngine : selected WikiData_Entity
-
-    SearchEngine ->> WikiData : get_keywords(WikiData_Entity)
-    Activate WikiData
-
-    WikiData ->> SearchEngine : return new_keyword_list<keyword>
-    Deactivate WikiData
-
-    SearchEngine ->> ContentController : find(new_keyword_list)
-    Activate ContentController
-    ContentController->> Database: get matching content
-    Activate Database
-    Database -->> ContentController : return List<Post>
-    Deactivate Database
-    ContentController -->> SearchEngine : return List<Post>
-    Deactivate ContentController
-
-
-    SearchEngine ->> RegisteredUser : filter(post_list, filter)
-    Deactivate SearchEngine
-    Deactivate RegisteredUser
-
-```
-
 ## View Post
 
 ```mermaid
