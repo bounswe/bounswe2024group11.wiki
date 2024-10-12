@@ -69,6 +69,22 @@ sequenceDiagram
     end
 ```
 
+## Semantic Search for Quiz
+```mermaid
+sequenceDiagram
+
+    Registered User->>+BabelNetClient: fetch_synsets(keyword)
+    BabelNetClient->>+BabelNetAPI:get_synsets(keyword, api_key)
+    BabelNetAPI-->>BabelNetClient: entity list
+    BabelNetClient-->>Registered User: entity list
+    Registered User->>+QuizFeedViewset: get(entityId)
+    
+    alt 
+    QuizFeedViewset-->>Registered User: success
+    else
+    QuizFeedViewset-->>Registered User: failure
+    end
+```
 
 
 
