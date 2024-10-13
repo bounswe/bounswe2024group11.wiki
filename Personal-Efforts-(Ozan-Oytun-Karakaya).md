@@ -16,3 +16,5 @@
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Created [Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4) & [Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5) during lab meeting 3. | Design, Repo | 2 hours | 2 hours |
 | Created UML Use Case Diagram for our application. | Design | 4 hours | 8 hours |
+| Reviewed sequence diagrams and split new tasks about sequence diagrams.| Design | 30 minutes | 30 minutes |
+| Reviewed first PR in backend with Emin, Mucahit and Arda. | Backend | 1 hour | 1 hour |
