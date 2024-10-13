@@ -24,4 +24,4 @@
 | Work on Sequence Diagrams with Ceydanur Şen [issue](https://github.com/bounswe/bounswe2024group11/issues/518) | Design | 45 min | 1.5 hour |
 | Create the issue and understand requirements for babelnet tag retrieval with Ceydanur Şen [issue](https://github.com/bounswe/bounswe2024group11/issues/519) | Implementation(Linked Data) | 10 min | 20 min |
 | sequence diagram division of labor with Arda, Çiftçi, and Ozan | Design | 25 min | 25 min |
-| make the first PR of backend with ... | Implementation(Backend) | 1 hour | - |
+| Review and close the [PR](https://github.com/bounswe/bounswe2024group11/pull/517) with Çiftçi, Arda, and Ozan| Implementation(Backend) | 1 hour | 1.5 hour |
