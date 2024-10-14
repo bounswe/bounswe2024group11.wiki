@@ -61,13 +61,13 @@ In any case, find the essential info below though 👇
 | Date       | Meeting Notes Link                                       |
 |------------|----------------------------------------------------------|
 | 2024-09-24 | [Lab Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%231) |
-| 2024-09-30 | [Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231-(CMPE451)) |
+| 2024-09-30 | [Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%231) |
 | 2024-10-01 | [Lab Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%232) |
-| 2024-10-04 | [Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%232-(CMPE451)) |
+| 2024-10-04 | [Meeting #2](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%232) |
 | 2024-10-05 | [Project Plan Meeting](https://github.com/bounswe/bounswe2024group11/wiki/Project-Planning-Meeting-Notes) |
 | 2024-10-07 | [Frontend Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Frontend-Meeting-%231-(CMPE451)) |
 | 2024-10-08 | [Lab Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%233) |
-| 2024-10-11 | [Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233-(CMPE451)) 
+| 2024-10-11 | [Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233) 
 
 ## 📚 Resources
 
