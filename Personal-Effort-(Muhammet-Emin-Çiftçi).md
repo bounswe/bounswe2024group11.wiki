@@ -17,10 +17,15 @@
 ## Week 3: October 7 - October 13
 | Task                                                      | Type      | Estimated Time | Time Taken |
 |-----------------------------------------------------------|-----------|----------------|------------|
-| Created user scenario 4 - Search Forum & Bookmark & Upvote & Answer. [here](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4) - [issue](https://github.com/bounswe/bounswe2024group11/issues/491) | Repo | 1 hour | 1 hour |
-| Created user scenario 5 - Follow User & View User Badge. [here](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5) - [issue](https://github.com/bounswe/bounswe2024group11/issues/494) | Repo | 1 hour | 30 minutes |
-| Created Gannt and Network charts for project planning. [here](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan#project-plan-scheme-gantt-chart--network-chart) - [issue](https://github.com/bounswe/bounswe2024group11/issues/487) | Repo | 30 minutes | 45 minutes |
-| Created UML Use Case diagram. [here](https://github.com/bounswe/bounswe2024group11/wiki/UML-Use-Case-Diagram) - [issue](https://github.com/bounswe/bounswe2024group11/issues/485) | Repo | 1 hour | 1 hours |
+| Created user scenario 4 - Search Forum & Bookmark & Upvote & Answer. [here](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4) - [issue](https://github.com/bounswe/bounswe2024group11/issues/491) | Design | 1 hour | 1 hour |
+| Created user scenario 5 - Follow User & View User Badge. [here](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5) - [issue](https://github.com/bounswe/bounswe2024group11/issues/494) | Design| 1 hour | 30 minutes |
+| Created Gannt and Network charts for project planning. [here](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan#project-plan-scheme-gantt-chart--network-chart) - [issue](https://github.com/bounswe/bounswe2024group11/issues/487) | Planning | 30 minutes | 45 minutes |
+| Created UML Use Case diagram. [here](https://github.com/bounswe/bounswe2024group11/wiki/UML-Use-Case-Diagram) - [issue](https://github.com/bounswe/bounswe2024group11/issues/485) | Design | 1 hour | 1 hours |
 | Helped creating UML Class diagram. [here](https://github.com/bounswe/bounswe2024group11/wiki/Class-Diagrams) - [issue](https://github.com/bounswe/bounswe2024group11/issues/484) | Design | 1 hour | 2 hours |
 | Created Sequence diagrams for blocking and following another user. [here blocking](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams#block-user) - [here following](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams#follow-user) - [issue](https://github.com/bounswe/bounswe2024group11/issues/518) | Design | 30 minutes | 1 hour |
 | Documented the lab meeting #3 meeting notes. [here](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%233) - [issue](https://github.com/bounswe/bounswe2024group11/issues/502) | Repo | 30 minutes | 30 minutes |
+
+## Week 3: October 14 - October 20
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Created x. [here]() - [issue]() | Repo | 2 days | 4 days |
