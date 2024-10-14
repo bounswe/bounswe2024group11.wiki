@@ -98,9 +98,41 @@ sequenceDiagram
     end
 ```
 
+## Block User
+```mermaid
+sequenceDiagram
+    Registered User->>+UserInfoViewset: getUser(username)
+    alt 
+    UserInfoViewset-->>Registered User: success
+    else
+    UserInfoViewset-->>Registered User: failure
+    end
+    Registered User->>+BlockViewset: blockUser(username)
+    alt 
+    BlockViewset-->>Registered User: success
+    else
+    BlockViewset-->>Registered User: failure
+    end
 
+```
 
+## Follow User
+```mermaid
+sequenceDiagram
+    Registered User->>+UserInfoViewset: getUser(username)
+    alt 
+    UserInfoViewset-->>Registered User: success
+    else
+    UserInfoViewset-->>Registered User: failure
+    end
+    Registered User->>+FollowViewset: followUser(username)
+    alt 
+    FollowViewset-->>Registered User: success
+    else
+    FollowViewset-->>Registered User: failure
+    end
 
+```
 
 
 
