@@ -34,6 +34,7 @@ Upcoming App Logo and Project Name
 - [Frontend Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Frontend-Meeting-%231-(CMPE451))
 - [Lab Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%233)
 - [Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233)
+- [Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234)
 
 
 ## 📍 Milestones
