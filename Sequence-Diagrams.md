@@ -38,6 +38,27 @@ sequenceDiagram
     QuizViewset-->>Registered User: failure
     end
 ```
+## Take Quiz
+```mermaid
+sequenceDiagram
+Actor Registered User
+
+Registered User ->>+ QuizViewSet: question_list()
+loop For Each Quiz Question
+    QuizViewSet ->> QuizQuestionViewSet : 
+    QuizQuestionViewSet -->> QuizViewSet : Quiz Question
+    QuizViewSet -->> Registered User : Quiz Question
+    Registered User ->>+ QuizViewSet : Answer
+    QuizViewSet ->>+ QuizQuestionViewSet : Answer
+    alt
+        QuizQuestionViewSet -->> QuizViewSet : success
+        else
+        QuizQuestionViewSet -->> QuizViewSet : failure
+    end
+end
+
+```
+
 ## Create Forum Question
 ```mermaid
 sequenceDiagram
