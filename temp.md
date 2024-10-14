@@ -1,6 +1,6 @@
 ```mermaid
 classDiagram
-    direction RL
+    direction LR
     class Model{
         +save(self, *args, **kwargs): NONE
         +delete(self, *args, **kwargs): NONE
