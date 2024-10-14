@@ -41,7 +41,6 @@ sequenceDiagram
 ## Take Quiz
 ```mermaid
 sequenceDiagram
-Actor Registered User
 
 Registered User ->>+ QuizViewSet: question_list()
 loop For Each Quiz Question
