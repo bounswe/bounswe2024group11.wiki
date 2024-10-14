@@ -52,6 +52,8 @@ sequenceDiagram
     ForumQuestionViewset-->>Registered User: failure
     end
 ```
+
+
 ## Semantic Search for Forum
 ```mermaid
 sequenceDiagram
@@ -66,6 +68,16 @@ sequenceDiagram
     ForumQuestionFeedViewset-->>Registered User: success
     else
     ForumQuestionFeedViewset-->>Registered User: failure
+    end
+```
+## Question Bookmark for Forum
+```mermaid
+sequenceDiagram
+    Registered User->>+ForumQuestionBookmarkViewset: bookmark_question(questionId)
+    alt 
+    ForumQuestionBookmarkViewset-->>Registered User: success
+    else
+    ForumQuestionBookmarkViewset-->>Registered User: failure
     end
 ```
 
