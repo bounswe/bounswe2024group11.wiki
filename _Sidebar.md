@@ -18,6 +18,14 @@ Upcoming App Logo and Project Name
 
 - [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan)
 
+## 📝 Diagrams
+
+- [UML Use Case Diagram](https://github.com/bounswe/bounswe2024group11/wiki/UML-Use-Case-Diagram)
+
+- [UML Class Diagram](https://github.com/bounswe/bounswe2024group11/wiki/Class-Diagrams)
+
+- [UML Sequence Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams)
+
 ## 📆 Lab Reports
 - [Lab Report #1](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%231)
 - [Lab Report #2](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%232)
