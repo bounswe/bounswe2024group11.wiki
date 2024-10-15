@@ -2,11 +2,9 @@
 
 # Boğaziçi University Software Engineering ‐ 2024 Group 11
 
-This is the Wiki page for 2024G11, you will be able to find some handy information around.
-It's recommended to utilize the sidebar to navigate yourself through, 👉
-In any case, find the essential info below though 👇
+## 🧱 Turquiz App
 
-## 🧱 About Project
+<img src="https://github.com/user-attachments/assets/845397b1-9ec1-44f9-b5f8-853fd299dd59" alt="Turquiz App Logo" height="80" >
 
 #### [Requirements](https://github.com/bounswe/bounswe2024group11/wiki/Requirements)
 
