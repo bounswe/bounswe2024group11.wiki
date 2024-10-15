@@ -18,3 +18,8 @@
 | Created UML Use Case Diagram for our application. | Design | 4 hours | 8 hours |
 | Reviewed sequence diagrams and split new tasks about sequence diagrams.| Design | 30 minutes | 30 minutes |
 | Reviewed first PR in backend with Emin, Mucahit and Arda. | Backend | 1 hour | 1 hour |
+
+## Week 4: October, 14-20
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Created sequence diagram for take quiz feature. | Design | 1 hour | 1 hour |
