@@ -45,9 +45,21 @@
 ##  📝 Additional Notes
 
 <!-- Provide any additional information if needed -->
-### Presentation Plan
+### Tentative Presentation Plan
 
+Ümitcan registers the app and logs in. He sees the corresponding toast notifications.
 
+Then the mobile teams shows the forum.
+
+They create a question and answer their questions.
+
+After that Ümitcan has been blinded by an unfortunate accident. He wants to solve a quiz on Turquiz. He can easily do this because the app adheres the aria principles.
+
+He searches a quiz about cars and sorts the results by date.
+
+He starts to solve the most recent quiz with the help of the voiceover.
+
+After solving the quiz, the quiz results are shown.
 
 
 
