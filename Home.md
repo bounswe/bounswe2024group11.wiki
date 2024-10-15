@@ -68,7 +68,8 @@
 | 2024-10-07 | [Frontend Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Frontend-Meeting-%231-(CMPE451)) |
 | 2024-10-08 | [Lab Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%233) |
 | 2024-10-11 | [Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233) 
-| 2024-10-14 | [Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234) 
+| 2024-10-14 | [Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234)
+| 2024-10-15 | [Lab Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%234) |
 
 ## 📚 Resources
 
