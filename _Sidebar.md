@@ -1,12 +1,15 @@
 # BOUNSWE2024 - G11
-[//]: # (<img width="28" align="center" alt="Logo" src="https://i.ibb.co/NZZRX1C/Zenith.png"> `Zenith App`)
-Upcoming App Logo and Project Name
+<img width="28" align="center" alt="Logo" src="https://github.com/user-attachments/assets/f466a74d-0d74-4ef9-8f7a-40d3e16c0090"> `Turquiz App`
+
 
 ## ⏳ Status
+
+* **Implementation Phase 1**
 * **Design**
 * _Scenarios & Mockups_
 * _Software Requirements Specification_
 * _Forming the Team_
+
 
 ## 🧑🏼‍💻 Team
 
