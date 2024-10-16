@@ -24,9 +24,7 @@
 ## 📝 Diagrams
 
 - [UML Use Case Diagram](https://github.com/bounswe/bounswe2024group11/wiki/UML-Use-Case-Diagram)
-
 - [UML Class Diagram](https://github.com/bounswe/bounswe2024group11/wiki/Class-Diagrams)
-
 - [UML Sequence Diagrams](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams)
 
 ## 📆 Lab Reports
