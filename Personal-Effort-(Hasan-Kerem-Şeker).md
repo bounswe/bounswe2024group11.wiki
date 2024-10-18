@@ -1,0 +1,24 @@
+## Week 1: 24-30 September
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----------|
+| [Removed old artifacts](https://github.com/bounswe/bounswe2024group11/issues/461) of the last semester's projects                     | Repo      | 30 minutes | 30 minutes |
+| Helped to [Create general plan](https://github.com/bounswe/bounswe2024group11/issues/467) of the project, can be viewed [here](https://github.com/bounswe/bounswe2024group11/wiki/General-Project-Plan) | General | 45 minutes | 1 hour |
+| [Created poll to determine meeting time](https://github.com/bounswe/bounswe2024group11/issues/462) | General | 10 minutes | 10 minutes |
+
+## Week 2: 1-7 October
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----|
+| [Worked on requirements](https://github.com/bounswe/bounswe2024group11/issues/471) with Muhammed Emin Arayıcı and Mücahit Ünlü | Requirements | 2 hours | 2 hours |
+| [Created elicitation questions](https://github.com/bounswe/bounswe2024group11/issues/479) with Muhammed Emin Arayıcı [Elicitation Questions page](https://github.com/bounswe/bounswe2024group11/wiki/Elicitation-Questions). | General, Repo | 1 hour | 1 hour |
+
+## Week 3: 8-14 October
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----|
+| [Wrote a scenario and create the mockup](https://github.com/bounswe/bounswe2024group11/issues/489) with Ceydanur Şen  | Scenario & Mockups | 45 mins | 45 mins |
+| [Implemented Login Page](https://github.com/bounswe/bounswe2024group11/issues/498) | Implementation(Client) | 1 hour| 90 minutes |
+| Merged Register Route [Pr](https://github.com/bounswe/bounswe2024group11/issues/498) | Implementation(Client) |  1 hour| 1 hour |
+
+## Week 4: 15-21 October
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----|
+| [Created Logger Utility](https://github.com/bounswe/bounswe2024group11/issues/504) for client | Implementation(Client) | 1 hour | 90 minutes 
