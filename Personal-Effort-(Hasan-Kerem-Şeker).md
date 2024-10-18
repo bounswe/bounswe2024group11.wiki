@@ -21,4 +21,5 @@
 ## Week 4: 15-21 October
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
-| [Created Logger Utility](https://github.com/bounswe/bounswe2024group11/issues/504) for client | Implementation(Client) | 1 hour | 90 minutes 
+| [Created Logger Utility](https://github.com/bounswe/bounswe2024group11/issues/504) for client | Implementation(Client) | 1 hour | 90 minutes |
+|[Created Quiz Id route](https://github.com/bounswe/bounswe2024group11/issues/545) | Implementation(Client) | 2 hour | 150 minutes |
