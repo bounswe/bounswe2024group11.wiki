@@ -25,3 +25,8 @@
 | Create the issue and understand requirements for babelnet tag retrieval with Ceydanur Şen [issue](https://github.com/bounswe/bounswe2024group11/issues/519) | Implementation(Linked Data) | 10 min | 20 min |
 | sequence diagram division of labor with Arda, Çiftçi, and Ozan | Design | 25 min | 25 min |
 | Review and close the [PR](https://github.com/bounswe/bounswe2024group11/pull/517) with Çiftçi, Arda, and Ozan| Implementation(Backend) | 1 hour | 1.5 hour |
+
+## Week 2: 15-21 October
+|-----------------------------------------------------------|-----------|------------|-----|
+| implement many-to-many relationship between tags and forum-questions and write unit tests | Implementation(Backend) | 1 hour | 2.5 hour |
+| implement REST API view that calls Babelnet search page | Implementation(Backend) | 1 hour | - |
