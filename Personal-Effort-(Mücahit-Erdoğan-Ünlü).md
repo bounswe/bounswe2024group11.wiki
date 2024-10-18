@@ -32,3 +32,4 @@
 | implement many-to-many relationship between tags and forum-questions and write unit tests | Implementation(Backend) | 1 hour | 2.5 hour 
 | implement REST API view that calls Babelnet search page | Implementation(Backend) | 1 hour | 30 min |
 | implement parsing of babelnet search page together with Ceyda and Çiftçi | Implementation | 2 hours | 2 hours
+| document the swagger for tagging endpoint | Documentation | 20 min | 45 min |
