@@ -36,7 +36,7 @@
 |------------------------|-------------------------------------------------------------------------------------|-------------------|
 | Arda Vural             | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural)         | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Home)   |
 | Ceydanur Şen           | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)  | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Home)   |
-| Hasan Kerem Şeker      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker)| [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Home) |
+| Hasan Kerem Şeker      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker)| [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Hasan-Kerem-%C5%9Eeker)) |
 | Muhammed Emin Arayıcı  | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Muhammed-Emin-Arayıcı)| [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Home)  |
 | Muhammet Emin Çiftçi   | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Muhammet-Emin-%C3%87ift%C3%A7i) | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Muhammet-Emin-%C3%87ift%C3%A7i))  |
 | Mücahit Erdoğan Ünlü   | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC) | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(M%C3%BCcahit-Erdo%C4%9Fan-%C3%9Cnl%C3%BC))  |
