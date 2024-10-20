@@ -7,6 +7,7 @@
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
 | Created Project Plan with Muhammet Emin Çiftçi and Muhammed Emin Arayıcı [issue](https://github.com/bounswe/bounswe2024group11/issues/478) | Repo | 1 hour | 1 hour |
+| Researced Lexvo [issue](https://github.com/bounswe/bounswe2024group11/issues/473) | Reserach | 1 hour | 45 min |
 
 
 ## Week 3: October, 7-13
@@ -22,4 +23,8 @@
 ## Week : October, 14-20
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
-| implement parsing of babelnet search page together with Mücahit Erdoğan Ünlü and Muhammet Emin Çiftçi | Implementation | 2 hours | 2 hours
+| Researched Babelnet API usages and decided which API to use | Research | 1 hour | 1 hour |
+| Implemented parsing of babelnet search page together with Mücahit Erdoğan Ünlü and Muhammet Emin Çiftçi [PR](https://github.com/bounswe/bounswe2024group11/pull/547) | Implementation | 2 hours | 2 hours |
+| Implemented pagination for Forum Question with Mücahit Erdoğan Ünlü [issue](https://github.com/bounswe/bounswe2024group11/issues/556) - [PR](https://github.com/bounswe/bounswe2024group11/pull/561) | Implementation | 30 min | 50 min |
+| Implemented unit tests for pagination and updated unit tests for forum question with Mücahit Erdoğan Ünlü [issue](https://github.com/bounswe/bounswe2024group11/issues/556) | Implementation | 30 min | 30 min |
+| Updated swagger for forum question endpoint with Mücahit Erdoğan Ünlü [issue](https://github.com/bounswe/bounswe2024group11/issues/556) | Implementation | 20 min | 30 min |
