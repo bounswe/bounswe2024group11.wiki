@@ -2,6 +2,7 @@
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
 | Helped to [Create general plan](https://github.com/bounswe/bounswe2024group11/issues/467) of the project, can be viewed [here](https://github.com/bounswe/bounswe2024group11/wiki/General-Project-Plan) | General | 45 min | 1 hour |
+| Helped to organize new meeting scheduled [issue](https://github.com/bounswe/bounswe2024group11/issues/462)| General | 20 min | 30 min |
 
 ## Week 2: September 30 - October 6
 | Task                                                      | Type      | Estimated Time | Time Taken 
