@@ -22,4 +22,6 @@
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
 | [Created Logger Utility](https://github.com/bounswe/bounswe2024group11/issues/504) for client | Implementation(Client) | 1 hour | 90 minutes |
-|[Created Quiz Id route](https://github.com/bounswe/bounswe2024group11/issues/545) | Implementation(Client) | 2 hour | 150 minutes |
+|[Created Quiz Id route](https://github.com/bounswe/bounswe2024group11/issues/545) | Implementation(Client) | 2 hours | 150 minutes |
+|[Created Mock Data for Quiz](https://github.com/bounswe/bounswe2024group11/issues/559) and made it accessible using client UI | Implementation(Client) | 2 hours | 2 hours |
+|[Created type schema for the mock quiz data](https://github.com/bounswe/bounswe2024group11/pull/571)  | Implementation(Client) | 1 hour | 1 hour |
