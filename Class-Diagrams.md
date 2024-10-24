@@ -2,46 +2,46 @@
 classDiagram
     direction LR
     class Model{
-        +save(self, *args, **kwargs): NONE
-        +delete(self, *args, **kwargs): NONE
-        +__str__(self): String
-        +get_absolute_url(self): String
-        +full_clean(self, exclude=None, validate_unique=True): NONE
-        +refresh_from_db(self, using=None, fields=None): NONE
-        +get_FOO_display(self): String
-        +prepare_database_save(self, field): Prepared instance
-        +natural_key(self): Tuple
-        +clean(self): NONE
-        +save_base(self, raw=False, using=None, force_insert=False, force_update=False, update_fields=None): NONE
-        +validate_unique(self, exclude=None): NONE
-        +serializable_value(self, field_name): Serialized field value
+        +save(*args, **kwargs): NONE
+        +delete(*args, **kwargs): NONE
+        +__str__(): String
+        +get_absolute_url(): String
+        +full_clean(exclude=None, validate_unique=True): NONE
+        +refresh_from_db(using=None, fields=None): NONE
+        +get_FOO_display(): String
+        +prepare_database_save( field): Prepared instance
+        +natural_key(): Tuple
+        +clean(): NONE
+        +save_base(raw=False, using=None, force_insert=False, force_update=False, update_fields=None): NONE
+        +validate_unique(exclude=None): NONE
+        +serializable_value(field_name): Serialized field value
         +_meta: Metadata(of model)
           
     }
      note for Model "The Model class is inherited by all custom model classes in this class diagram."
     class ModelSerializer{
-        + __init__(self, *args, **kwargs): NONE
-        +create(self, validated_data): MODEL
-        +update(self, instance, validated_data): MODEL
-        +to_representation(self, instance): Dictionary
-        +to_internal_value(self, data): Dictionary
-        +validate(self, attrs): Dictionary
-        +is_valid(self, raise_exception=False): Boolean
-        +save(self, **kwargs): MODEL
-        +run_validation(self, data): Dictionary
-        +get_fields(self): Dictionary
-        +get_validators(self): List
+        + __init__(*args, **kwargs): NONE
+        +create(validated_data): MODEL
+        +update(instance, validated_data): MODEL
+        +to_representation(instance): Dictionary
+        +to_internal_value(data): Dictionary
+        +validate(attrs): Dictionary
+        +is_valid(raise_exception=False): Boolean
+        +save(**kwargs): MODEL
+        +run_validation(data): Dictionary
+        +get_fields(): Dictionary
+        +get_validators(): List
         
         
     }
     note for ModelSerializer "The ModelSerializer class is inherited by all custom serializer classes in this class diagram."
     class ModelViewset{
-        +list(self, request, *args, kwargs): JSON
-        +retrieve(self, request, *args, kwargs): JSON
-        +create(self, request, *args, **kwargs): JSON
-        +update(self, request, *args, kwargs): JSON
-        +destroy(self, request, *args, **kwargs): JSON
-        +partial_update(self, request, *args, **kwargs): JSON
+        +list(request, *args, kwargs): JSON
+        +retrieve(request, *args, kwargs): JSON
+        +create(request, *args, **kwargs): JSON
+        +update(request, *args, kwargs): JSON
+        +destroy(request, *args, **kwargs): JSON
+        +partial_update(request, *args, **kwargs): JSON
         
     }
     note for ModelViewset "The ModelViewSet class is inherited by all custom viewset classes in this class diagram."
