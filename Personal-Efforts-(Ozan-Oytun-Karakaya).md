@@ -23,3 +23,15 @@
 | Task                                                      | Type      | Estimated Time | Time Taken |
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Created sequence diagram for take quiz feature. | Design | 1 hour | 1 hour |
+| Created DockerFiles for backend, client, nginx servers.| Devops | 4 hours | 8 hours |
+| Created Docker-Compose file for local deployment and use further in our application deployment in cloud. | Devops | 2 hours | 4 hours |
+| Configured Docker Hub Registry for our containers with Muhammed Emin Arayici. | Devops | 2 hours | 2 hours |
+| Configured AWS machine for our deployment with Muhammed Emin Arayici. | Devops | 4 hours | 4 hours |
+| Configured backend settings for database connection and updated requirements.txt file.  | Devops, Backend | 1 hour | 1 hour |
+| Reviewed forum and tagging feature implementations in backend. | Backend | 1 hour | 1 hour |
+
+## Week 5: October, 21-27
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Deployed our application with Muhammed Emin Arayici. | Devops | 2 hours | 3 hours |
+| Fixed our host machine's failure. | Devops | 1 hour | 2 hours | 
