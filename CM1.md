@@ -64,13 +64,28 @@ Since we completed all of our tasks, we did not need a plan change accordingly. 
 
 ## Evaluation
 
-### Status of Deliverables
-All of the deliverables are completed as seen above.
+### Evaluation of Deliverables
+
+- [✅ Software Requirements Specification ](https://github.com/bounswe/bounswe2024group11/wiki/Requirements): All the specifications are decided and written on the corresponding wiki page.
+- [✅ Scenario 1](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1): Scenerio 1 is written and documented on wiki.
+- [✅ Scenario 2](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2): Scenerio 2 is written and documented on wiki.
+- [✅ Scenario 3](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-3): Scenerio 3 is written and documented on wiki.
+- [✅ Scenario 4](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4): Scenerio 4 is written and documented on wiki.
+- [✅ Scenario 5](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5): Scenerio 5 is written and documented on wiki.
+- [✅ Class Diagram](https://github.com/bounswe/bounswe2024group11/wiki/Class-Diagrams): After a collaborative work, a complete class diagram is created by using features of mermaid languge.
+- [✅ Use Case Diagram](https://github.com/bounswe/bounswe2024group11/wiki/Use-Case-Diagrams): By using draw.io, use case diagram is created and documented on wiki.
+- [✅ Sequence Diagram](https://github.com/bounswe/bounswe2024group11/wiki/Sequence-Diagrams): Sequence diagrams can be accessed through this link.
+- [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan): A general project plan is created. Possible modifications on the road are possible.
+- [Communication Plan](https://github.com/bounswe/bounswe2024group11/wiki/Communication-Plan): Our communication plan is decided.
+- [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group11/wiki/Responsibility-Assignment-Matrix): Our RAM can be accessed here.
+
 ### Changes on Our Project Plan
 
 We didn’t encounter any major changes along the way and were able to deliver everything for the first demo as planned.
 
 Initially, Umit was set to create Figma designs for both the mobile forum and the web quiz. However, recognizing his efficiency in designing directly in code with TailwindCSS, we decided to skip detailed Figma designs for the quiz and develop its UI directly in code instead. To speed up the client-side development, we divided tasks so that Hasan built out the basic page structures, which Umit then refined. Meanwhile, the mobile team could directly reference Umit’s designs, maintaining consistency. This streamlined approach emphasized functional design over detailed UX/UI, allowing us to meet our demo goals efficiently and cohesively.
+
+We are planning to add hints for questions, a learning platform, and 
 
 ### Project Management Tools & Processes
 
@@ -93,7 +108,6 @@ We used Figma primarily for logo design, color selection, branding, and brainsto
 - The Weekly Meetings: We increased one-day per week meeting to two-day per week group meeting this semester. These meetings become more task oriented and helped us get synced more easily.
 
 - Selecting a Lead: This semester, we decided to select a lead responsible for major jobs such as backend, web, mobile, linked data etc. This helped us to keep track of the responsibility better.
-
 
 ## The Requirements Addressed
 
