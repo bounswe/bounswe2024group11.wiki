@@ -67,10 +67,10 @@
 | 2024-10-05 | [Project Plan Meeting](https://github.com/bounswe/bounswe2024group11/wiki/Project-Planning-Meeting-Notes) |
 | 2024-10-07 | [Frontend Meeting #1](https://github.com/bounswe/bounswe2024group11/wiki/Frontend-Meeting-%231-(CMPE451)) |
 | 2024-10-08 | [Lab Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%233) |
-| 2024-10-11 | [Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233) 
-| 2024-10-14 | [Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234)
+| 2024-10-11 | [Meeting #3](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%233) |
+| 2024-10-14 | [Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234) |
 | 2024-10-15 | [Lab Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%234) |
-
+| 2024-10-25 | [Meeting #5](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%235)|
 ## 📚 Resources
 
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
