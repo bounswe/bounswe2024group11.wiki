@@ -32,6 +32,15 @@
 | :-------- | :-----:  | -----: | -----: |
 | Documented [Meeting #4 notes](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%234). [Issue](https://github.com/bounswe/bounswe2024group11/issues/532). |Repo  | 30 minutes | 30 minutes |
 | Created [Lab Report 4](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%234). [Issue](https://github.com/bounswe/bounswe2024group11/issues/535). |Repo  | 30 minutes | 30 minutes |
+| Implemented CreateQuestion screen on Forum page in Mobile. [Issue](https://github.com/bounswe/bounswe2024group11/issues/537), [PR](https://github.com/bounswe/bounswe2024group11/pull/576) |Mobile|3 hours| 6 hours|
+
+
+## Week 5: October 21 - October 27
+
+| Task | Type |Estimated Time |Time Taken |
+| :-------- | :-----:  | -----: | -----: |
+| Implemented Bottom Tab in Mobile. [Issue](https://github.com/bounswe/bounswe2024group11/issues/537), [PR](https://github.com/bounswe/bounswe2024group11/pull/584) |Mobile |1 hour|1.5 hour|
+| Updated Navigation, Added Register Screen and Refined the UI in Mobile. [Issue](https://github.com/bounswe/bounswe2024group11/issues/537), [PR](https://github.com/bounswe/bounswe2024group11/pull/585) |Mobile |2 hour|2 hour|
 
 
 
