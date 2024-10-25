@@ -34,7 +34,7 @@
 
 | Name                   | Bio                                                                                 | Efforts           |
 |------------------------|-------------------------------------------------------------------------------------|-------------------|
-| Arda Vural             | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural)         | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Home)   |
+| Arda Vural             | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Arda-Vural)         | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Arda-Vural))   |
 | Ceydanur Şen           | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Ceydanur-%C5%9Een)  | [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Home)   |
 | Hasan Kerem Şeker      | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Hasan-Kerem-%C5%9Eeker)| [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Hasan-Kerem-%C5%9Eeker)) |
 | Muhammed Emin Arayıcı  | [🧑🏼‍💻 Bio](https://github.com/bounswe/bounswe2024group11/wiki/Muhammed-Emin-Arayıcı)| [⚡️ Efforts](https://github.com/bounswe/bounswe2024group11/wiki/Home)  |
