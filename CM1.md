@@ -585,9 +585,6 @@ We used Figma primarily for logo design, color selection, branding, and brainsto
 
 ---
 
- #### **Additional Information**
- - Include any additional tasks or contributions not covered above.
-
 
 <br />
 
