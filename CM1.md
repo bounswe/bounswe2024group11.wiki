@@ -664,3 +664,58 @@ We used Figma primarily for logo design, color selection, branding, and brainsto
 ---
 
 <br />
+
+### **Member: *Mücahit Erdoğan Ünlü***
+
+> #### **Responsibilities**
+> - I was selected as the lead backend developer. This meant that I was responsible for delivering the backend objectives on time. Besides, I had the responsibility of division of labor and assigning teammates to tasks.
+> - I took part in specifying the requirements.
+> - I took part in scenario & relevant mockups together with Muhammed Emin Arayıcı.
+> - I was selected as the lead responsible for class diagrams.
+> - I was responsible for sequence diagrams.
+> - I was responsible for selecting the best suitable Linked Data tool for our project.
+
+---
+
+> #### **Main Contributions**
+> - Actively participated in specifying the requirements and created the glossary.
+> - Prepared one scenario & relevant mockups together with Muhammed Emin Arayıcı.
+> - Prepared the main design of the class diagrams.
+> - Created a few sequence diagrams together with Ceydanur Şen and assigned some sequence diagrams to others.
+> - Researched and selected Babelnet API as our Linked Data server as it provided the most comprehensive vocabulary for Turkish-English.
+> - Bootstrapped the backend app and integrated the swagger.
+> - Created register and login endpoints on backend together with their swaggers and unit tests.
+> - Created fully-functional Forum Question CRUD endpoints together with Arda Vural together with its swagger.
+> - Created unit tests for Forum Question CRUDs.
+> - Implemented tagging endpoint that returned a list of Babelnet entities to user together with Ceydanur Şen and Muhammed Emin Çiftçi together with its swagger.
+> - Implemented pagination for Forum Questions together with Ceydanur Şen and updated swagger and unit tests accordingly.
+
+---
+
+> #### **Code-Related Significant Issues**
+> - **Resolved/Reviewed Issues**:  
+>   - Bootstrap Django REST Framework App: [issue](https://github.com/bounswe/bounswe2024group11/issues/513), [PR](https://github.com/bounswe/bounswe2024group11/pull/517)
+>   - Implement Login and register Endpoints: [issue](https://github.com/bounswe/bounswe2024group11/issues/516), [PR](https://github.com/bounswe/bounswe2024group11/pull/517)
+>   - Integrate Swagger and use it for Login and Register JWT Tokens: [issue](https://github.com/bounswe/bounswe2024group11/issues/515), [PR](https://github.com/bounswe/bounswe2024group11/pull/517)
+>   - Implement Forum Question CRUD Endpoints together with Arda Vural: [issue](https://github.com/bounswe/bounswe2024group11/issues/526), [PR](https://github.com/bounswe/bounswe2024group11/pull/546)
+>   - Implement Tagging Endpoint together with Ceydanur Şen and Muhammed Emin Çiftçi: [issue](https://github.com/bounswe/bounswe2024group11/issues/519), [PR](https://github.com/bounswe/bounswe2024group11/pull/547)
+>   Implement Pagination for Forum Questions together with Ceydanur Şen: [issue](https://github.com/bounswe/bounswe2024group11/issues/556), [PR](https://github.com/bounswe/bounswe2024group11/pull/561)
+
+
+> #### **Non-Code-Related Significant Issues**
+> - **Resolved/Reviewed Issues**:  
+>   - Apart from participating in specifying requirements, I personally prepeared the glossary: [issue](https://github.com/bounswe/bounswe2024group11/issues/481)
+>   - I researched the best suitable Linked Data tool for our project. It is important because it will signifcantly affect the user experience: [issue](https://github.com/bounswe/bounswe2024group11/issues/473)
+>   - Designed the main part of the class diagrams as they are useful for understanding the project structure: [issue](https://github.com/bounswe/bounswe2024group11/issues/484)
+>   - Create a scenario & relevant mockups together with Muhammed Emin Arayıcı: [issue](https://github.com/bounswe/bounswe2024group11/issues/501)
+
+> #### **PRs that I have Created/Merged/Reviewed**
+> * **Created**
+> 1) Auth: [PR](https://github.com/bounswe/bounswe2024group11/pull/517)
+> 2) Forum Question. There was a simple conflict in requirements.txt file. Resolved by adding both incoming lines: [PR](https://github.com/bounswe/bounswe2024group11/pull/546)
+> 3) Tagging: [PR](https://github.com/bounswe/bounswe2024group11/pull/547)
+> * **Merged**
+> 1) Pagination: [PR](https://github.com/bounswe/bounswe2024group11/pull/561)
+
+> #### **Additional Information**
+> As a lead backend developer, I had the responsibility to integrate new-coming teammates from mobile team, Muhammed Emin Arayıcı and Arda Vural to backend team. I had sessions with both of them on Django and Django REST framework. Besides, we developed some endpoints together.
