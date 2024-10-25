@@ -20,6 +20,8 @@ We have specified the requirements for the project. We have provided 5 scenarios
 
 ### Planned Changes
 
+Since we completed all of our tasks, we did not need a plan change accordingly. However, we received useful feedbacks from the customer and we are considering adding some functionalities from the customer feedback such as hints for questions, a learning platform, and determining the difficulty levels of the quizzes. 
+
 ## Customer Feedback and Reflections
 ### Customer Feedback
 1) Customers suggested that there are tools which shows the difficulty level of a given English word in order to use determining the difficulty level of a quiz. 
