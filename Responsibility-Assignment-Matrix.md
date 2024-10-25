@@ -33,7 +33,7 @@ This page contains our Responsibility Assignment Matrix with five different role
 | Mobile                                                             |⬜   |⬜    |⬜ |🟥  |⬜   |⬜  |⬜   |⬜   |🟨 | 
 | Web                                                                |⬜   |⬜    |🟥 |⬜  |⬜   |⬜  |⬜   |🟨   |⬜ | 
 | W3C Standard                                                        |⬜   |⬜    |🟨 |⬜  |⬜   |⬜  |⬜   |🟥   |⬜ |
-| Class Diagrams                                                      |🟨   |🟨    |⬜ |⬜  |⬜   |🟥  |⬜   |⬜   |⬜ |                                                    
-| Use Case Diagrams                                                  |⬜   |⬜    |⬜ |⬜  |🟨   |⬜  |🟥   |⬜   |⬜ |  
+| Class Diagram                                                      |🟨   |🟨    |⬜ |⬜  |🟨   |🟥  |⬜   |⬜   |⬜ |                                                    
+| Use Case Diagram                                                  |⬜   |⬜    |⬜ |⬜  |🟨   |⬜  |🟥   |⬜   |⬜ |  
 | Sequence Diagrams                                                  |🟨   |🟨    |⬜ |⬜  |🟨   |🟨  |🟨  |⬜   |⬜ |          
 
