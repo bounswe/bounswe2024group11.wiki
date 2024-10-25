@@ -3,7 +3,7 @@
 |-----------------------------------------------------------|-----------|------------|-----|
 | Organized [New Meeting Schedule](https://github.com/bounswe/bounswe2024group11/issues/462) for the project, Ozan Oytun Karakaya and Hasan Kerem Şeker | General | 15 mins | 30 mins |
 | Documented Lab Report 1, [issue](https://github.com/bounswe/bounswe2024group11/issues/468)| Documentation | 30 mins | 45 mins |
-| Helped to update wiki, [here](https://github.com/bounswe/bounswe2024group11/wiki | Repo | 10 mins | 20 mins |
+| Helped to update wiki, [here](https://github.com/bounswe/bounswe2024group11/wiki) | Repo | 10 mins | 20 mins |
 
 ## Week 2: September 30 - October 6
 | Task                                                      | Type      | Estimated Time | Time Taken 
