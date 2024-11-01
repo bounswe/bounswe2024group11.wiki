@@ -44,12 +44,12 @@
 
 |    | Action     | Responsible | Deadline  |
 |----|------------|-------------|-----------|
-| 1  | Implement create post at forum on client. | Frontend Team(Distributions TBD)   | Nov 8, 23:59 |
-| 2  | Review quiz components on client.  | Frontend Team(Distributions TBD)   | Nov 8, 23:59 |
-| 3  | Implement forum post interaction on client.  | Frontend Team(Distributions TBD)   | Nov 8, 23:59 | 
-| 4  | Implement forum post answering on client.| Frontend Team(Distributions TBD)   | Nov 8, 23:59 | 
-| 5  | Implement forum question details on client. | Frontend Team(Distributions TBD)   | Nov 8, 23:59 |  
-| 6  | Implement forum view feed on client. | Frontend Team(Distributions TBD)   | Nov 8, 23:59 |
+| 1  | Implement create post at forum on client. | Hasan Kerem Şeker   | Nov 8, 23:59 |
+| 2  | Review quiz components on client.  | Hasan Kerem Şeker   | Nov 8, 23:59 |
+| 3  | Implement forum post interaction on client.  | Hasan Kerem Şeker   | Nov 8, 23:59 | 
+| 4  | Implement forum post answering on client.| Hasan Kerem Şeker   | Nov 8, 23:59 | 
+| 5  | Implement forum question details on client. | Hasan Kerem Şeker  | Nov 8, 23:59 |  
+| 6  | Implement forum view feed on client. | Hasan Kerem Şeker  | Nov 8, 23:59 |
 | 7  | Implement quiz component on mobile.  | Mobile Team(Distributions TBD)   | Nov 8, 23:59 | 
 | 8  | Implement leaderboard component on mobile.  | Mobile Team(Distributions TBD)   | Nov 8, 23:59 | 
 | 9  | Implement post like/unlike on backend.  | Backend Team(Distributions TBD)  | Nov 8, 23:59 | 
