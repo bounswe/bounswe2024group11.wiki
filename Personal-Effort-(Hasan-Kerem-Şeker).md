@@ -26,3 +26,11 @@
 |[Created Mock Data for Quiz](https://github.com/bounswe/bounswe2024group11/issues/559) and made it accessible using client UI | Implementation(Client) | 2 hours | 2 hours |
 |[Created type schema for the mock quiz data](https://github.com/bounswe/bounswe2024group11/pull/571)  | Implementation(Client) | 1 hour | 1 hour |
 |[Helped styling the leaderboard and added more realistic mock data to the leaderboard](https://github.com/bounswe/bounswe2024group11/pull/586)  | Implementation(Client) | 1 hour | 1 hour |
+
+## Week 4: 29 October- 04 November
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----|
+| [Implemented Forum View Feed](https://github.com/bounswe/bounswe2024group11/issues/592) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/591) | Implementation(Client) | 1 hour | 2 hours |
+|[Implemented Forum Question Details](https://github.com/bounswe/bounswe2024group11/issues/593) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/591) | Implementation(Client) | 1 hour | 150 minutes |
+|Created Mock Data for Forum Feed and Details. The work done is part of two issues. [issue 1](https://github.com/bounswe/bounswe2024group11/issues/592) [issue 2](https://github.com/bounswe/bounswe2024group11/issues/593)| Implementation(Client) | 30 minutes  | 30 minutes |
+
