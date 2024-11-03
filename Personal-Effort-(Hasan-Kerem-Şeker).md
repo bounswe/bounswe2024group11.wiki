@@ -32,5 +32,5 @@
 |-----------------------------------------------------------|-----------|------------|-----|
 | [Implemented Forum View Feed](https://github.com/bounswe/bounswe2024group11/issues/592) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/591) | Implementation(Client) | 1 hour | 2 hours |
 |[Implemented Forum Question Details](https://github.com/bounswe/bounswe2024group11/issues/593) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/591) | Implementation(Client) | 1 hour | 150 minutes |
-|Created Mock Data for Forum Feed and Details. The work done is part of two issues. [issue 1](https://github.com/bounswe/bounswe2024group11/issues/592) [issue 2](https://github.com/bounswe/bounswe2024group11/issues/593)| Implementation(Client) | 30 minutes  | 30 minutes |
+|Created Mock Data for Forum Feed and Details. The work done is part of two issues. In order to see the defined functionalities in the issues are working, we needed to see it using some data. [issue 1](https://github.com/bounswe/bounswe2024group11/issues/592) [issue 2](https://github.com/bounswe/bounswe2024group11/issues/593)| Implementation(Client) | 30 minutes  | 30 minutes |
 
