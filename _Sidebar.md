@@ -32,6 +32,7 @@
 - [Lab Report #2](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%232)
 - [Lab Report #3](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%233)
 - [Lab Report #4](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%234)
+- [Lab Report #5](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%235)
 
 
 ## 📆 Meeting Notes
