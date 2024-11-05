@@ -69,3 +69,21 @@ Each interactive element must be labeled for clarity, facilitating better naviga
 - **Alternative Text for Media**: Ensure that all images and media elements include descriptive alt text or captions.
 - **Responsive Design**: Design the application to adapt to various screen sizes, ensuring that content and interactive elements are accessible and usable on both desktop and mobile devices. Elements should adjust fluidly, maintaining readability and ease of interaction on smaller screens.
 - **Flexible Layouts and Font Sizes**: Use scalable font sizes and flexible layouts to accommodate different screen resolutions and user preferences.
+
+##Examples
+```
+<aside className="flex flex-col gap-6">
+ <main className="grid grid-cols-1 gap-6 md:grid-cols-3">
+                <section className="rounded-lg rounded-2 p-6 ring-1 ring-slate-200">
+                    <h2 className="mb-4 flex items-center text-xl font-medium text-cyan-800">
+                        <RiBookReadLine size={20} className="mr-2" />
+                        Frequently Confused Words
+                    </h2>
+```
+![089f14c3-6c2f-4252-a135-625e84c88c77](https://github.com/user-attachments/assets/c157e019-314e-4ec1-bb5e-6e48de63b394)
+
+![abc311c9-23c7-4452-ae35-b37c31aea377](https://github.com/user-attachments/assets/6dd2f24d-6573-4669-a634-f9b3995fc55e)
+
+![dd679f37-40aa-4f12-b2f9-dcf1224afcaf](https://github.com/user-attachments/assets/5a81ade1-0a6f-4dcf-ada6-67293d9dad05)
+![c03e9777-4943-46d3-adea-50bc06a6d5b1](https://github.com/user-attachments/assets/2407d2d4-23ca-41d8-858f-431753cd33a7)
+
