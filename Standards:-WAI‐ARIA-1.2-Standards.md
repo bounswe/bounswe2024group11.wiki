@@ -31,6 +31,10 @@ Usable keyboard navigation in a rich internet application is different from the 
 - `<svg>` : An svg element is used to embed an SVG (Scalable Vector Graphics) image in the document.
 - `<hr />` : An hr element is used to create a horizontal rule.
 
+### Examples:
+
+
+
 ## Relevant Attributes
 
 - `aria-role` :
@@ -42,6 +46,8 @@ Usable keyboard navigation in a rich internet application is different from the 
 - `aria-required` : The aria-required attribute is used to indicate that a form control is required.
 - `aria-checked` : The aria-checked attribute is used to indicate that a checkbox or radio button is checked.
 - `aria-selected` : The aria-selected attribute is used to indicate that an option in a select element is selected.
+
+### Examples:
 
 ## Use Cases
 
