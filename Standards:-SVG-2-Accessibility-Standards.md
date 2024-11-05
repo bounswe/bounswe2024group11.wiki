@@ -4,6 +4,8 @@
 
 2.1.1 All SVG images within the web application shall comply with [SVG 2 Standards](https://www.w3.org/TR/SVG2/) to ensure they are accessible, especially for users relying on assistive technologies. SVGs should include descriptive information and follow best practices for accessible implementation.
 
+The abstract applies to inline SVG but it's better to keep it consistent with the external SVG's loaded asynchronously as `<img>` source,
+
 ## Goal
 
 The goal of this requirement is to ensure that SVG images in the web application are accessible to all users, including those with disabilities. This includes clear labeling, descriptions, and integration with the document’s accessibility tree. SVG images should have appropriate keyboard navigation, descriptions, and should not be directly used as interactive elements but should be wrapped within accessible elements such as `<button>` or `<a>`.
