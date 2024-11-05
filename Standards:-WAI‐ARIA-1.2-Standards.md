@@ -2,7 +2,7 @@
 
 2.1.1 All interactive elements within the web application, such as buttons, links, and form controls, modal openers, dropdown menus shall comply with the [WAI-ARIA 1.2 Standards](https://www.w3.org/TR/wai-aria-1.2/).
 
-[Information for Authors](https://www.w3.org/TR/wai-aria-1.2/#managingfocus_authors) applies.
+The rules defined by [Information for Authors](https://www.w3.org/TR/wai-aria-1.2/#managingfocus_authors) applies here.
 
 ## Goal
 
@@ -29,7 +29,15 @@ Usable keyboard navigation in a rich internet application is different from the 
 - `<figcaption>` : A figcaption element is used to provide a caption for a figure element.
 - `<img>` : An img element is used to embed an image in the document.
 - `<svg>` : An svg element is used to embed an SVG (Scalable Vector Graphics) image in the document.
-- `<hr />` : An hr element is used to create a horizontal rule.
+- `<hr>` : An hr element is used to create a horizontal rule.
+- `<main>` : An element to describe the primary content of a website.
+- `<aside>` : An element to describe secondary content and sidebar.
+- `<nav>` : An element to describe navigational content.
+- `<header>` : An element to describe the header of a section.
+- `<footer>` : An element to describe the footer of a section.
+- `<article>` : An element to describe an article or post. (e.g. A post component)
+- `<section>` : An element to describe a section of a page. (e.g. The comments section in the forum page)
+- `<ul>` : An element to describe an underordered list. (e.g. The list of tags)
 
 ### Examples:
 ```
@@ -39,7 +47,7 @@ Usable keyboard navigation in a rich internet application is different from the 
 
 ## Relevant Attributes
 
-- `aria-role` :
+- `aria-role` : The aria-label to describe the mission for an interactive component.
 - `aria-label` : The aria-label attribute provides a label for an element that is not visible on the screen.
 - `aria-labelledby` : The aria-labelledby attribute provides a label for an element that is not visible on the screen.
 - `aria-describedby` : The aria-describedby attribute provides a description for an element that is not visible on the screen.
