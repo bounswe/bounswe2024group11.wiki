@@ -56,11 +56,46 @@ Usable keyboard navigation in a rich internet application is different from the 
 - `aria-required` : The aria-required attribute is used to indicate that a form control is required.
 - `aria-checked` : The aria-checked attribute is used to indicate that a checkbox or radio button is checked.
 - `aria-selected` : The aria-selected attribute is used to indicate that an option in a select element is selected.
+- `aria-modal` : The aria-modal attribute is used to indicate that an element is a modal dialog that blocks interaction with the rest of the page until closed.
+- `aria-live` : The aria-live attribute is used to indicate that updates to an element's content should be announced by assistive technologies.
+- `aria-description` : The aria-description attribute provides a description for an element that is not visible on the screen.
 
 ### Examples:
 ``` 
 <nav aria-label="Main navigation"></nav>
 <a aria-label="How to Improve Vocabulary for English Learners by Emre Yıldız" href="/forum/forum/1"></a>
+<div role="region" aria-labelledby="start-quiz-heading">
+ <div role="region" aria-labelledby="start-quiz-heading">
+        <div>
+            <h1 id="start-quiz-heading">
+                Ready to start the quiz?
+            </h1>
+            <p>
+                The quiz consists of {quiz.questions.length} questions. You can
+                move the next or previous question using the buttons below. will
+                be provided 10 minutes to complete the quiz.
+            </p>
+        </div>
+        <button onClick={onStart} aria-describedby="start-quiz-heading">
+            <span/>
+            Start Quiz
+        </button>
+    </div>
+ <div
+       aria-hidden={order !== length - 1}
+       role="alert-dialog"
+       aria-modal="false"
+       aria-description={toast.data.message}
+       aria-live="polite"
+    >
+<button
+       disabled={order !== 0}
+       aria-roledescription="close button"
+       aria-disabled={order !== 0}
+       onClick={() => {
+          useToastStore.getState().remove(toast.id);
+       }}>
+</button>
 ```
 
 ## Use Cases
