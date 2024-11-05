@@ -79,8 +79,8 @@ SVGs should not be relied upon for interactive roles, such as buttons, as they d
 ### Example Implementation
 
 ```
-<svg width=40 height=40 viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle">
-  <title id="logoTitle">Turquiz</title>
+<svg width=40 height=40 viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-labelledby="logoTitle">
+  <title id="logo-title">Turquiz</title>
   <use href="#logo-shape" />
 </svg>
 
