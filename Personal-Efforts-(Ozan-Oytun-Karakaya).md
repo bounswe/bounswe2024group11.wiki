@@ -34,4 +34,5 @@
 | Task                                                      | Type      | Estimated Time | Time Taken |
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Deployed our application with Muhammed Emin Arayici. | Devops | 2 hours | 3 hours |
-| Fixed our host machine's failure. | Devops | 1 hour | 2 hours | 
+| Fixed our host machine's failure. | Devops | 1 hour | 2 hours |
+| Created wiki page for auto point-assignment ideas for quiz creation. | Design | 1 hour | 1.5 hours |
