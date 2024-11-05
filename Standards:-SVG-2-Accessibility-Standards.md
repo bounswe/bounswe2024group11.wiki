@@ -4,7 +4,7 @@
 
 2.1.1 All SVG images within the web application shall comply with [SVG 2 Standards](https://www.w3.org/TR/SVG2/) to ensure they are accessible, especially for users relying on assistive technologies. SVGs should include descriptive information and follow best practices for accessible implementation.
 
-The abstract applies to inline SVG but it's better to keep it consistent with the external SVG's loaded asynchronously as `<img>` source,
+The abstract applies to inline SVG but it's better to keep it consistent with the external SVG's loaded asynchronously as `<img>` source.
 
 ## Goal
 
