@@ -23,13 +23,20 @@ SVGs should not be relied upon for interactive roles, such as buttons, as they d
 
 ## Relevant Tags
 
-- `<svg>` : Defines the SVG container element.
-- `<title>` : Provides a text description for the SVG that assistive technologies can interpret.
-- `<desc>` : Adds a more detailed description for the SVG, often used for complex images.
-- `<use>` : Reuses a defined SVG element within the document.
-- `<g>` : Groups SVG elements together for accessibility grouping.
-- `<path>` : Draws shapes and paths within the SVG.
-- `<circle>`, `<rect>`, `<line>`, `<ellipse>`, `<polygon>`, `<polyline>` : Common SVG elements to draw simple shapes.
+**Relevant Tags**
+
+*   `<svg>` : Defines the SVG container element.
+*   `<title>` : Provides a text description for the SVG that assistive technologies can interpret.
+*   `<desc>` : Adds a more detailed description for the SVG, often used for complex images.
+*   `<use>` : Reuses a defined SVG element within the document.
+*   `<g>` : Groups SVG elements together for accessibility grouping.
+*   `<path>` : Draws shapes and paths within the SVG.
+*   `<circle>` : Draws a circle within the SVG.
+*   `<rect>` : Draws a rectangle within the SVG.
+*   `<line>` : Draws a straight line within the SVG.
+*   `<ellipse>` : Draws an ellipse within the SVG.
+*   `<polygon>` : Draws a shape with multiple straight lines within the SVG.
+*   `<polyline>` : Draws a series of connected straight lines within the SVG.
 
 ## Relevant Attributes
 
@@ -73,22 +80,20 @@ SVGs should not be relied upon for interactive roles, such as buttons, as they d
 
 ### Example Implementation
 
-```html
-<figure>
-  <svg role="img" aria-labelledby="quizIconTitle">
-    <title id="quizIconTitle">Start Quiz Icon</title>
-    <desc>This icon represents the start of a quiz.</desc>
-    <circle cx="25" cy="25" r="20" fill="#0f0" />
-    <!-- Other SVG shapes -->
-  </svg>
-  <figcaption>Quiz Icon</figcaption>
-</figure>
+```
+export const Logo = ({ size = 40 }: LogoProps) => {
+    return (
+        <svg
+            width={size}
+            height={size}
+            viewBox="0 0 40 40"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+        >
+            <use href="#logo-shape" />
+        </svg>
+    );
+};
 
-<button aria-label="Start Quiz">
-  <svg aria-hidden="true" width="20" height="20">
-    <!-- SVG paths for icon only decorative, aria-hidden -->
-  </svg>
-  Start Quiz
-</button>
 ```
 
