@@ -32,6 +32,8 @@ Usable keyboard navigation in a rich internet application is different from the 
 - `<hr />` : An hr element is used to create a horizontal rule.
 
 ### Examples:
+```
+```
 
 
 
@@ -48,6 +50,10 @@ Usable keyboard navigation in a rich internet application is different from the 
 - `aria-selected` : The aria-selected attribute is used to indicate that an option in a select element is selected.
 
 ### Examples:
+``` 
+<nav aria-label="Main navigation"></nav>
+<a aria-label="How to Improve Vocabulary for English Learners by Emre Yıldız" href="/forum/forum/1"></a>
+```
 
 ## Use Cases
 
