@@ -62,7 +62,7 @@
 - [User Scenario 4 - Search Forum & Bookmark & Upvote & Answer](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-4)
 - [User Scenario 5 - User Badges ](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-5)
 - [User Scenario Template](https://github.com/bounswe/bounswe2024group11/wiki/User-Scenario-Template)
-- [User Stories] (https://github.com/bounswe/bounswe2024group11/wiki/User-Stories)
+- [User Stories](https://github.com/bounswe/bounswe2024group11/wiki/User-Stories)
 
 
 
