@@ -36,8 +36,8 @@
 | 1 | Document 2 user stories       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/614)      |
 | 2 | Implement Answer Feature to Forum Questions       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/612)      |
 | 3 | Implement Take-Quiz Endpoint       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/617)      |
-| 4 | Objective #4       | [Issue #4]()      |
-| 5 | Objective #5       | [Issue #5]()      |
+| 4 | Implement Create Post for Client       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/618)      |
+| 5 | Create Lab Report 6      | [Issue](https://github.com/bounswe/bounswe2024group11/issues/616)      |
 
 
 
