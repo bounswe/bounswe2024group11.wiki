@@ -33,7 +33,7 @@
 
 |   | Objective          |Issues             |
 |---|--------------------|-------------------|
-| 1 | Document 2 user stories       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/614)      |
+| 1 | Document 2 User Stories       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/614)      |
 | 2 | Implement Answer Feature to Forum Questions       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/612)      |
 | 3 | Implement Take-Quiz Endpoint       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/617)      |
 | 4 | Implement Create Post for Client       | [Issue](https://github.com/bounswe/bounswe2024group11/issues/618)      |
