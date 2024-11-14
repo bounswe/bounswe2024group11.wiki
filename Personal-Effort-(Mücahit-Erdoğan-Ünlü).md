@@ -37,4 +37,4 @@
 ## Week : 12-18 November
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
-| Implement rate quiz endpoint [issue](https://github.com/bounswe/bounswe2024group11/issues/617), [PR](https://github.com/bounswe/bounswe2024group11/pull/611) | 2 hours | 4 hours |
+| Implement rate quiz endpoint [issue](https://github.com/bounswe/bounswe2024group11/issues/617), [PR](https://github.com/bounswe/bounswe2024group11/pull/611) | Implementation(Backend) | 2 hours | 4 hours |
