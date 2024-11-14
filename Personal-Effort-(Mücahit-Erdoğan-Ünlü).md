@@ -33,3 +33,8 @@
 | implement REST API view that calls Babelnet search page | Implementation(Backend) | 1 hour | 30 min |
 | implement parsing of babelnet search page together with Ceyda and Çiftçi | Implementation | 2 hours | 2 hours
 | document the swagger for tagging endpoint | Documentation | 20 min | 45 min |
+
+## Week : 12-18 November
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----|
+| Implement rate quiz endpoint [issue](https://github.com/bounswe/bounswe2024group11/issues/617), [PR](https://github.com/bounswe/bounswe2024group11/pull/611) | 2 hours | 4 hours |
