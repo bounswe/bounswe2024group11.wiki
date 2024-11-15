@@ -41,3 +41,5 @@
 | Close backend PRs, branches with Ozan, Ceyda, and Çiftçi [issue1](https://github.com/bounswe/bounswe2024group11/issues/623), [issue2](https://github.com/bounswe/bounswe2024group11/issues/622) | Repo | 2 hours | 2 hours |
 | Create an issue template for implementing `ModelViewset`, [issue](https://github.com/bounswe/bounswe2024group11/issues/628) | Repo | 30 min | 30 min |
 | Implement take quiz modelviewset [issue](https://github.com/bounswe/bounswe2024group11/issues/631) | Implementation(Backend) | 2 hours | |
+| refine quiz model and its modelviewset [issue](https://github.com/bounswe/bounswe2024group11/issues/632) | Improvement | 1 hour | |
+| connect rating serializer to quiz serializer [issue-update-link]() | Fix | 1 hour | |
