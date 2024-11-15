@@ -74,6 +74,7 @@
 | 2024-10-15 | [Lab Meeting #4](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%234) |
 | 2024-10-25 | [Meeting #5](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%235)|
 | 2024-11-01 | [Meeting #6](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%236)|
+| 2024-11-15 | [Meeting #7](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237)|
 ## 📚 Resources
 
 - [Resources](https://github.com/bounswe/bounswe2024group11/wiki/Resources)
