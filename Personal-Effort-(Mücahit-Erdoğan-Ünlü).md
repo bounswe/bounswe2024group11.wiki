@@ -40,6 +40,6 @@
 | Implement rate quiz endpoint [issue](https://github.com/bounswe/bounswe2024group11/issues/617), [PR](https://github.com/bounswe/bounswe2024group11/pull/611) | Implementation(Backend) | 2 hours | 4 hours |
 | Close backend PRs, branches with Ozan, Ceyda, and Çiftçi [issue1](https://github.com/bounswe/bounswe2024group11/issues/623), [issue2](https://github.com/bounswe/bounswe2024group11/issues/622) | Repo | 2 hours | 2 hours |
 | Create an issue template for implementing `ModelViewset`, [issue](https://github.com/bounswe/bounswe2024group11/issues/628) | Repo | 30 min | 30 min |
-| Implement take quiz modelviewset [issue](https://github.com/bounswe/bounswe2024group11/issues/631) | Implementation(Backend) | 2 hours | |
+| Implement take quiz modelviewset [issue](https://github.com/bounswe/bounswe2024group11/issues/631), [PR](https://github.com/bounswe/bounswe2024group11/pull/635) | Implementation(Backend) | 2 hours | 4 hours |
 | refine quiz model and its modelviewset [issue](https://github.com/bounswe/bounswe2024group11/issues/632), [PR](https://github.com/bounswe/bounswe2024group11/pull/634) | Improvement | 1 hour | 1 hour |
 | connect rating serializer to quiz serializer [issue](https://github.com/bounswe/bounswe2024group11/issues/633), [PR](https://github.com/bounswe/bounswe2024group11/pull/634) | Implementation | 1 hour | 30 min |
