@@ -1,6 +1,8 @@
 # Introduction
 Git is a version control system that allows users to work on a project simultaneously. It keeps track of the changes to the files, enables users to return to any version of the code and enables users to work collaboratively.
 
+You can access the documentation on [merging and resolving conflicts](https://github.com/bounswe/bounswe2024group11/wiki/Merging-and-Resolving-Conflicts-via-CLI)
+
 # Installation
 To install Git, visit [Git Website](https://git-scm.com/downloads) and follow the instructions for your workspace.
 
