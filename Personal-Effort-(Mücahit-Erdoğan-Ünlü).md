@@ -43,3 +43,4 @@
 | Implement take quiz modelviewset [issue](https://github.com/bounswe/bounswe2024group11/issues/631), [PR](https://github.com/bounswe/bounswe2024group11/pull/635) | Implementation(Backend) | 2 hours | 4 hours |
 | refine quiz model and its modelviewset [issue](https://github.com/bounswe/bounswe2024group11/issues/632), [PR](https://github.com/bounswe/bounswe2024group11/pull/634) | Improvement | 1 hour | 1 hour |
 | connect rating serializer to quiz serializer [issue](https://github.com/bounswe/bounswe2024group11/issues/633), [PR](https://github.com/bounswe/bounswe2024group11/pull/634) | Implementation | 1 hour | 30 min |
+| prepare a git tutorial on [merge branches and resolve conflicts](https://github.com/bounswe/bounswe2024group11/wiki/Merging-and-Resolving-Conflicts-via-CLI) | Research | 30 min | 30 min
