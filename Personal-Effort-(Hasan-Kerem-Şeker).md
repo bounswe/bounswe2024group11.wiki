@@ -27,10 +27,18 @@
 |[Created type schema for the mock quiz data](https://github.com/bounswe/bounswe2024group11/pull/571)  | Implementation(Client) | 1 hour | 1 hour |
 |[Helped styling the leaderboard and added more realistic mock data to the leaderboard](https://github.com/bounswe/bounswe2024group11/pull/586)  | Implementation(Client) | 1 hour | 1 hour |
 
-## Week 4: 29 October- 04 November
+## Week 5: 29 October- 04 November
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
 | [Implemented Forum View Feed](https://github.com/bounswe/bounswe2024group11/issues/592) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/591) | Implementation(Client) | 1 hour | 2 hours |
 |[Implemented Forum Question Details](https://github.com/bounswe/bounswe2024group11/issues/593) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/591) | Implementation(Client) | 1 hour | 150 minutes |
 |Created Mock Data for Forum Feed and Details. The work done is part of two issues. In order to see the defined functionalities in the issues are working, we needed to see it using some data. [issue 1](https://github.com/bounswe/bounswe2024group11/issues/592) [issue 2](https://github.com/bounswe/bounswe2024group11/issues/593)| Implementation(Client) | 30 minutes  | 30 minutes |
+
+## Week 7: 11 - 18 November
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----|
+| [Implement Create Answer for Forum Question](https://github.com/bounswe/bounswe2024group11/issues/639) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/613) | Implementation(Client) | 1.5 hours | 3 hours |
+|[Implement Upvote and Downvote mechanism](https://github.com/bounswe/bounswe2024group11/issues/638) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/613) | Implementation(Client) | 1 hour | 2 hours |
+| [Implement Create Forum Question for Client](https://github.com/bounswe/bounswe2024group11/issues/618) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/613) | Implementation(Client) | 2 hours | 3 hours |
+|[Implement Forum Question Bookmark](https://github.com/bounswe/bounswe2024group11/issues/637) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/613) | Implementation(Client) | 1 hour | 2 hours |
 
