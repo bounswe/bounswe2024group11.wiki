@@ -101,9 +101,11 @@ This opens a graphical or text-based conflict resolution tool, depending on your
 After resolving conflicts and completing the merge, test the merged code to ensure it works as expected.
 
 ## How to Squash and Merge in Git
+### Version 1: 
+![image](https://github.com/user-attachments/assets/eb407ab2-7038-45fc-b98e-02bb5a774168)
 
 Squashing commits refers to combining multiple commits into a single, clean commit. This can be useful when you want to keep a project history neat and concise. Here's a guide on how to squash and merge branches using the command line.
-
+### Version 2:
 ### 1. Check out the Target Branch
 First, ensure you're on the branch you want to merge changes into (e.g., `main` or `develop`):
 ```bash
