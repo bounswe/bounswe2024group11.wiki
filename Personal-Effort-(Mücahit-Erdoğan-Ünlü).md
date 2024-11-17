@@ -46,6 +46,6 @@
 | prepare a git tutorial on [merge branches and resolve conflicts](https://github.com/bounswe/bounswe2024group11/wiki/Merging-and-Resolving-Conflicts-via-CLI) | Research | 30 min | 30 min
 | close [PR1](https://github.com/bounswe/bounswe2024group11/pull/636), [PR2](https://github.com/bounswe/bounswe2024group11/pull/635) together with Çiftçi | Repo | 1 hour | 1 hour |
 | implement upvote and downvote for forum questions with Çiftçi [issue-link](), [PR-link]() | Implementation | 2 hours | 1.5 hour |
-| connect upvote and downvote to forum question response data [issue-link](), [PR-link]() | Implementation | 30 min | |
+| connect upvote, downvote and, bookmark to forum question response data [issue-link](), [PR-link]() | Implementation | 30 min | |
 | implement quiz point calculation [issue-link](), [PR-link]() | Implementation | 2 hours | |
 | close [forum answer PR](https://github.com/bounswe/bounswe2024group11/pull/642) | 30 min | 1 hour |
