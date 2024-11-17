@@ -48,3 +48,4 @@
 | implement upvote and downvote for forum questions with Çiftçi [issue-link](), [PR-link]() | Implementation | 2 hours | 1.5 hour |
 | connect upvote and downvote to forum question response data [issue-link](), [PR-link]() | Implementation | 30 min | |
 | implement quiz point calculation [issue-link](), [PR-link]() | Implementation | 2 hours | |
+| close [forum answer PR](https://github.com/bounswe/bounswe2024group11/pull/642) | 30 min | 1 hour |
