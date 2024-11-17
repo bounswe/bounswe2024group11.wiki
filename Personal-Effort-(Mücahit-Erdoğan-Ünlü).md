@@ -48,4 +48,4 @@
 | implement upvote and downvote for forum questions with Çiftçi [issue-link](), [PR-link]() | Implementation | 2 hours | 1.5 hour |
 | connect upvote, downvote and, bookmark to forum question response data [commit](https://github.com/bounswe/bounswe2024group11/commit/2ed45c29bf9655d17f7d6770090c0907a38d3594) | Implementation | 30 min | 45 min |
 | implement quiz point calculation [issue-link](), [PR-link]() | Implementation | 2 hours | |
-| close [forum answer PR](https://github.com/bounswe/bounswe2024group11/pull/642) | 30 min | 1 hour |
+| close [forum answer PR](https://github.com/bounswe/bounswe2024group11/pull/642) | Repo | 30 min | 1 hour |
