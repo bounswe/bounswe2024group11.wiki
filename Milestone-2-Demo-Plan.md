@@ -1,7 +1,8 @@
 # The Plan
 
 ## Data Population Strategy 
-
+We are using fixtures on our Django application on our backend side.
+Using fixture as a data population strategy provides us several benefits such as consistency, rapid test opportunity, deployment ease, 
 ## Scenario
 
 This demo will consist from four different parts:
@@ -16,12 +17,37 @@ All of these parts of our demo presentation will be explained below. For the sec
 
 In this part, we want to make a short introduction to our Milestone 2 Demo with reminding what we have provided to customer in the previous milestone (first milestone). In order to display implemented features and changes differing from the first milestone, this will be covered shortly.
 
-Feedbacks mentioned in the previous milestone demo will be reminded to audience so that the customer can follow the advancements implemented through the feedbacks provided. 
-- Hint mechanism for the users solving quiz questions
-- 
+Feedbacks mentioned in the previous milestone demo will be reminded to audience so that the customer can follow the advancements implemented through the feedbacks provided. ?????????????????????
+- Hint mechanism for the users solving quiz questions (quiz metric)
+- Different difficulty levels adjusted according to user's specification 
 
 ### Features Displayed on Client (Web) Side
+We are going to start our presentation with the client application. We had already shown the quiz part for the client, so our main focus on the client side of the application is forum interaction of a user. Forum part of the application consists of the following features:
+
+- Forum question creation
+- Forum question upvote/downvote
+- Forum question bookmark
+- Forum question answer
+
+Compared to the forum implementation on the previous demo which used a mock server for forum, we will be connecting to our backend application from our web application. In our scenario, we will follow these steps:
+
+- The user wants to ask a question about an English language related question, so s/he navigates to forum in our web application. After navigating, s/he enters the interface where a forum post can be created. S/he provides the necessary parts to create a forum question.
+- After the creation, the user navigates to forum page again. S/he scrolls on the forum page and finds a forum question for her/his interest. S/he upvotes it.
+- Additional to upvoting, s/he also bookmarks it.
+- The user again starts scrolling and finds another forum question that s/he wants to provide an answer. S/he enters the forum question and adds an answer.
 
 ### Features Displayed on Mobile Side
+We will continue our presentation with the mobile application. On mobile side of our application, we had already shown the forum part, so our main focus on the mobile application will be quiz interaction of a user. Quiz part of the application consists of the following features:
+
+- Quiz solving
+- Quiz hint mechanism
+- Quiz rating
+
+In our scenario, we will follow these steps:
+
+- The user want to solve a quiz, so s/he navigates to quiz page. S/he enters a quiz and solves the questions as they appear. 
+- While solving the quiz, s/he struggles on some questions. Therefore, s/he decide to take a hint for those questions by using the hint mechanism. 
+- After finishing the quiz, s/he provides rating for the quiz.
 
 ### Q&A for Customer Milestone3 with Feedbacks
+For the features we implemented so far, we are going to make changes or improvements on the current development schema of the milestone. Also, in this part, we are going to explain the features we have planned to implement on next steps.
