@@ -1,9 +1,4 @@
-# The Plan
-
-## Data Population Strategy 
-We are using fixtures on our Django application on our backend side.
-Using fixture as a data population strategy provides us several benefits such as consistency, rapid test opportunity, deployment ease, 
-## Scenario
+## Plan for Customer Milestone 2 Demo
 
 This demo will consist from four different parts:
 1. Introduction
@@ -17,7 +12,7 @@ All of these parts of our demo presentation will be explained below. For the sec
 
 In this part, we want to make a short introduction to our Milestone 2 Demo with reminding what we have provided to customer in the previous milestone (first milestone). In order to display implemented features and changes differing from the first milestone, this will be covered shortly.
 
-Feedbacks mentioned in the previous milestone demo will be reminded to audience so that the customer can follow the advancements implemented through the feedbacks provided. ?????????????????????
+Feedbacks mentioned in the previous milestone demo will be reminded to audience so that the customer can follow the advancements implemented through the feedbacks provided.
 - Hint mechanism for the users solving quiz questions (quiz metric)
 - Different difficulty levels adjusted according to user's specification 
 
@@ -51,3 +46,22 @@ In our scenario, we will follow these steps:
 
 ### Q&A for Customer Milestone3 with Feedbacks
 For the features we implemented so far, we are going to make changes or improvements on the current development schema of the milestone. Also, in this part, we are going to explain the features we have planned to implement on next steps.
+
+## Data Population Strategy 
+We are using fixtures on our Django application on our backend side.
+Using fixture as a data population strategy provides us several benefits:
+- In a scenario where the database of our application gets flushed or any data gets corrupted, our planned data for demonstrating milestone 2 can be easily re-created.
+- A meaningful data to be populated in database for testing can be easily automatized using this structure.
+
+## Implementations Regarding Milestone 2
+
+- Most of the implementations regarding Milestone 1 targeted to display overall design of the application using UI/UX in advance. Even though, the application was deployed on the network; client service was using its mock server for development. 
+- Two feature parts were supported from the backend side which had been displayed using mobile application: register/login, forum questions with mock data.
+
+### Implementations for This Milestone
+
+- Main idea behind this milestone's demo is to constitute main schema of the application running on real-world scenarios on our deployed machine.
+- Most of the features regarding our application's core functions are implemented on this milestone as it is specified as a scenario for the demo plan above. 
+- Rest of the features such as automatically point assignment to quizzes, point awarding mechanism for takin quizzes, other gamification related features such as badges, leaderboards will be implemented on the next phase, for Milestone 3.
+
+
