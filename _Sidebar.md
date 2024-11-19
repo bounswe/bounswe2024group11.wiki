@@ -58,6 +58,11 @@
 
 - [Customer Milestone #1](https://github.com/bounswe/bounswe2024group11/milestone/5)
 
+## 📎 Planning
+- [Project Plan](https://github.com/bounswe/bounswe2024group11/wiki/Project-Plan)
+- [Milestone 2 Demo Plan](https://github.com/bounswe/bounswe2024group11/wiki/Milestone-2-Demo-Plan)
+
+
 ## 📚 User Scenarios / Stories
 - [User Scenario 1 - Explore and Register](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-1)
 - [User Scenario 2 - Search for a Quiz & Create a Quiz](https://github.com/bounswe/bounswe2024group11/wiki/Scenario-2)
