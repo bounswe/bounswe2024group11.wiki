@@ -28,8 +28,6 @@
 ## Week 4: October 14 - October 20
 | Task                                                      | Type      | Estimated Time | Time Taken |
 |-----------------------------------------------------------|-----------|----------------|------------|
-| Created x. [here]() - [issue]() | Repo | 2 days | 4 days |
-| Created x. [here]() - [issue]() | Repo | 2 days | 4 days |
 | Create mock quiz data for client side. [issue](https://github.com/bounswe/bounswe2024group11/issues/559) | Client | 30 minutes | 45 minutes |
 | Document the lab meeting 4 notes. [here](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%234) - [issue](https://github.com/bounswe/bounswe2024group11/issues/536) | Repo | 20 minutes | 20 minutes |
 
