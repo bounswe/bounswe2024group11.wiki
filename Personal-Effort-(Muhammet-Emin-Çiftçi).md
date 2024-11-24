@@ -33,22 +33,11 @@
 | Create mock quiz data for client side. [issue](https://github.com/bounswe/bounswe2024group11/issues/559) | Client | 30 minutes | 45 minutes |
 | Document the lab meeting 4 notes. [here](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%234) - [issue](https://github.com/bounswe/bounswe2024group11/issues/536) | Repo | 20 minutes | 20 minutes |
 
-## Week 5: October 21 - October 27
-| Task                                                      | Type      | Estimated Time | Time Taken |
-|-----------------------------------------------------------|-----------|----------------|------------|
-| Created x. [here]() - [issue]() | Repo | 2 days | 4 days |
-
-## Week 6: October 28 - November 3
-| Task                                                      | Type      | Estimated Time | Time Taken |
-|-----------------------------------------------------------|-----------|----------------|------------|
-| Created x. [here]() - [issue]() | Repo | 2 days | 4 days |
 
 ## Week 7: November 4 - November 10
 | Task                                                      | Type      | Estimated Time | Time Taken |
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Document SVG 2 standards. [here](https://github.com/bounswe/bounswe2024group11/wiki/Standards:-SVG-2-Accessibility-Standards) - [issue](https://github.com/bounswe/bounswe2024group11/issues/600) | Repo | 30 minutes | 1 hour |
-| Created x. [here]() - [issue]() | Repo | 2 days | 4 days |
-| Created x. [here]() - [issue]() | Repo | 2 days | 4 days |
 
 ## Week 8: November 11 - November 17
 | Task                                                      | Type      | Estimated Time | Time Taken |
@@ -62,4 +51,8 @@
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Create a Plan for the Milestone 2 Demo. [here](https://github.com/bounswe/bounswe2024group11/wiki/Milestone-2-Demo-Plan) - [issue](https://github.com/bounswe/bounswe2024group11/issues/647) | Repo | 1 hour | 45 minutes |
 | Implement Semantic Search for both forum and quiz. [pull request](https://github.com/bounswe/bounswe2024group11/pull/696) - [issue](https://github.com/bounswe/bounswe2024group11/issues/657) | Repo | 1 day | 2 days |
+
+## Week 10: November 25 - December 1
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
 | Created x. [here]() - [issue]() | Repo | 2 days | 4 days |
