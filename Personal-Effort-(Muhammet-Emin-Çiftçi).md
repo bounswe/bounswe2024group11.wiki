@@ -29,7 +29,7 @@
 | Task                                                      | Type      | Estimated Time | Time Taken |
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Create mock quiz data for client side. [issue](https://github.com/bounswe/bounswe2024group11/issues/559) | Client | 30 minutes | 45 minutes |
-| Implement API for Returning Entity List from BabelNet. [pull request](https://github.com/bounswe/bounswe2024group11/pull/547) - [issue](https://github.com/bounswe/bounswe2024group11/issues/519) | Backend| 2 hours | 3 hours |
+| Create the initial database schema. [issue](https://github.com/bounswe/bounswe2024group11/issues/529) | Backend| 30 minutes | 45 minutes |
 | Document the lab meeting 4 notes. [here](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Meeting-%234) - [issue](https://github.com/bounswe/bounswe2024group11/issues/536) | Repo | 20 minutes | 20 minutes |
 
 
