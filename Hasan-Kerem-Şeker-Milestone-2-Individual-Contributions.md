@@ -203,7 +203,10 @@ Response Body
 
 |Issue Title|Description|Issue and/or PR Link|
 |-----------|-----------|--------------------|
-|Schema Validation | Developed schemas and tested the API responses with them | [#23](https://github.com/bounswe/bounswe2024group11/) [#24](https://github.com/bounswe/bounswe2024group11/)
+| Implement Create Answer for Forum Question | Created initial forum question answering mechanism which was later redesigned by Ümit Can Evleksiz | [#639](https://github.com/bounswe/bounswe2024group11/issues/639) [#613](https://github.com/bounswe/bounswe2024group11/pull/613)|
+| Implement Upvote and Downvote mechanism | Created mechanism to implement upvoting, downvoting, and rescinding vote mechanism for forum questions and answers | [#638](https://github.com/bounswe/bounswe2024group11/issues/638) [#613](https://github.com/bounswe/bounswe2024group11/pull/613)|
+|Implement Forum Question Bookmark | Implemented bookmarking and unbookmarking mechanism| [#637](https://github.com/bounswe/bounswe2024group11/issues/637) [#613](https://github.com/bounswe/bounswe2024group11/pull/613)|
+| Implement Forum Question Details | Created a page showing a forum questions answers which can be reached by clicking a forum question on the forum feed | [#591](https://github.com/bounswe/bounswe2024group11/pull/591) [593](https://github.com/bounswe/bounswe2024group11/issues/593) |
 
 #### Management Related Significant Issues
 
@@ -215,10 +218,6 @@ Response Body
 
 |PR | Summary |
 |---|---------|
-|[#12](https://github.com/bounswe/bounswe2024group11/) | The quiz card component had conflicts with the demo component Hasan Kerem had made. The conflict was resolved by only accepting my branch because it is the source of truth for code responsible for design |
-
-#### Additional
-
-I have also documented the following. I have been with a friend when they were developing this endpoint. I was the main responsible for managing API contracts...
+|[#12](https://github.com/bounswe/bounswe2024group11/) | The quiz card component had conflicts with the demo component Hasan Kerem had made. The conflict was resolved by only accepting my branch because it is the source of truth for code responsible for design 
 
 ---
