@@ -38,6 +38,16 @@
 
 #### Additional
 
-I have also documented the following. I have been with a friend when they were developing this endpoint. I was the main responsible for managing API contracts...
+- I expanded my responsibilities to include server-side development, particularly focusing on designing and implementing request-response schemas for specific endpoints. Recognizing the inefficiencies of strictly separating client and server roles, I adopted an end-to-end ownership approach for the Forum and Quiz features. This involved working across the entire stack, ensuring seamless integration and functionality. My work encompassed:
+
+  - Client-side development: Building and refining components and application logic.
+  - Server-side enhancements: Adjusting and optimizing backend logic and schemas to align with frontend needs.
+  - System integrity: Testing and debugging across both domains to ensure a smooth, cohesive user experience.
+
+- I prioritized the enforcement of W3C standards, including WCAG, WAI-ARIA, and SVG accessibility guidelines, to ensure inclusive and user-friendly interfaces. I conducted comprehensive reviews of code written by Hasan Kerem, focusing on:
+
+  - Accessibility: Ensuring adherence to WCAG and ARIA standards for improved usability.
+  - Visual Design: Enhancing aesthetic appeal without compromising usability.
+  - Best Practices: Aligning with modern accessibility standards and design principles for robust, future-proof solutions.
 
 ---
