@@ -18,10 +18,13 @@
 - Forum Feature FE implementation.
 - Describing Schema Validation and Data Fetching Standards for FE.
 - Deployment (Dockerfile) for FE code. 
+- Quiz - Forum Connection (Relevant Quiz and Relevant Quiz Option) FE and BE implementation.
 
 #### API Contributions
 
-- You can write here if you have developed an API (Not necessarily writing the Django code) For instance Ümit has contributed to quiz detail page schema 
+- Quiz Schema
+- Forum Schema
+- 
 
 #### Code Related Significant Issues
 
