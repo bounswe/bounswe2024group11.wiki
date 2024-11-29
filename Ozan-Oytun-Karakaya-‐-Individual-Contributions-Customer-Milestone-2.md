@@ -66,4 +66,5 @@ Mucahit Erdogan Unlu.
 - The research about automatically assigning points for questions is documented [here](https://github.com/bounswe/bounswe2024group11/wiki/Point-Assignment-Mechanism-for-Created-Quizzes#motivation) since this process requires a wide research for APIs available and testing.
 - Implemented mechanism for question difficulty point assignment is documented in detail [here](https://github.com/bounswe/bounswe2024group11/wiki/Point-Assignment-Mechanism-for-Created-Quizzes#implemented-structure).
 - Updated the README.md file in the main branch with current local deployment (docker) instructions, you can view the [related commit](https://github.com/bounswe/bounswe2024group11/commit/80403cd2351feffb6f9103d1a08dbc2b48bd27f7). You can also view the instructions [here](https://github.com/bounswe/bounswe2024group11/blob/main/README.md).
+- You can also see the Personal Efforts page of mine which issues and PRs are included with related timelines [here](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Efforts-(Ozan-Oytun-Karakaya)).
 ---
