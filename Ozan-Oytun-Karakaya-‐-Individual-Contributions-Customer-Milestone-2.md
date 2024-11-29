@@ -14,7 +14,17 @@
 
 #### API Contributions
 
-- You can write here if you have developed an API (Not necessarily writing the Django code) For instance Ümit has contributed to quiz detail page schema 
+- I have implemented the endpoint for answering to forum questions with nested URL enabling to access to the endpoint with the schema:
+
+  `/api/v1/forum-question/<forum_question_id>/answer`. With this endpoint, forum answer objects are created when `POST` requests are sent to 
+  this endpoint and linked with related forum question. Also related Unit Tests for this feature iare implemented with Mucahit Erdogan Unlu.
+- I have implemented the endpoint which enables us to get a difficulty point in the scale of 
+**{(10,20,30):(beginner, intermediate, advanced)}** for a linked keyword. It is accessible without permission under `/api/v1/get-difficulty/` 
+endpoint. Related documentation for this endpoint is linked under this page. Again, integration process for this endpoint is completed with 
+Mucahit Erdogan Unlu.
+- I have implemented the point field for Question and Quiz models. It expected from client/mobile side to use the API mentioned in the previous item and get the difficulty point for each question when creating a quiz. `/api/v1/quizzes/` endpoint is modified so that it can accept the sent difficulty points for questions, calculate the level of the quiz and return it in the response.
+- `/api/v1/take-quiz/` is modified with Mucahit Erdogan Unlu for returning the points earned by the user when taking a quiz.
+- I have worked with Ceyda and made some contributions for the implementation of `/api/v1/profile/` endpoint. Please note that it is not merged yet to the main, you can access it with the branch `backend/profile`.
 
 #### Code Related Significant Issues
 
