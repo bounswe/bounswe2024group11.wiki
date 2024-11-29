@@ -209,13 +209,22 @@ Response Body
 | Implement Forum Question Details | Created a page showing a forum questions answers which can be reached by clicking a forum question on the forum feed | [#591](https://github.com/bounswe/bounswe2024group11/pull/591) [593](https://github.com/bounswe/bounswe2024group11/issues/593) |
 | Implement Forum View Feed  | Created the forum feed which shows the forum questions |[#591](https://github.com/bounswe/bounswe2024group11/pull/591) [#592](https://github.com/bounswe/bounswe2024group11/issues/592) |
 | Implement Forum Pagination On ClientSide | Implemented pagination for the forum page to show forum questions in a paginated manner| [#675](https://github.com/bounswe/bounswe2024group11/issues/675) [#680](https://github.com/bounswe/bounswe2024group11/pull/680/commits/f8bae35be674a98ad50572297a8155f17f5e27cb)|
-| Implement Create Forum Question for Client | | []() [#613](https://github.com/bounswe/bounswe2024group11/pull/613)|
+| Implement Create Forum Question for Client | Created the initial mechanism to allow users to ask questions on the forum. This was redesigned by Ümit Can later. | [#618](https://github.com/bounswe/bounswe2024group11/issues/618) [#613](https://github.com/bounswe/bounswe2024group11/pull/613)|
+| Implement Initial Profile Page | Created a profile page with the users' bookmarked post, static badges, and static points | [#723](https://github.com/bounswe/bounswe2024group11/issues/723) [#707](https://github.com/bounswe/bounswe2024group11/pull/707). |
+| Non-compliance to ARIA and WCAG in Forum | Some of the components in the forums page and forum inner page did not comply with WCAG and WAI-ARIA guidelines and had to be fixed.|[#603](https://github.com/bounswe/bounswe2024group11/issues/603)|
+| Implement Hint Feature For Quiz on Client | Implemented the mechanism to see hint while solving a quiz| [#686](https://github.com/bounswe/bounswe2024group11/issues/686) [#695](https://github.com/bounswe/bounswe2024group11/pull/695) |
+| Fix Radio Button for Quiz Sorting (W3C ARIA) | Fixed radio buttons for sorting quiz feed under Quizzes tab which were not accessible with ARIA standard | [#559](https://github.com/bounswe/bounswe2024group11/issues/599) [#591](https://github.com/bounswe/bounswe2024group11/pull/591) [#595](https://github.com/bounswe/bounswe2024group11/pull/595)|
 
-#### Management Related Significant Issues
+
+#### Management-Related Significant Issues
 
 |Issue Title|Description|Issue and/or PR Link|
 |-----------|-----------|--------------------|
-|Schema Validation | Developed schemas and tested the API responses with them | [#23](https://github.com/bounswe/bounswe2024group11/) [#24](https://github.com/bounswe/bounswe2024group11/)
+|Move Forum Question Creation to a New Page | Assigned Ümit Can to move forum question creation to the new page | [#687](https://github.com/bounswe/bounswe2024group11/issues/687) |
+|Forum Question Tagging on Client | Assigned Ümit Can to allow tagging while creating forum question | [#683](https://github.com/bounswe/bounswe2024group11/issues/683) |
+|Use cookie instead of localStorage | Assigned Ümit Can to use cookies instead of localStorage | [#674](https://github.com/bounswe/bounswe2024group11/issues/674) |
+|Forum Question Search Based On Tag | Assigned Ümit Can to allow search question based on tags | [#684](https://github.com/bounswe/bounswe2024group11/issues/684) |
+|Use Axios on the Client Side | Assigned Ümit Can to use Axios on the Web Application | [#673](https://github.com/bounswe/bounswe2024group11/issues/673) |
 
 #### PRs
 
