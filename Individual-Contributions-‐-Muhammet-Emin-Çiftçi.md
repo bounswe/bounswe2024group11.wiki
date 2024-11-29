@@ -8,14 +8,13 @@
 
 #### Main Contributions
 
-- 
-- 
+- As a back-end team member, I implemented several endpoints for our API, which are upvote/downvote endpoints for forum questions and semantic search mechanism.
+- As a back-end team member, I communicated with the mobile team to help them integrate with the back-end endpoints understand the API.
+- As a team member, I documented many wiki pages for our convenience and lab tasks including meeting notes, standards documentation, user stories etc.
 
 #### API Contributions
-
 - I have implemented the upvote and downvote endpoint in forum questions.
 - I have implemented the semantic search mechanism for forum and quiz search.
-
 - Example Call for Upvote Endpoint: 
 - Example Call for Semantic Search Endpoint:
 
