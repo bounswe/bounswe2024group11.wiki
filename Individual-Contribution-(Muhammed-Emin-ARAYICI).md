@@ -828,10 +828,13 @@ An example response:
 
 |PR | Summary |
 |---|---------|
-|[#12](https://github.com/bounswe/bounswe2024group11/) | The quiz card component had conflicts with the demo component Hasan Kerem had made. The conflict was resolved by only accepting my branch because it is the source of truth for code responsible for design |
+|[#591](https://github.com/bounswe/bounswe2024group11/pull/591) | ... |
+|[#610](https://github.com/bounswe/bounswe2024group11/pull/610) | ... |
+|[#646](https://github.com/bounswe/bounswe2024group11/pull/646) | ... |
+|[#654](https://github.com/bounswe/bounswe2024group11/pull/654) | ... |
+|[#659](https://github.com/bounswe/bounswe2024group11/pull/659) | ... |
+|[#670](https://github.com/bounswe/bounswe2024group11/pull/670) | ... |
+|[#676](https://github.com/bounswe/bounswe2024group11/pull/676) | ... |
+|[#706](https://github.com/bounswe/bounswe2024group11/pull/706) | ... |
+|[#715](https://github.com/bounswe/bounswe2024group11/pull/715) | It was a big PR. While developing features, I regularly merge the current changes from the base branch. So, there was no significant conflict. |
 
-#### Additional
-
-I have also documented the following. I have been with a friend when they were developing this endpoint. I was the main responsible for managing API contracts...
-
----
