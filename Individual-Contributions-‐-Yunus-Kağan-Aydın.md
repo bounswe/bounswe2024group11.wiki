@@ -27,13 +27,22 @@
 
 |Issue Title|Description|Issue and/or PR Link|
 |-----------|-----------|--------------------|
-|Schema Validation | Developed schemas and tested the API responses with them | [#23](https://github.com/bounswe/bounswe2024group11/) [#24](https://github.com/bounswe/bounswe2024group11/)
+|Document the Meeting 5 | Documented the meeting notes for Meeting 5. | [#589](https://github.com/bounswe/bounswe2024group11/issues/589)
+|Document the Meeting 6 | Documented the meeting notes for Meeting 6. | [#590](https://github.com/bounswe/bounswe2024group11/issues/590)|
+|Document the Meeting 7 | Documented the meeting notes for Meeting 7. | [#627](https://github.com/bounswe/bounswe2024group11/issues/627)|
+|Document the Meeting 8 | Documented the meeting notes for Meeting 8. | [#643](https://github.com/bounswe/bounswe2024group11/issues/643)|
+|Create Lab Report 5 | The tasks and plans which is created in the 5th lab should be documented. | [#607](https://github.com/bounswe/bounswe2024group11/issues/607)|
+|Create Lab Report 6 | The tasks and plans which is created in the 6th lab should be documented. | [#616](https://github.com/bounswe/bounswe2024group11/issues/616)|
+|Create Lab Report 7 | The tasks and plans which is created in the 7th lab should be documented. | [#649](https://github.com/bounswe/bounswe2024group11/issues/649)|
 
 #### PRs
 
 |PR | Summary |
 |---|---------|
-|[#12](https://github.com/bounswe/bounswe2024group11/) | The quiz card component had conflicts with the demo component Hasan Kerem had made. The conflict was resolved by only accepting my branch because it is the source of truth for code responsible for design |
+|[#654](https://github.com/bounswe/bounswe2024group11/pull/654) | Added leaderboard screen with mock data. No conflicts were observed. |
+|[#670](https://github.com/bounswe/bounswe2024group11/pull/670) | Added vote and bookmark mechanism on forum questions. Minor conflicts were observed ans solved. |
+|[#676](https://github.com/bounswe/bounswe2024group11/pull/676) | Added create answer mechanism on forumquestiondetail. No conflicts were observed. |
+|[#706](https://github.com/bounswe/bounswe2024group11/pull/706) | Added voting mechanism on forum answers. Minor conflicts were observed ans solved. |
 
 #### Additional
 
