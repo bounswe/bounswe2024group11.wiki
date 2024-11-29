@@ -311,16 +311,16 @@ export const dictionarySchema = object({
 
 [All PRs](https://github.com/bounswe/bounswe2024group11/pulls?q=is%3Apr+author%3Aumitcan07+is%3Aclosed)
 
-|PR | Summary |
+| PR | Summary |
 |---|---------|
-|[#646](https://github.com/bounswe/bounswe2024group11/pull/646) | (Lab7: ux decisions, w3c standards, Forum Pagination, Forum Upvote/Downvote/Bookmark Actions, file structure refactors)|
-|[#667](https://github.com/bounswe/bounswe2024group11/pull/667) | (Implement auth mechanism on client actions to warn guests)|
-|[#691](https://github.com/bounswe/bounswe2024group11/pull/691) | (implement filter by tag in forum, fix author schema)|
-|[#693](https://github.com/bounswe/bounswe2024group11/pull/693) | (implement new forum question with tagging and relevant quiz)|
-|[#701](https://github.com/bounswe/bounswe2024group11/pull/701) | (implement quiz review page)|
-|[#704](https://github.com/bounswe/bounswe2024group11/pull/704) | (fix unreliable cva classname hierarchy)|
-|[#709](https://github.com/bounswe/bounswe2024group11/pull/719) | (proofile page refinements and quiz massive refactors for milestone 2)|
-|[#719](https://github.com/bounswe/bounswe2024group11/pull/719) | (Added tests for utility functions in client code)|
+| [#646](https://github.com/bounswe/bounswe2024group11/pull/646) | (Lab 7: Refined UX decisions, ensured compliance with W3C standards, implemented pagination for the forum, added upvote/downvote/bookmark functionalities, and reorganized file structures for improved maintainability.) |
+| [#667](https://github.com/bounswe/bounswe2024group11/pull/667) | (Introduced authentication checks for client-side actions to provide guest users with appropriate warnings.) |
+| [#691](https://github.com/bounswe/bounswe2024group11/pull/691) | (Implemented tag-based filtering in the forum and resolved inconsistencies in the author schema.) |
+| [#693](https://github.com/bounswe/bounswe2024group11/pull/693) | (Developed functionality to create new forum questions with tagging capabilities and link them to relevant quizzes.) |
+| [#701](https://github.com/bounswe/bounswe2024group11/pull/701) | (Designed and implemented a quiz review page for enhanced user interaction and feedback.) |
+| [#704](https://github.com/bounswe/bounswe2024group11/pull/704) | (Resolved issues with unreliable `cva` class name hierarchies to ensure consistent styling and functionality.) |
+| [#709](https://github.com/bounswe/bounswe2024group11/pull/709) | (Enhanced the profile page and conducted significant refactoring of quiz-related components to align with the objectives of Milestone 2.) |
+| [#719](https://github.com/bounswe/bounswe2024group11/pull/719) | (Added comprehensive tests for utility functions within the client-side codebase to ensure reliability and accuracy.) |
 
 
 #### Additional
