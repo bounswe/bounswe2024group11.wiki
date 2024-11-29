@@ -35,4 +35,41 @@
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Deployed our application with Muhammed Emin Arayici. | Devops | 2 hours | 3 hours |
 | Fixed our host machine's failure. | Devops | 1 hour | 2 hours |
-| Created wiki page for auto point-assignment ideas for quiz creation. | Design | 1 hour | 1.5 hours |
+
+## Week 6: October 28 - November 3
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Created [build & run instructions](https://github.com/bounswe/bounswe2024group11/issues/588) for deploying the application for testing locally for CM1. | Devops | 2 hours | 2 hours |
+
+
+## Week 7: November, 4-10
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Made research about [auto point-assignment mechanism](https://github.com/bounswe/bounswe2024group11/wiki/Point-Assignment-Mechanism-for-Created-Quizzes) ideas and APIs for quiz creation. | Design, Backend | 2 hours | 2 hours |
+| Reviewed a [bug-fix](https://github.com/bounswe/bounswe2024group11/issues/599) at client service for ARIA. | Client | 1 hour | 1 hour | 
+
+## Week 8: November 11-17
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Implemented the [first version of answering feature](https://github.com/bounswe/bounswe2024group11/pull/615) for forum questions.| Backend | 3 hours | 3 hours |
+| [Refactor](https://github.com/bounswe/bounswe2024group11/issues/623) branches for backend side and code review with backend team. | Backend, Repo | 1 hour | 2 hours | 
+| Implemented last version of [answers for forum questions](https://github.com/bounswe/bounswe2024group11/pull/642) with nested URLs and changed structure, [issue](https://github.com/bounswe/bounswe2024group11/issues/612)| Backend | 4 hours | 6 hours |
+| Implemented [unit tests for forum answer](https://github.com/bounswe/bounswe2024group11/pull/642) feature with Mucahit Erdogan Unlu. | Backend | 1 hour | 2 hours | 
+
+## Week 9: November, 18-24
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Researched more APIs and their documentation for auto difficulty assignment for quiz questions. | Design, Backend | 2 hours | 2 hours |
+| Created the [Plan for Milestone 2](https://github.com/bounswe/bounswe2024group11/issues/647) with Muhammet Emin Ciftci. | General | 1 hour | 1 hour |
+| [Resolve CORS problem](https://github.com/bounswe/bounswe2024group11/pull/646/commits/48187634a1d97c31f212b25f929d11d75c00e2b9) for backend-client connection with Umit Can Evleksiz, [issue](https://github.com/bounswe/bounswe2024group11/issues/651)| Backend | 2 hours | 2 hours |
+| Created and [documented](https://github.com/bounswe/bounswe2024group11/issues/678) the [algorithm for auto point assignment](https://github.com/bounswe/bounswe2024group11/wiki/Point-Assignment-Mechanism-for-Created-Quizzes#implemented-structure) for quiz questions by linked keyword of the questions. | Design, Backend | 6 hours | 8 hours |
+| Tested APIs and [Implemented](https://github.com/bounswe/bounswe2024group11/pull/692) auto point assignment mechanism. | Backend | 4 hours | 6 hours |
+| [Point scoring feature for take-quiz](https://github.com/bounswe/bounswe2024group11/commit/84ec8624d3223eda4422a8c20ffe8aee14c0aeab) feature in the backend according to taken quizzes with Mucahit Erdogan Unlu. | Backend | 1 hour | 1 hour |
+| Helped Ceyda Nur Sen to [implement profile endpoint](https://github.com/bounswe/bounswe2024group11/issues/681) methods. | Backend | 1 hour | 1 hour |
+| [Migrate Turquiz application](https://github.com/bounswe/bounswe2024group11/issues/710) Host Server to DigitalOcean servers from AWS EC2 servers with Muhammed Emin Arayici. | Devops | 2 hours | 4 hours |
+
+## Week 10: November 25 - December 1
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Bug-Fix on Prod. environment for Turquiz application with Muhammed Emin Arayici and Umit Can Evleksiz. | Devops | ? | 3 hours |
+| [Documented build & run instructions](https://github.com/bounswe/bounswe2024group11/commit/80403cd2351feffb6f9103d1a08dbc2b48bd27f7) for local deployment in README.md in main for CM2. | Devops | 2 hours | 2.5 hours | 
