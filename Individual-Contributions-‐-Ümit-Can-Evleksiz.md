@@ -1,24 +1,29 @@
 ### Ümit Can Evleksiz
 
-#### Responsibilities
+## Responsibilities
 
-- FE feature development: Authentication,  Quiz, Forum, Leaderboard
-- Deployment of FE application
-- Ensuring Code Quality and Best Practices on FE: Schema Validation, Correct type usage, API contract, state management
-- API Contract Development (Request - Response Schemas)
-- FE App User Experience & User Interface Design
-- Enforcement of WCAG, WAI-ARIA and SVG Standards on the FE app.
+- Developing frontend features, including Authentication, Quiz, Forum, and Leaderboard functionalities.
+- Deploying the frontend application.
+- Ensuring code quality and adherence to best practices in frontend development, including:
+  - Schema validation.
+  - Proper usage of Typescript types.
+  - API contract development and adherence.
+  - State management.
+- Designing and defining API contracts, including request and response schemas.
+- Enhancing the user experience (UX) and user interface (UI) of the frontend application.
+- Enforcing WCAG, WAI-ARIA, and SVG standards in the frontend application to ensure accessibility and compliance.
 
-#### Main Contributions
+## Main Contributions
 
-- Defining and describing the boundaries of the standards we will adhere to implement frontend code.
-- API Contract for Quiz and Forum Domains.
-- Refactoring & Refining Auth logic on FE.
-- Quiz Feature FE implementation.
-- Forum Feature FE implementation.
-- Describing Schema Validation and Data Fetching Standards for FE.
-- Deployment (Dockerfile) for FE code. 
-- Quiz - Forum Connection (Relevant Quiz and Relevant Quiz Option) FE and BE implementation.
+- Establishing and defining the standards to be followed in implementing frontend code.
+- Developing API contracts for the Quiz and Forum domains.
+- Refactoring and improving the authentication logic in the frontend.
+- Implementing the Quiz feature in the frontend.
+- Implementing the Forum feature in the frontend.
+- Defining standards for schema validation and data fetching in the frontend.
+- Creating a deployment pipeline for the frontend, including writing a Dockerfile.
+- Implementing the connection between the Quiz and Forum features (e.g., associating relevant quizzes and quiz options) across both frontend and backend.
+
 
 #### API Contributions
 
@@ -34,8 +39,6 @@ const quizTagSchema = object({
     linked_data_id: string(),
     description: string(),
 });
-
-export type QuizTag = InferInput<typeof quizTagSchema>;
 
 const ratingSchema = object({
     score: nullable(number()),
@@ -63,7 +66,6 @@ export const quizQuestionSchema = object({
     ),
 });
 
-export type QuizQuestion = InferInput<typeof quizQuestionSchema>;
 
 export const questionsSchema = array(quizQuestionSchema);
 export const quizOverviewSchema = object({
@@ -97,8 +99,6 @@ export const quizAnswerSchema = object({
 
 export const quizAnswersSchema = array(quizAnswerSchema);
 
-export type QuizAnswer = InferInput<typeof quizAnswerSchema>;
-
 export const completedQuizSchema = object({
     quiz: number(),
     answers: quizAnswersSchema,
@@ -108,8 +108,6 @@ export const quizDetailsSchema = object({
     ...quizOverviewSchema.entries,
     questions: questionsSchema,
 });
-
-export type Quiz = InferInput<typeof quizSchema>;
 
 export const quizSchema = object({
     id: number(),
@@ -164,9 +162,6 @@ export const quizSchema = object({
     }),
 });
 
-export type CompletedQuiz = InferInput<typeof completedQuizSchema>;
-export type QuizOverview = InferInput<typeof quizOverviewSchema>;
-export type QuizDetails = InferInput<typeof quizDetailsSchema>;
 
 ```
 
@@ -274,23 +269,55 @@ export const dictionarySchema = object({
 
 ```
 
-#### Code Related Significant Issues
+#### Code Related Significant Issues 
+
+[All Issues](https://github.com/bounswe/bounswe2024group11/issues?q=is%3Aissue+assignee%3Aumitcan07+)
 
 |Issue Title|Description|Issue and/or PR Link|
 |:-----------|:-----------|:--------------------|
-|Schema Validation | Developed schemas and tested the API responses with them | [#23](https://github.com/bounswe/bounswe2024group11/) [#24](https://github.com/bounswe/bounswe2024group11/)
+|Document WAI-ARIA 1.2 Standards for Accessibility Compliance|Documented and ensured compliance with WAI-ARIA 1.2 standards for better accessibility.|[#597](https://github.com/bounswe/bounswe2024group11/issues/597)|
+|Radio Buttons Accessibility in Quiz Feed|Fixed ARIA standards for radio buttons in the Quizzes tab, ensuring proper focus navigation.|[#599](https://github.com/bounswe/bounswe2024group11/issues/599)|
+|Replace Generic Error Page|Designed and implemented a branded error page for better UX and DX.|[#562](https://github.com/bounswe/bounswe2024group11/issues/562)|
+|Accessible Logo SVG|Enhanced accessibility by adding appropriate tags and attributes to the logo SVG component.|[#606](https://github.com/bounswe/bounswe2024group11/issues/606)|
+|Backend Pagination Dynamic Page Number|Fixed the pagination issue by dynamically changing `page_number` with input values.|[#658](https://github.com/bounswe/bounswe2024group11/issues/658)|
+|Wrapper for Axios Requests|Implemented a secure wrapper for HTTP requests using Axios for authenticated endpoints.|[#660](https://github.com/bounswe/bounswe2024group11/issues/660)|
+|Use Cookies for Auth Tokens|Replaced local storage with cookies for storing authentication tokens for better security.|[#661](https://github.com/bounswe/bounswe2024group11/issues/661)|
+|Forum Question Tagging|Implemented functionality for tagging forum questions on the client.|[#683](https://github.com/bounswe/bounswe2024group11/issues/683)|
+|Move Forum Question Creation to New Page|Refactored forum question creation to be handled on a separate page.|[#687](https://github.com/bounswe/bounswe2024group11/issues/687)|
+|Fix Author Schema Mismatch|Unified author schema usage across the client app using `schemas.ts`.|[#690](https://github.com/bounswe/bounswe2024group11/issues/690)|
+|Profile Routes and Avatars|Created routes for "My Profile" and "Profile" pages, and connected forum cards to avatars.|[#712](https://github.com/bounswe/bounswe2024group11/issues/712)|
+|Language Selection for Tagging|Added query parameters to enable language selection for tagging.|[#702](https://github.com/bounswe/bounswe2024group11/issues/702)|
+|Render Relevant Quiz Question in Forum|Implemented rendering of relevant quiz questions in the forum question creation screen.|[#700](https://github.com/bounswe/bounswe2024group11/issues/700)|
+|Render Relevant Question in Feed|Implemented rendering of relevant questions in the forum feed.|[#699](https://github.com/bounswe/bounswe2024group11/issues/699)|
+|Accessible Hint Component|Developed a reusable and accessible hint component.|[#698](https://github.com/bounswe/bounswe2024group11/issues/698)|
+|Unify Query Param Structure|Unified query parameter structure and implemented a "should revalidate" mechanism.|[#697](https://github.com/bounswe/bounswe2024group11/issues/697)|
+|Implement Quiz Review|Added a feature to review solved quizzes on the client.|[#688](https://github.com/bounswe/bounswe2024group11/issues/688)|
 
 #### Management Related Significant Issues
 
+[All Issues](https://github.com/bounswe/bounswe2024group11/issues?q=is%3Aissue+assignee%3Aumitcan07+)
+
 |Issue Title|Description|Issue and/or PR Link|
 |:-----------|:-----------|:--------------------|
-|Schema Validation | Developed schemas and tested the API responses with them | [#23](https://github.com/bounswe/bounswe2024group11/) [#24](https://github.com/bounswe/bounswe2024group11/)
+|Point Structure for Quiz Questions|Developed a detailed point structure for quizzes based on various criteria, documented it in the project’s wiki.|[#602](https://github.com/bounswe/bounswe2024group11/issues/602)|
+|CORS Configuration for Backend|Resolved the lack of CORS configuration to connect the client and backend services for Milestone 2 demo.|[#651](https://github.com/bounswe/bounswe2024group11/issues/651)|
+
 
 #### PRs
 
+[All PRs](https://github.com/bounswe/bounswe2024group11/pulls?q=is%3Apr+author%3Aumitcan07+is%3Aclosed)
+
 |PR | Summary |
 |---|---------|
-|[#12](https://github.com/bounswe/bounswe2024group11/) | The quiz card component had conflicts with the demo component Hasan Kerem had made. The conflict was resolved by only accepting my branch because it is the source of truth for code responsible for design |
+|[#646](https://github.com/bounswe/bounswe2024group11/pull/646) | (Lab7: ux decisions, w3c standards, Forum Pagination, Forum Upvote/Downvote/Bookmark Actions, file structure refactors)|
+|[#667](https://github.com/bounswe/bounswe2024group11/pull/667) | (Implement auth mechanism on client actions to warn guests)|
+|[#691](https://github.com/bounswe/bounswe2024group11/pull/691) | (implement filter by tag in forum, fix author schema)|
+|[#693](https://github.com/bounswe/bounswe2024group11/pull/693) | (implement new forum question with tagging and relevant quiz)|
+|[#701](https://github.com/bounswe/bounswe2024group11/pull/701) | (implement quiz review page)|
+|[#704](https://github.com/bounswe/bounswe2024group11/pull/704) | (fix unreliable cva classname hierarchy)|
+|[#709](https://github.com/bounswe/bounswe2024group11/pull/719) | (proofile page refinements and quiz massive refactors for milestone 2)|
+|[#719](https://github.com/bounswe/bounswe2024group11/pull/719) | (Added tests for utility functions in client code)|
+
 
 #### Additional
 
