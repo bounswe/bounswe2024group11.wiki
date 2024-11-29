@@ -1,14 +1,16 @@
-### Ümit Can Evleksiz
+### Individual Contributions of Ozan Oytun Karakaya
 
 #### Responsibilities
 
-- Develop frontend components
-- Deployment
+- I am a member of Backend development team. In this milestone, I have focused on question/quiz point mechanism & forum answers.
+- I am also responsible for Devops processes of the project with Muhammed Emin Arayıcı.
 
 #### Main Contributions
 
-- Validating schemas
-- Word assesment feature
+- Forum Answer Endpoint Implementation
+- Question Difficulty Endpoint Implementation
+- Auto Point Assignment Mechanism Implementation for Questions/Quizzes
+- Migration of the Turquiz Application to DigitalOcean Servers (for upscaling the host machine) & Bug-Fixes
 
 #### API Contributions
 
