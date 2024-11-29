@@ -13,340 +13,169 @@
 - As a team member, I documented many wiki pages for our convenience and lab tasks including meeting notes, standards documentation, user stories etc.
 
 #### API Contributions
-- I have implemented the upvote and downvote endpoint in forum questions. Our forum questions have many fields that can be filled by the creator of the forum question and also by other users. The interactive features that enable other users to interact with the forum questions include upvoting and downvoting. Upvoting and downvoting are correlated to each other, meaning when one is active, the other one becomes deactivated. One user only upvotes or downvotes any forum post(question). Also, users can take back their upvote or downvote and become neutral to that forum post. These two endpoints are separated from each other so that in our database, they are easy to fetch. 
-- **Model** implementation for the upvote and downvote endpoints:
-```
-class ForumAnswerUpvote(models.Model):
-    user = models.ForeignKey(CustomUser, on_delete=models.CASCADE)
-    forum_answer = models.ForeignKey(ForumAnswer, on_delete=models.CASCADE, related_name='upvotes')
-    created_at = models.DateTimeField(auto_now_add=True)
-
-    class Meta:
-        unique_together = ("user", "forum_answer")
-        ordering = ["-created_at"]
-
-    def save(self, *args, **kwargs):
-        ForumAnswerDownvote.objects.filter(user=self.user, forum_answer=self.forum_answer).delete()
-        super().save(*args, **kwargs)
-
-    def __str__(self):
-        return f"{self.user} upvoted {self.forum_answer}"
-    
-class ForumAnswerDownvote(models.Model):
-    user = models.ForeignKey(CustomUser, on_delete=models.CASCADE)
-    forum_answer = models.ForeignKey(ForumAnswer, on_delete=models.CASCADE, related_name='downvotes')
-    created_at = models.DateTimeField(auto_now_add=True)
-
-    class Meta:
-        unique_together = ("user", "forum_answer")
-        ordering = ["-created_at"]
-
-    def save(self, *args, **kwargs):
-        ForumAnswerUpvote.objects.filter(user=self.user, forum_answer=self.forum_answer).delete()
-        super().save(*args, **kwargs)
-
-    def __str__(self):
-        return f"{self.user} downvoted {self.forum_answer}"
-```
-
-- **Model ViewSet** implementation of upvote and downvote endpoints:
-```
-class ForumUpvoteViewSet(viewsets.ModelViewSet):
-    queryset = ForumUpvote.objects.all()
-    serializer_class = ForumUpvoteSerializer
-    permission_classes = [permissions.IsAuthenticated]
-
-    def perform_create(self, serializer):
-        serializer.save(user=self.request.user)
-
-    def get_queryset(self):
-        # Allow users to see only their own upvotes
-        return self.queryset.filter(user=self.request.user)
-    
-class ForumDownvoteViewSet(viewsets.ModelViewSet):
-    queryset = ForumDownvote.objects.all()
-    serializer_class = ForumDownvoteSerializer
-    permission_classes = [permissions.IsAuthenticated]
-
-    def perform_create(self, serializer):
-        serializer.save(user=self.request.user)
-
-    def get_queryset(self):
-        # Allow users to see only their own downvotes
-        return self.queryset.filter(user=self.request.user)
-```
-
-- **Serializer** implementation of upvote and downvote endpoints:
-```
-class ForumUpvoteSerializer(serializers.ModelSerializer):
-    class Meta:
-        model = ForumUpvote
-        fields = ("id", "user", "forum_question", "created_at")
-        read_only_fields = ("id", "user", "created_at")
-
-    def validate(self, attrs):
-        user = self.context["request"].user
-        forum_question = attrs["forum_question"]
-
-        if ForumUpvote.objects.filter(user=user, forum_question=forum_question).exists():
-            raise serializers.ValidationError("You have already upvoted this forum question.")
-
-        return attrs
-    
-
-class ForumDownvoteSerializer(serializers.ModelSerializer):
-    class Meta:
-        model = ForumDownvote
-        fields = ("id", "user", "forum_question", "created_at")
-        read_only_fields = ("id", "user", "created_at")
-
-    def validate(self, attrs):
-        user = self.context["request"].user
-        forum_question = attrs["forum_question"]
-
-        if ForumDownvote.objects.filter(user=user, forum_question=forum_question).exists():
-            raise serializers.ValidationError("You have already downvoted this forum question.")
-
-        return attrs
-```
-- **Unit Test** implementation of upvote and downvote endpoints:
-```
-class ForumUpvoteAPITest(ForumSetup):
-
-    def test_create_forum_upvote(self):
-        question_response = self.client.get(reverse("forum-question-detail", args=[self.forum_question.id]))
-        upvotes_count = question_response.data['upvotes_count']
-        """Test creating a forum vote"""
-        # Send POST request to create a new vote
-        response = self.client.post(reverse('forum-upvote-list'), self.data, format='json')
-        # Assertions
-        self.assertEqual(response.status_code, status.HTTP_201_CREATED)
-        self.assertTrue(ForumUpvote.objects.filter(user=self.user, forum_question=self.forum_question).exists())
-        self.assertIn("id", response.data)
-        self.assertIn("user", response.data)
-        self.assertIn("forum_question", response.data)
-        response = self.client.get(reverse("forum-question-detail", args=[self.forum_question.id]))
-        self.assertEqual(upvotes_count + 1, response.data['upvotes_count'])
-
-    def test_delete_forum_upvote(self):
-        """Test deleting a forum vote"""
-        # Create a vote to delete
-        self.client.post(reverse('forum-upvote-list'), self.data, format='json')
-        response = self.client.get(reverse("forum-question-detail", args=[self.forum_question.id]))
-        upvotes_count = response.data['upvotes_count']
-        forum_vote = ForumUpvote.objects.get(user=self.user, forum_question=self.forum_question)
-
-        # Send DELETE request to remove the vote
-        response = self.client.delete(reverse('forum-upvote-detail', args=[forum_vote.id]))
-
-        # Assertions
-        self.assertEqual(response.status_code, status.HTTP_204_NO_CONTENT)
-        self.assertFalse(ForumUpvote.objects.filter(id=forum_vote.id).exists())
-
-        response = self.client.get(reverse("forum-question-detail", args=[self.forum_question.id]))
-        self.assertEqual(response.data['upvotes_count'], upvotes_count - 1)
-
-
-    def test_cannot_upvote_same_forum_question_twice(self):
-        """Test that the same forum question cannot be voted twice"""
-        # Create the first vote
-        self.client.post(reverse('forum-upvote-list'), self.data, format='json')
-
-        # Attempt to create a duplicate vote
-        response = self.client.post(reverse('forum-upvote-list'), self.data, format='json')
-
-        # Assertions
-        self.assertEqual(response.status_code, status.HTTP_400_BAD_REQUEST)
-        self.assertEqual(
-            ForumUpvote.objects.filter(user=self.user, forum_question=self.forum_question).count(),
-            1  # Ensure only one vote exists
-        )
-
-    def test_cannot_delete_other_users_upvote(self):
-        """Test that a user cannot delete another user's vote"""
-        # Create another user and their vote
-        other_user = User.objects.create_user(
-            username="otheruser",
-            password="otherpassword",
-            email="otheruser@example.com",
-            full_name="Other User"
-        )
-        other_vote = ForumUpvote.objects.create(user=other_user, forum_question=self.forum_question)
-
-        # Attempt to delete the other user's vote
-        response = self.client.delete(reverse('forum-upvote-detail', args=[other_vote.id]))
-
-        # Assertions
-        self.assertEqual(response.status_code, status.HTTP_404_NOT_FOUND)
-        self.assertTrue(ForumUpvote.objects.filter(id=other_vote.id).exists())
-
-    def test_get_list_upvote_pagination(self):
-        """Test that the upvotes are paginated"""
-        # Create 15 upvotes
-        # for _ in range(15):
-        ForumUpvote.objects.create(user=self.user, forum_question=self.forum_question)
-
-        # Send GET request to retrieve the upvotes
-        response = self.client.get(reverse('forum-upvote-list'))
-
-        # Assertions
-        self.assertEqual(response.status_code, status.HTTP_200_OK)
-        self.assertIn("count", response.data)
-        self.assertIn("next", response.data)
-        self.assertIn("previous", response.data)
-        self.assertIn("results", response.data)
-        self.assertIn("id", response.data['results'][0])
-        self.assertIn("user", response.data['results'][0])
-        self.assertIn("forum_question", response.data['results'][0])
-        self.assertIn("created_at", response.data['results'][0])
-
-
-class ForumDownvoteAPITest(ForumSetup):
-
-    def test_create_forum_downvote(self):
-        """Test creating a forum downvote"""
-        # Send POST request to create a new downvote
-        response = self.client.post(reverse('forum-downvote-list'), self.data, format='json')
-
-        # Assertions
-        self.assertEqual(response.status_code, status.HTTP_201_CREATED)
-        self.assertTrue(ForumDownvote.objects.filter(user=self.user, forum_question=self.forum_question).exists())
-        self.assertIn("id", response.data)
-        self.assertIn("user", response.data)
-        self.assertIn("forum_question", response.data)
-
-    def test_delete_forum_downvote(self):
-        """Test deleting a forum downvote"""
-        # Create a downvote to delete
-        self.client.post(reverse('forum-downvote-list'), self.data, format='json')
-        forum_vote = ForumDownvote.objects.get(user=self.user, forum_question=self.forum_question)
-
-        # Send DELETE request to remove the downvote
-        response = self.client.delete(reverse('forum-downvote-detail', args=[forum_vote.id]))
-
-        # Assertions
-        self.assertEqual(response.status_code, status.HTTP_204_NO_CONTENT)
-        self.assertFalse(ForumDownvote.objects.filter(id=forum_vote.id).exists())
-
-    def test_cannot_downvote_same_forum_question_twice(self):
-        """Test that the same forum question cannot be downvoted twice"""
-        # Create the first downvote
-        self.client.post(reverse('forum-downvote-list'), self.data, format='json')
-
-        # Attempt to create a duplicate downvote
-        response = self.client.post(reverse('forum-downvote-list'), self.data, format='json')
-
-        # Assertions
-        self.assertEqual(response.status_code, status.HTTP_400_BAD_REQUEST)
-        self.assertEqual(
-            ForumDownvote.objects.filter(user=self.user, forum_question=self.forum_question).count(),
-            1  # Ensure only one downvote exists
-        )
-
-    def test_cannot_delete_other_users_downvote(self):
-        """Test that a user cannot delete another user's vote"""
-        # Create another user and their vote
-        other_user = User.objects.create_user(
-            username="otheruser",
-            password="otherpassword",
-            email="otheruser@example.com",
-            full_name="Other User"
-        )
-        other_vote = ForumDownvote.objects.create(user=other_user, forum_question=self.forum_question)
-
-        # Attempt to delete the other user's vote
-        response = self.client.delete(reverse('forum-downvote-detail', args=[other_vote.id]))
-
-        # Assertions
-        self.assertEqual(response.status_code, status.HTTP_404_NOT_FOUND)
-        self.assertTrue(ForumDownvote.objects.filter(id=other_vote.id).exists())
-
-    def test_get_list_downvote_pagination(self):
-        """Test that the upvotes are paginated"""
-        # Create 15 upvotes
-        # for _ in range(15):
-        ForumDownvote.objects.create(user=self.user, forum_question=self.forum_question)
-
-        # Send GET request to retrieve the upvotes
-        response = self.client.get(reverse('forum-downvote-list'))
-
-        # Assertions
-        self.assertEqual(response.status_code, status.HTTP_200_OK)
-        self.assertIn("count", response.data)
-        self.assertIn("next", response.data)
-        self.assertIn("previous", response.data)
-        self.assertIn("results", response.data)
-        self.assertIn("id", response.data['results'][0])
-        self.assertIn("user", response.data['results'][0])
-        self.assertIn("forum_question", response.data['results'][0])
-        self.assertIn("created_at", response.data['results'][0])
-```
-
-- I have implemented the semantic search mechanism for forum and quiz search.
-- Implementation of the **Logic** of semantic search:
-```
-def get_ids(word_id):
-    return_array = [word_id]
-
-    url = 'https://babelnet.io/v9/getOutgoingEdges'
-    params = {
-        'id': word_id,
-        'key': api_key,
-    }
-    response = requests.get(url, params=params)
-    if response.status_code != 200:
-        raise Exception(f"Error fetching from BabelNet API. Status code: {response.status_code}")
-    
-    data = response.json()
-    for value in data:
-        if value.get("language") == "EN" or value.get("language") == "TR":
-            # if value.get("pointer").get("shortName") != "related":
-            #     return_array.append(value.get("target"))
-            return_array.append(value.get("target"))    
-    
-    return return_array
-```
-- **Model ViewSet** implementation of semantic search for forum:
-```
-class ForumSemanticSearchView(ListAPIView):
-    queryset = ForumQuestion.objects.all().order_by('-created_at')
-    serializer_class = ForumQuestionSerializer
-    pagination_class = ForumQuestionPagination
-    
-    def get_queryset(self):
-        word_id = self.request.query_params.get('id')
-        if not word_id:
-            raise ValueError('Parameter "id" is required.')
-        linked_data_ids = get_ids(word_id)  # Make sure this function exists
-        return self.queryset.filter(tags__linked_data_id__in=linked_data_ids)
-
-    def handle_exception(self, exc):
-        if isinstance(exc, ValueError):
-            return Response({'error': str(exc)}, status=status.HTTP_400_BAD_REQUEST)
-        return super().handle_exception(exc)
-```
-- **Model ViewSet** implementation of semantic search for quiz:
-```
-class QuizSemanticSearchView(ListAPIView):
-    queryset = Quiz.objects.all().order_by('-created_at')
-    serializer_class = QuizSerializer
-    pagination_class = QuizPagination
-
-    def get_queryset(self):
-        word_id = self.request.query_params.get('id')
-        if not word_id:
-            raise ValueError('Parameter "id" is required.')
-        linked_data_ids = get_ids(word_id)  # Make sure this function exists
-        return self.queryset.filter(tags__linked_data_id__in=linked_data_ids)
-
-    def handle_exception(self, exc):
-        if isinstance(exc, ValueError):
-            return Response({'error': str(exc)}, status=status.HTTP_400_BAD_REQUEST)
-        return super().handle_exception(exc)
-```
-
+- I have implemented the upvote and downvote endpoint in forum questions. Our forum questions have many fields that can be filled by the creator of the forum question and also by other users. The interactive features that enable other users to interact with the forum questions include upvoting and downvoting. Upvoting and downvoting are correlated to each other, meaning when one is active, the other one becomes deactivated. One user only upvotes or downvotes any forum post(question). Also, users can take back their upvote or downvote and become neutral to that forum post. These two endpoints are separated from each other so that in our database, they become easy to fetch. 
+- The endpoints are as follows: `api/v1/forum-upvote/` and `api/v1/forum-downvote/`
 - Example Call for Upvote Endpoint: 
-- Example Call for Semantic Search Endpoint:
+```
+curl -X 'GET' 'http://138.68.97.90/api/v1/forum-upvote/?page=1&per_page=3' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzMzNDk5MzIwLCJpYXQiOjE3MzI4OTQ1MjAsImp0aSI6ImMwY2M4OGI1NjI4ZDRiZjJhMmUwZmFiNDk0ODcyOTVmIiwidXNlcl9pZCI6NH0.Ih1W3bVDCbLpyZNMz6YQXMlw4XL_X44sbu9gQzxLfQI'
+```
+
+- Example response for the previous call (upvote forum question):
+```
+{
+  "count": 3,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 35,
+      "user": 4,
+      "forum_question": 3,
+      "created_at": "2024-11-25T15:29:24.266874Z"
+    },
+    {
+      "id": 34,
+      "user": 4,
+      "forum_question": 2,
+      "created_at": "2024-11-25T15:29:23.415040Z"
+    },
+    {
+      "id": 3,
+      "user": 4,
+      "forum_question": 1,
+      "created_at": "2024-11-25T07:45:48.520464Z"
+    }
+  ]
+}
+```
+
+- Example Call for Downvote Endpoint: 
+```
+curl -X 'GET' 'http://138.68.97.90/api/v1/forum-downvote/?page=1&per_page=3' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzMzNDk5ODg1LCJpYXQiOjE3MzI4OTUwODUsImp0aSI6IjE0ODI3OWNlMjQ0OTRkMDU5ZmYzNTUyNzIxYzU3ZmU0IiwidXNlcl9pZCI6NX0.bNQxGZoPmVgNBoqI44dLHo4AA9KTRIYxr6ugX4zEzDo'
+```
+
+- Example response for the previous call (downvote forum question):
+```
+{
+  "count": 5,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 27,
+      "user": 5,
+      "forum_question": 2,
+      "created_at": "2024-11-29T15:47:42.684177Z"
+    },
+    {
+      "id": 26,
+      "user": 5,
+      "forum_question": 14,
+      "created_at": "2024-11-29T15:47:39.917154Z"
+    },
+    {
+      "id": 25,
+      "user": 5,
+      "forum_question": 13,
+      "created_at": "2024-11-29T15:47:39.148501Z"
+    },
+    {
+      "id": 24,
+      "user": 5,
+      "forum_question": 15,
+      "created_at": "2024-11-29T15:47:37.731433Z"
+    },
+    {
+      "id": 23,
+      "user": 5,
+      "forum_question": 16,
+      "created_at": "2024-11-29T15:47:35.368187Z"
+    }
+  ]
+}
+```
+
+- I have implemented the semantic search mechanism for forum and quiz search. Though not currently added to our software product, semantic search will provide a search experience to the users that will help find the semantically related forum questions and quizzes. Learning opportunity to the user will increase. 
+- The endpoints are as follows: `api/v1/semantic-search-forum/` and `api/v1/semantic-search-quiz/`
+- Example Call for Forum Semantic Search Endpoint:
+```
+curl -X 'GET' 'http://138.68.97.90/api/v1/semantic-search-forum/?page=1&per_page=3&id=bn:00101361a'
+```
+
+- Example response for the previous call (forum semantic search):
+```
+{
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 2,
+      "title": "What’s the difference between \"shy\" and \"reserved\"?",
+      "question": "Hello! I often see the words \"shy\" and \"reserved\" used in English, but I’m not sure if they mean the same thing. Can anyone explain the difference? Examples would be great too!",
+      "tags": [
+        {
+          "name": "reserved",
+          "linked_data_id": "bn:00109713a",
+          "description": "Marked by self-restraint and reticence"
+        },
+        {
+          "name": "shy",
+          "linked_data_id": "bn:00101361a",
+          "description": "Lacking self-confidence"
+        },
+        {
+          "name": "emotion",
+          "linked_data_id": "bn:00030581n",
+          "description": "Any strong feeling"
+        },
+        {
+          "name": "vocabulary",
+          "linked_data_id": "bn:00080171n",
+          "description": "A listing of the words used in some enterprise"
+        }
+      ],
+      "author": {
+        "id": 4,
+        "username": "muhammet_41",
+        "email": "muhammet@gmail.com",
+        "full_name": "Muhammet Emin Çiftçi",
+        "avatar": "https://api.dicebear.com/9.x/avataaars/webp?accessories=eyepatch,kurt,prescription01&seed=Samuel Watson"
+      },
+      "created_at": "2024-11-25T07:49:09.445405Z",
+      "answers_count": 1,
+      "is_bookmarked": null,
+      "is_upvoted": null,
+      "upvotes_count": 3,
+      "is_downvoted": null,
+      "downvotes_count": 1,
+      "answers": [
+        {
+          "id": 4,
+          "answer": "Actually, there is no difference at all",
+          "author": {
+            "id": 6,
+            "username": "ali",
+            "email": "ali@email.com",
+            "full_name": "Ali Yılmaz",
+            "avatar": "https://api.dicebear.com/9.x/avataaars/webp?accessories=eyepatch,kurt,prescription01&seed=Rebecca Weiss"
+          },
+          "created_at": "2024-11-25T12:49:30.861025Z",
+          "is_my_answer": null,
+          "is_upvoted": null,
+          "is_downvoted": null,
+          "upvotes_count": 1,
+          "downvotes_count": 1,
+          "forum_question": 2
+        }
+      ],
+      "is_my_forum_question": false,
+      "quiz_question": null,
+      "quiz_question_type": null
+    }
+  ]
+}
+```
 
 #### Code Related Significant Issues
 
