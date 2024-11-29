@@ -13,6 +13,7 @@
 
 - Defining and describing the boundaries of the standards we will adhere to implement frontend code.
 - API Contract for Quiz and Forum Domains.
+- Refactoring & Refining Auth logic on FE.
 - Quiz Feature FE implementation.
 - Forum Feature FE implementation.
 - Describing Schema Validation and Data Fetching Standards for FE.
