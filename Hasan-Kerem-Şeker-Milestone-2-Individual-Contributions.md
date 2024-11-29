@@ -207,6 +207,9 @@ Response Body
 | Implement Upvote and Downvote mechanism | Created mechanism to implement upvoting, downvoting, and rescinding vote mechanism for forum questions and answers | [#638](https://github.com/bounswe/bounswe2024group11/issues/638) [#613](https://github.com/bounswe/bounswe2024group11/pull/613)|
 |Implement Forum Question Bookmark | Implemented bookmarking and unbookmarking mechanism| [#637](https://github.com/bounswe/bounswe2024group11/issues/637) [#613](https://github.com/bounswe/bounswe2024group11/pull/613)|
 | Implement Forum Question Details | Created a page showing a forum questions answers which can be reached by clicking a forum question on the forum feed | [#591](https://github.com/bounswe/bounswe2024group11/pull/591) [593](https://github.com/bounswe/bounswe2024group11/issues/593) |
+| Implement Forum View Feed  | Created the forum feed which shows the forum questions |[#591](https://github.com/bounswe/bounswe2024group11/pull/591) [#592](https://github.com/bounswe/bounswe2024group11/issues/592) |
+| Implement Forum Pagination On ClientSide | Implemented pagination for the forum page to show forum questions in a paginated manner| [#675](https://github.com/bounswe/bounswe2024group11/issues/675) [#680](https://github.com/bounswe/bounswe2024group11/pull/680/commits/f8bae35be674a98ad50572297a8155f17f5e27cb)|
+| Implement Create Forum Question for Client | | []() [#613](https://github.com/bounswe/bounswe2024group11/pull/613)|
 
 #### Management Related Significant Issues
 
