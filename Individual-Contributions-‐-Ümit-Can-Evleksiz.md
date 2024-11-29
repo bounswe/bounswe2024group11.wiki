@@ -11,8 +11,12 @@
 
 #### Main Contributions
 
-- Validating schemas
-- Word assesment feature
+- Defining and describing the boundaries of the standards we will adhere to implement frontend code.
+- API Contract for Quiz and Forum Domains.
+- Quiz Feature FE implementation.
+- Forum Feature FE implementation.
+- Describing Schema Validation and Data Fetching Standards for FE.
+- Deployment (Dockerfile) for FE code. 
 
 #### API Contributions
 
