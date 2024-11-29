@@ -814,15 +814,9 @@ An example response:
 
 #### Code Related Significant Issues
 
-|Issue Title|Description|Issue and/or PR Link|
-|-----------|-----------|--------------------|
-|Schema Validation | Developed schemas and tested the API responses with them | [#23](https://github.com/bounswe/bounswe2024group11/) [#24](https://github.com/bounswe/bounswe2024group11/)
-
-#### Management Related Significant Issues
-
-|Issue Title|Description|Issue and/or PR Link|
-|-----------|-----------|--------------------|
-|Schema Validation | Developed schemas and tested the API responses with them | [#23](https://github.com/bounswe/bounswe2024group11/) [#24](https://github.com/bounswe/bounswe2024group11/)
+|Issue|
+|-----------|
+| [#724](https://github.com/bounswe/bounswe2024group11/issues/724)
 
 #### PRs
 
@@ -834,7 +828,7 @@ An example response:
 |[#654](https://github.com/bounswe/bounswe2024group11/pull/654) | It seems there was no conflict at all. |
 |[#659](https://github.com/bounswe/bounswe2024group11/pull/659) | It was a big PR. While developing features, I regularly merge the current changes from the base branch. So, there was no significant conflict. |
 |[#670](https://github.com/bounswe/bounswe2024group11/pull/670) | I don't remember what happened. |
-|[#676](https://github.com/bounswe/bounswe2024group11/pull/676) | ... |
+|[#676](https://github.com/bounswe/bounswe2024group11/pull/676) | It seems there was no conflict at all. |
 |[#706](https://github.com/bounswe/bounswe2024group11/pull/706) | I don't remember what happened. But I remember there are some node_modules and package.json files in an unexpected place. I talked with the PR owner and then removed them. |
 |[#715](https://github.com/bounswe/bounswe2024group11/pull/715) | It was a big PR. While developing features, I regularly merge the current changes from the base branch. So, there was no significant conflict. |
 
