@@ -13,7 +13,7 @@
 - As a team member, I documented many wiki pages for our convenience and lab tasks including meeting notes, standards documentation, user stories etc.
 
 #### API Contributions
-- I have implemented the upvote and downvote endpoint in forum questions.
+- I have implemented the upvote and downvote endpoint in forum questions. Our forum questions have many fields that can be filled by the creator of the forum question and also by other users. The interactive features that enable other users to interact with the forum questions include upvoting and downvoting. Upvoting and downvoting are correlated to each other, meaning when one is active, the other one becomes deactivated. One user only upvotes or downvotes any forum post(question). Also, users can take back their upvote or downvote and become neutral to that forum post. These two endpoints are separated from each other so that in our database, they are easy to fetch. 
 - **Model** implementation for the upvote and downvote endpoints:
 ```
 class ForumAnswerUpvote(models.Model):
