@@ -66,11 +66,18 @@
 
 | Task | Type |Estimated Time |Time Taken |
 | :-------- | :-----:  | -----: | -----: |
-| | | | |
+| Documented [User Stories](https://github.com/bounswe/bounswe2024group11/wiki/User-Stories) [Issue](https://github.com/bounswe/bounswe2024group11/issues/614)| Repo | 2 hours | 1.5 hours |
+|Created [Lab Report 6](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%236) [Issue](https://github.com/bounswe/bounswe2024group11/issues/616) |Repo | 30 minutes| 30 minutes |
+| Documented [Meeting #7 notes](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%237). [Issue](https://github.com/bounswe/bounswe2024group11/issues/627). |Repo  | 30 minutes | 30 minutes |
 
-## Week 9: November 18 - December 1
+## Week 9: November 18 - November 24
 
 | Task | Type |Estimated Time |Time Taken |
 | :-------- | :-----:  | -----: | -----: |
-| | | | |
+| Documented [Meeting #8 notes](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%238). [Issue](https://github.com/bounswe/bounswe2024group11/issues/643). |Repo  | 30 minutes | 30 minutes |
+|Created [Lab Report 7](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%237) [Issue](https://github.com/bounswe/bounswe2024group11/issues/649) |Repo | 30 minutes| 30 minutes |
+|Implemented Upvote, Downvote and Bookmark on Forum Questions for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/668) | Mobile - Design | 1 day |1.5 days |
+|Implemented Create Answer on forumQuestionDetail for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/677) | Mobile - Design | 4 hours |4.5 hours |
+|Implemented Voting mechanism on Forum Answers for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/705) | Mobile - Design | 3 hours |3 hours |
+
 
