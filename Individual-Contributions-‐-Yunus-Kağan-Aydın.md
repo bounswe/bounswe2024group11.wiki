@@ -7,9 +7,9 @@
 
 #### Main Contributions
 
-- Develop a mock data for leaderboard screen.
-- Implement forum feed, question and answer screens.
-- Implement upvote/downvote/bookmark mechanisms on forum question and answer screens
+- Develop a mock data for leaderboard screen in order to display a well structured quiz and forum leaderboard components with a proper UI.
+- Implement forum feed, question and answer screens with proper UI and UX.
+- Implement well structured upvote/downvote/bookmark mechanisms with refresh component on forum question and answer screens.
 
 #### API Contributions
 
