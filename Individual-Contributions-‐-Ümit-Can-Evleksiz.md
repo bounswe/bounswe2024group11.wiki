@@ -337,4 +337,6 @@ export const dictionarySchema = object({
   - Visual Design: Enhancing aesthetic appeal without compromising usability.
   - Best Practices: Aligning with modern accessibility standards and design principles for robust, future-proof solutions.
 
+- For key features like forum question tagging, quiz rendering, and profile integration, I took ownership of both the client and server-side work, ensuring they worked together smoothly. I also prioritized creating better error-handling pages and refining schemas to avoid mismatches between the frontend and backend. My goal was to keep things simple, clear, and functional while making the app more secure and accessible for everyone.
+
 ---
