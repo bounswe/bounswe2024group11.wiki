@@ -826,15 +826,15 @@ An example response:
 
 #### PRs
 
-|PR | Summary |
+|PR | Conflict Summary |
 |---|---------|
-|[#591](https://github.com/bounswe/bounswe2024group11/pull/591) | ... |
-|[#610](https://github.com/bounswe/bounswe2024group11/pull/610) | ... |
-|[#646](https://github.com/bounswe/bounswe2024group11/pull/646) | ... |
-|[#654](https://github.com/bounswe/bounswe2024group11/pull/654) | ... |
-|[#659](https://github.com/bounswe/bounswe2024group11/pull/659) | ... |
-|[#670](https://github.com/bounswe/bounswe2024group11/pull/670) | ... |
+|[#591](https://github.com/bounswe/bounswe2024group11/pull/591) | It seems there was no conflict at all. |
+|[#610](https://github.com/bounswe/bounswe2024group11/pull/610) | It seems there was no conflict at all. |
+|[#646](https://github.com/bounswe/bounswe2024group11/pull/646) | - |
+|[#654](https://github.com/bounswe/bounswe2024group11/pull/654) | It seems there was no conflict at all. |
+|[#659](https://github.com/bounswe/bounswe2024group11/pull/659) | It was a big PR. While developing features, I regularly merge the current changes from the base branch. So, there was no significant conflict. |
+|[#670](https://github.com/bounswe/bounswe2024group11/pull/670) | I don't remember what happened. |
 |[#676](https://github.com/bounswe/bounswe2024group11/pull/676) | ... |
-|[#706](https://github.com/bounswe/bounswe2024group11/pull/706) | ... |
+|[#706](https://github.com/bounswe/bounswe2024group11/pull/706) | I don't remember what happened. But I remember there are some node_modules and package.json files in an unexpected place. I talked with the PR owner and then removed them. |
 |[#715](https://github.com/bounswe/bounswe2024group11/pull/715) | It was a big PR. While developing features, I regularly merge the current changes from the base branch. So, there was no significant conflict. |
 
