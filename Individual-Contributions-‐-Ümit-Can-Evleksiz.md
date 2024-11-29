@@ -29,6 +29,9 @@
 #### API Contributions
 
 Created initial quiz and forum schemas. Upon the implementation of backend, refined them over time as we added new features.
+HTTP API req/res can be found at [here](https://github.com/bounswe/bounswe2024group11/wiki/Individual-Contributions-%E2%80%90-Hasan-Kerem-%C5%9Eeker#api-contributions)
+
+Here is the client code to correctly validate and use responses.
 
 - Quiz Schema
 
