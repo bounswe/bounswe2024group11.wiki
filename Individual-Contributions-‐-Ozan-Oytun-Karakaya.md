@@ -1,4 +1,4 @@
-### Individual Contributions of Ozan Oytun Karakaya
+### Individual Contributions of Ozan Oytun Karakaya for Customer Milestone 2
 
 #### Responsibilities
 
