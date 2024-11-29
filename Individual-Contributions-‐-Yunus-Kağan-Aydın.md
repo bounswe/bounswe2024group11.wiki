@@ -1,7 +1,8 @@
 ### Yunus Kağan Aydın
 #### Responsibilities
 
-- Develop mobile application
+- Develop mobile components
+- Deploy mobile application apk
 - Documentation of meetings, lab reports etc.
 
 #### Main Contributions
@@ -12,7 +13,7 @@
 
 #### API Contributions
 
-- You can write here if you have developed an API (Not necessarily writing the Django code) For instance Ümit has contributed to quiz detail page schema 
+- I didn't have any responsibility on writing API endpoints. 
 
 #### Code Related Significant Issues
 
@@ -46,6 +47,6 @@
 
 #### Additional
 
-I have also documented the following. I have been with a friend when they were developing this endpoint. I was the main responsible for managing API contracts...
+I have been with Muhammed Emin Arayıcı when he was deploying the mobile app. I gave feedback as I tried the operations on my physical android device.
 
 ---
