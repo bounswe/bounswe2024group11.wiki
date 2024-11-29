@@ -90,7 +90,7 @@
 
 #### Code Related Significant Issues and PRs
 
-| Tasks, Issues and PRs                                                      
+| Code-related significant issues and PRs                                                      
 |-----------------------------------------------------------
 | Implement rate quiz endpoint [issue](https://github.com/bounswe/bounswe2024group11/issues/617), [PR](https://github.com/bounswe/bounswe2024group11/pull/611) 
 | Close backend PRs, branches with Ozan, Ceyda, and Çiftçi [issue1](https://github.com/bounswe/bounswe2024group11/issues/623), [issue2](https://github.com/bounswe/bounswe2024group11/issues/622) 
