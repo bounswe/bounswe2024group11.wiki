@@ -21,7 +21,7 @@
 #### Code Related Significant Issues
 
 |Issue Title|Description|Issue and/or PR Link|
-|-----------|-----------|--------------------|
+|:-----------|:-----------|:--------------------|
 |Schema Validation | Developed schemas and tested the API responses with them | [#23](https://github.com/bounswe/bounswe2024group11/) [#24](https://github.com/bounswe/bounswe2024group11/)
 
 #### Management Related Significant Issues
