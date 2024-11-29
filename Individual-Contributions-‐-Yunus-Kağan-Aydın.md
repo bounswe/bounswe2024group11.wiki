@@ -49,6 +49,7 @@
 #### Additional
 
 I have been with Muhammed Emin Arayıcı when he was deploying the mobile app. I gave feedback as I tried the operations on my physical android device.
+
 I have been with Muhammet Emin Çiftçi on creating and documenting the user stories.
 
 ---
