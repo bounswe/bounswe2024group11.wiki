@@ -57,7 +57,7 @@
 
 | Task | Type |Estimated Time |Time Taken |
 | :-------- | :-----:  | -----: | -----: |
-|Implemented Leaderboard Screens for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/598#issue-2635356914) |Mobile - Design |4 hours  | 4 hours |
+|Implemented Leaderboard Screens for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/598#issue-2635356914), [PR](https://github.com/bounswe/bounswe2024group11/pull/654) |Mobile - Design |4 hours  | 4 hours |
 |Created [Lab Report 5](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%235) [Issue](https://github.com/bounswe/bounswe2024group11/issues/607) |Repo | 30 minutes| 30 minutes |
 
 
@@ -76,8 +76,8 @@
 | :-------- | :-----:  | -----: | -----: |
 | Documented [Meeting #8 notes](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%238). [Issue](https://github.com/bounswe/bounswe2024group11/issues/643). |Repo  | 30 minutes | 30 minutes |
 |Created [Lab Report 7](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%237) [Issue](https://github.com/bounswe/bounswe2024group11/issues/649) |Repo | 30 minutes| 30 minutes |
-|Implemented Upvote, Downvote and Bookmark on Forum Questions for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/668) | Mobile - Design | 1 day |1.5 days |
-|Implemented Create Answer on forumQuestionDetail for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/677) | Mobile - Design | 4 hours |4.5 hours |
-|Implemented Voting mechanism on Forum Answers for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/705) | Mobile - Design | 3 hours |3 hours |
+|Implemented Upvote, Downvote and Bookmark on Forum Questions for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/668), [PR](https://github.com/bounswe/bounswe2024group11/pull/670) | Mobile - Design | 1 day |1.5 days |
+|Implemented Create Answer on forumQuestionDetail for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/677), [PR](https://github.com/bounswe/bounswe2024group11/pull/676) | Mobile - Design | 4 hours |4.5 hours |
+|Implemented Voting mechanism on Forum Answers for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/705), [PR](https://github.com/bounswe/bounswe2024group11/pull/706) | Mobile - Design | 3 hours |3 hours |
 
 
