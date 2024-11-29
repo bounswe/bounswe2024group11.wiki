@@ -48,7 +48,8 @@
 
 | Task | Type |Estimated Time |Time Taken |
 | :-------- | :-----:  | -----: | -----: |
-| | | | |
+| Documented [Meeting #6 notes](https://github.com/bounswe/bounswe2024group11/wiki/Meeting-%236). [Issue](https://github.com/bounswe/bounswe2024group11/issues/590). |Repo  | 30 minutes | 30 minutes |
+
 
 
 
@@ -56,7 +57,8 @@
 
 | Task | Type |Estimated Time |Time Taken |
 | :-------- | :-----:  | -----: | -----: |
-| | | | |
+|Implemented Leaderboard Screens for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/598#issue-2635356914) |Mobile - Design |4 hours  | 4 hours |
+|Created [Lab Report 5](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%235) [Issue](https://github.com/bounswe/bounswe2024group11/issues/607) |Repo | 30 minutes| 30 minutes |
 
 
 
