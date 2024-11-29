@@ -230,6 +230,10 @@ Response Body
 
 |PR | Summary |
 |---|---------|
-|[#12](https://github.com/bounswe/bounswe2024group11/) | The quiz card component had conflicts with the demo component Hasan Kerem had made. The conflict was resolved by only accepting my branch because it is the source of truth for code responsible for design 
+|[#680](https://github.com/bounswe/bounswe2024group11/pull/680) | fix(client): can load quiz page |
+|[#695](https://github.com/bounswe/bounswe2024group11/pull/695) | feat(client): implement view hint |
+|[#707](https://github.com/bounswe/bounswe2024group11/pull/707) | feat(client): create initial profile page |
+|[#613](https://github.com/bounswe/bounswe2024group11/pull/613) | lab(client): lab6 work  |
+|[#646](https://github.com/bounswe/bounswe2024group11/pull/646) | lab: work done for lab7 & forum integration  |
 
 ---
