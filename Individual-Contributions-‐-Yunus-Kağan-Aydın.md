@@ -32,9 +32,10 @@
 |Document the Meeting 6 | Documented the meeting notes for Meeting 6. | [#590](https://github.com/bounswe/bounswe2024group11/issues/590)|
 |Document the Meeting 7 | Documented the meeting notes for Meeting 7. | [#627](https://github.com/bounswe/bounswe2024group11/issues/627)|
 |Document the Meeting 8 | Documented the meeting notes for Meeting 8. | [#643](https://github.com/bounswe/bounswe2024group11/issues/643)|
-|Create Lab Report 5 | The tasks and plans which is created in the 5th lab should be documented. | [#607](https://github.com/bounswe/bounswe2024group11/issues/607)|
-|Create Lab Report 6 | The tasks and plans which is created in the 6th lab should be documented. | [#616](https://github.com/bounswe/bounswe2024group11/issues/616)|
-|Create Lab Report 7 | The tasks and plans which is created in the 7th lab should be documented. | [#649](https://github.com/bounswe/bounswe2024group11/issues/649)|
+|Create Lab Report 5 | The tasks and plans which is created in the 5th lab were documented. | [#607](https://github.com/bounswe/bounswe2024group11/issues/607)|
+|Create Lab Report 6 | The tasks and plans which is created in the 6th lab were documented. | [#616](https://github.com/bounswe/bounswe2024group11/issues/616)|
+|Create Lab Report 7 | The tasks and plans which is created in the 7th lab were documented. | [#649](https://github.com/bounswe/bounswe2024group11/issues/649)|
+|Document User Stories | We have written two user stories as a proof of work in Lab 6. |[#614](https://github.com/bounswe/bounswe2024group11/issues/614) |
 
 #### PRs
 
@@ -48,5 +49,6 @@
 #### Additional
 
 I have been with Muhammed Emin Arayıcı when he was deploying the mobile app. I gave feedback as I tried the operations on my physical android device.
+I have been with Muhammet Emin Çiftçi on creating and documenting the user stories.
 
 ---
