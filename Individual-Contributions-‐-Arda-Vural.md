@@ -17,6 +17,8 @@
 This API helps user to get the translation of the answer for different type of questions (mainly type 1 and type 2) and provides reliability.
 Inputs : Word's Babelnet Id (id), Question Type(type)
 
+_/api/v1/get-translation/?type={type}&id={babelnet_id}_
+
 Here is a sample call for type 2 to the endpoint from the terminal :
 ```bash
 curl -X GET "http://138.68.97.90/api/v1/get-translation/?type=type2&id=00007381n" \
@@ -107,13 +109,14 @@ An example response for type 1 question:
 |PR | Summary |
 |---|---------|
 |[#645](https://github.com/bounswe/bounswe2024group11/pull/645) | This PR which I have reviewed is related to basic database fixtures getting prepared, and improvements to  existing fixtures, as well as adding new ones for recently added models, ensuring readiness for demonstration. There was not any conflicts. |
-|[#717](https://github.com/bounswe/bounswe2024group11/pull/717) | This PR is related to unit tests of get translation endpoint which I have implemented in detail to ensure reliability and consistency aswell. There was not any conflicts.
-|[#669](https://github.com/bounswe/bounswe2024group11/pull/669) | This PR is related to implementing get translation endpoint functionality for different type of questions to assist users. There was no significant conflicts.
-
-
+|[#717](https://github.com/bounswe/bounswe2024group11/pull/717) | In this PR, Unit tests have been implemented for the Get Translation Endpoint to ensure its functionality and reliability. The tests cover success cases, error handling for invalid inputs, and edge cases to validate robustness and consistent performance. There was not any conflicts.
+|[#669](https://github.com/bounswe/bounswe2024group11/pull/669) |In this PR, An endpoint has been implemented to assist in generating candidate translations for quiz questions. This endpoint accepts two inputs: a BabelNet ID of the word, and the question type. Based on these inputs, it returns a list of possible translation suggestions for either EN-TR or TR-EN, depending on the specified question type. This functionality helps the process of creating quiz answers by providing relevant translation options efficiently. There was no significant conflicts.
+|[#646](https://github.com/bounswe/bounswe2024group11/pull/646) | Works done in the Lab7 such as documenting comprehensive software quality plan, defining unit test goals, outlining strategy for integration testing.
+|[#615](https://github.com/bounswe/bounswe2024group11/pull/615) | Works done in the Lab6 such as implementing and designing creation of answers for forum questions.
 
 #### Additional
 
-I have also documented the following. I have been with a friend when they were developing this endpoint. I was the main responsible for managing API contracts...
+I have been actively taking a role in the designing process in general. I have also implemented an endpoint for Upvote and Downvote for the forum question. However, we have decided on a different design and this endpoint was not being used anymore. So, Another endpoint is written by Emin Çiftçi and Ozan.
+
 
 ---
