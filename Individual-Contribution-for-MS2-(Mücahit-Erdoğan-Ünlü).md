@@ -10,11 +10,11 @@
 #### Main Contributions
 
 1. API Implementations:
-1.1. Rate Quiz endpoint
-1.2. Take Quiz endpoint
-1.3. Improve Quiz model architecture
-1.4. Upvote-downvote for forum questions
-1.5. Upvote-downvote for forum answers
+* 1.1. Rate Quiz endpoint
+* 1.2. Take Quiz endpoint
+* 1.3. Improve Quiz model architecture
+* 1.4. Upvote-downvote for forum questions
+* 1.5. Upvote-downvote for forum answers
 2. I prepared database fixtures to populate the database
 3. Take active part in integrating backend with mobile and web
 
