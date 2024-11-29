@@ -47,5 +47,5 @@
 |-----------------------------------------------------------|-----------|------------|-----|
 | [Implemented Hint Mechanism](https://github.com/bounswe/bounswe2024group11/issues/686) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/695) | Implementation(Client) | 1 hour | 3 hours |
 |[Implemented Forum Pagination On ClientSide](https://github.com/bounswe/bounswe2024group11/issues/675) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/680/commits/f8bae35be674a98ad50572297a8155f17f5e27cb) which contains client/src/hooks/pagination.ts file. | Implementation(Client) | 1 hour | 2 hours |
-| [Implemented Initial Profile Page](https://github.com/bounswe/bounswe2024group11/pull/707) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/issues/723) | Implementation(Client) | 2 hours | 3 hours |
+| [Implemented Initial Profile Page](https://github.com/bounswe/bounswe2024group11/issues/723) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/707) | Implementation(Client) | 2 hours | 3 hours |
 | [Connected Quizzes Page to the Backend](https://github.com/bounswe/bounswe2024group11/pull/680) | Implementation(Client) | 2 hours | 2.5 hours |
