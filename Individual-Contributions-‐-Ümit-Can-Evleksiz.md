@@ -12,6 +12,7 @@
 - Designing and defining API contracts, including request and response schemas.
 - Enhancing the user experience (UX) and user interface (UI) of the frontend application.
 - Enforcing WCAG, WAI-ARIA, and SVG standards in the frontend application to ensure accessibility and compliance.
+- Library/Package management for FE app. Introduce new ones or discard irrelevant ones as per the application needs.
 
 ## Main Contributions
 
