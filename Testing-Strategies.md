@@ -114,8 +114,55 @@ Integration and end-to-end tests are currently located under `./client/src/tests
 - [ ] Integration tests are moved to `./client/src/tests/integration`.
 - [ ] At least one end-to-end test validates a complete user workflow for critical application features.
 
+---
 
 ### Mobile
+
+We will use **Vitest** for unit testing and the **React Native Testing Library** for integration testing to validate mobile application behavior. These tools ensure that the mobile app performs as expected, both in isolation and under simulated real-world user interactions.
+
+
+#### Unit Tests
+
+###### Overview
+
+We have chosen **Vitest** for unit testing because it integrates well with our existing ecosystem and provides fast, efficient, and straightforward testing of standalone utility functions. Unit tests will focus on pure JavaScript/TypeScript functions that do not depend on the mobile environment.
+
+###### Organization
+
+- Unit tests will be located in `./mobile/app/tests/unit/`.
+- They will focus on isolated TypeScript logic that does not rely on React Native or device-specific functionality.
+
+###### Acceptance Criteria
+- [ ] Unit tests are written for most of the new utility functions introduced with features.
+- [ ] All unit tests are moved to `./mobile/app/tests/unit/`.
+
+
+
+#### Integration Tests
+
+###### Overview
+
+The **React Native Testing Library** will be used for integration testing. This library is specifically designed for React Native apps and allows us to validate **component rendering**, **state management**, and **interactions with the React Native environment**.
+
+Integration tests will focus on:
+- Component-level validation, ensuring forms handle state correctly.
+- Navigation functionality.
+- Components interacting with APIs or mock APIs properly.
+
+###### Organization
+- Integration tests will be located in `./mobile/app/tests/integration/`.
+
+###### Acceptance Criteria
+- [ ] Integration tests are written for each key feature (e.g., Profile, Quizzes, Forum Questions).
+- [ ] Integration tests validate component rendering, state changes, and API interactions.
+- [ ] All integration tests are moved to `./mobile/app/tests/integration/`.
+
+
+##### Additional Notes
+
+- **Device compatibility** will be verified by running E2E tests on both Android and iOS emulators, as well as physical devices when possible.
+- We will monitor **code coverage**, it should be targeting at least **80% coverage** across all tests.
+- **CI/CD pipelines** will try to execute all tests to ensure reliability and performance in diverse environments.
 
 As stated in the frontend section; the unit tests are only effective in areas without dependencies on external systems and since most mobile functionality is tightly coupled with either the server or browser APIs, we focused on testing vanilla TypeScript utilities, namely a function combining the different types of hints fetched from the backend. 
 
