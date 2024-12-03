@@ -1,4 +1,4 @@
-### General Testing Plan
+## General Testing Plan
 
 The general test plan for the project includes the following testing strategies:
 
@@ -16,18 +16,66 @@ The general test plan for the project includes the following testing strategies:
 
 This strategy aims to ensure comprehensive coverage and quality assurance at all levels of the development cycle.
 
-#### Backend
-Unit tests are widely used for almost every endopoint we have implemented. For most of the endpoints, we write the unit test after the implementation of that endpoint, which is a very straightforward method. On the other hand, for a few endpoints we have tried to write the tests before the implementation, resulting in test driven implementation. Both methods have been helpful in testing and developing safe endpoints. 
+### Backend
 
-The tests can be found under `./backend/core/tests`
+We will use Django's built-in testing framework, specifically **APITestCase** and **APIClient**, to ensure robust testing for the backend. These tools are well-suited for **unit**, **integration**, and **end-to-end testing** in the context of RESTful APIs and database interactions.
+
+#### Unit Tests
+
+###### Overview
+Unit tests will focus on individual functions and methods in the backend logic, ensuring that they perform as expected in isolation. We will use Django's `TestCase` for unit testing backend functions and methods. This framework provides **database rollbacks after each test**, ensuring clean test execution.
+
+###### Organization
+- Unit tests will be organized under `./backend/core/tests/unit/`.
+- Focus will be on individual components such as utility functions, serializers, and model methods.
+
+###### Acceptance Criteria
+- [ ] Unit tests are written for all new utility functions, serializers, and model methods.
+- [ ] All unit tests are located in `./backend/core/tests/unit/`.
+
+---
+
+#### Integration Tests
+
+###### Overview
+
+Integration tests will validate interactions between different parts of the backend, such as models, serializers, and views. These tests will cover **edge cases, error handling, and data transformations**, ensuring the correctness of API endpoints and their responses.
+
+###### Organization
+- Integration tests will be organized under `./backend/core/tests/integration/`.
+
+###### Acceptance Criteria
+- [ ] Integration tests are written for each key API endpoint (e.g., User Management, Quizzes, Forum Questions).
+- [ ] Integration tests validate serializer behavior and view logic comprehensively.
+- [ ] All integration tests are located in `./backend/core/tests/integration/`.
+
+---
+
+#### End-to-End Tests
+
+###### Overview
+
+End-to-end tests will simulate real-world workflows, validating that APIs support complete user scenarios, such as registering a new user, taking a quiz, and posting to a forum.
+
+###### Organization
+- End-to-end tests will be located in `./backend/core/tests/e2e/`.
+- These tests will cover workflows that span multiple API endpoints.
+
+###### Acceptance Criteria
+- [ ] At least one end-to-end test validates a complete user workflow for critical features (e.g., User Registration and Login, Quiz Submission, Forum Posting).
+- [ ] All end-to-end tests are located in `./backend/core/tests/e2e/`.
+
+---
+
+##### Additional Notes
+
+- Testing will include validation of edge cases, error handling, and performance for critical endpoints.
+- **Code coverage** goal should be at least 80% coverage across all backend components.
+- **CI/CD pipelines** should execute all tests automatically to ensure regressions are caught early.
+
+Example Unit and Integration Tests Results :
 
 ![image](https://hackmd.io/_uploads/SJ3Fu_PmJl.png)
-
-
-Integration tests are a crucial step in our testing strategy. While unit tests focus on individual components or functions, integration tests verify that multiple components work together as expected. For our endpoints, integration tests ensure seamless interaction between various modules of the backend and, where applicable, the database or external services.
-
-
-UAT (User Acceptance Tests) are the final step for the testing phase for each endpoint. After the implementation and integration of each endpoint, we have tested if they serve their purpose as expected. We approach as a user to test the application if everything works as intended. 
 
 #### Frontend
 
