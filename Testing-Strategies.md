@@ -18,6 +18,8 @@ This strategy aims to ensure comprehensive coverage and quality assurance at all
 
 ### Backend
 
+@MucahitErdoganUnlu  @ArdaVural @ozankrkya @ceydanursen @meminciftci
+
 We will use Django's built-in testing framework, specifically **APITestCase** and **APIClient**, to ensure robust testing for the backend. These tools are well-suited for **unit**, **integration**, and **end-to-end testing** in the context of RESTful APIs and database interactions.
 
 #### Unit Tests
@@ -117,6 +119,8 @@ Integration and end-to-end tests are currently located under `./client/src/tests
 ---
 
 ### Mobile
+
+@Meminseeker @yunuskaydin
 
 We will use **Vitest** for unit testing and the **React Native Testing Library** for integration testing to validate mobile application behavior. These tools ensure that the mobile app performs as expected, both in isolation and under simulated real-world user interactions.
 
