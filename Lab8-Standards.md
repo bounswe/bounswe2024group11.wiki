@@ -29,5 +29,6 @@ Since we mostly upheld the standards up to this point, only minor fixes for the 
 
 #### Acceptance Criteria
 
-- [ ] Detect components not adhering the standards and fix them.
-- [ ] Make sure the newly added components adhere to the standards before merging them to the main branch.
+- [ ] Each component in the project adheres to defined standards, with non-compliant components detected and corrected.
+- [ ] Newly added components are verified for standard compliance before merging into the main branch.
+- [ ] [Ariakit](https://ariakit.org/) is used as the base library for building new complex components to ensure consistency and functionality.
