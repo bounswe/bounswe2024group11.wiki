@@ -33,7 +33,6 @@ Unit tests will focus on individual functions and methods in the backend logic, 
 - [ ] Unit tests are written for all new utility functions, serializers, and model methods.
 - [ ] All unit tests are located in `./backend/core/tests/unit/`.
 
----
 
 #### Integration Tests
 
@@ -49,7 +48,6 @@ Integration tests will validate interactions between different parts of the back
 - [ ] Integration tests validate serializer behavior and view logic comprehensively.
 - [ ] All integration tests are located in `./backend/core/tests/integration/`.
 
----
 
 #### End-to-End Tests
 
@@ -65,7 +63,6 @@ End-to-end tests will simulate real-world workflows, validating that APIs suppor
 - [ ] At least one end-to-end test validates a complete user workflow for critical features (e.g., User Registration and Login, Quiz Submission, Forum Posting).
 - [ ] All end-to-end tests are located in `./backend/core/tests/e2e/`.
 
----
 
 ##### Additional Notes
 
@@ -77,17 +74,48 @@ Example Unit and Integration Tests Results :
 
 ![image](https://hackmd.io/_uploads/SJ3Fu_PmJl.png)
 
-#### Frontend
+---
 
-Unit tests are only effective in areas without dependencies on external systems. Since most frontend functionality is tightly coupled with either the server or browser APIs, we focused on testing vanilla TypeScript utilities, such as relative date calculations, number differences, pluralization, and similar isolated functions.
+### Web  
 
-We have chosen Vitest as our testing framework because it is versatile and built on top of our module bundler, Vite. Its clear and intuitive API, combined with its seamless integration with our existing tools, makes it a great choice.
+@umitcan07 @hks1444  
 
-The tests can be found under `./client/src/tests`
+We will continue using [Vitest](https://vitest.dev/) as our primary framework for unit testing and will extend its use to integration testing as well. Additionally, we will incorporate [Playwright](https://playwright.dev/) for integration and end-to-end (E2E) testing to simulate real-world user interactions.
 
-![CleanShot 2024-11-27 at 19.42.02@2x](https://hackmd.io/_uploads/rJ5y36Nmkx.png)
+Unit tests will focus on runtime TypeScript functions that have no external dependencies. Integration tests will validate the behavior of features and components in conjunction with APIs and browser environments. End-to-end tests will ensure that full application flows, such as navigating through pages or completing quizzes, function as expected under simulated user conditions.
 
-#### Mobile
+#### **Unit Tests**
+
+We have selected **Vitest** because it integrates seamlessly with our existing **Vite** setup, offering excellent performance and an intuitive API. It’s particularly well-suited for testing isolated utility functions in a clean and efficient manner.
+
+Current unit tests are located in `./client/src/tests/` but will be migrated to `./client/src/tests/unit` for better organization.  
+
+![Current Unit Tests](https://camo.githubusercontent.com/44f3a37c9e2e7aa2ff148fff92615a4b0a61429b3344c401e3d6d77af929da9e/68747470733a2f2f6861636b6d642e696f2f5f75706c6f6164732f724a357933364e6d6b782e706e67)
+
+We will make sure to add new unit tests to cover all of the new _pure_ functions. We will not formally assess the test coverage because of the scarce resources.
+
+**Acceptance Criteria:**
+
+- [ ] Unit tests are written for all new utility functions introduced with features.
+- [ ] All unit tests are moved to `./client/src/tests/unit`.
+
+#### **Integration & End-to-End Tests**
+
+We will leverage **Playwright** for integration and E2E testing. Its ability to emulate various browsers and environments makes it ideal for testing the interaction of components, API integrations, and user workflows. By simulating user behavior, we can validate the robustness of features such as quizzes, forum posts, and user profiles.
+We will focus on the component-level testing, ensuring that each feature behaves as expected under different scenarios. This includes testing for rendering, props, and state management.
+
+Since we are no longer using [MSW](https://mswjs.io/) for API mocking, we will need to update our Playwright tests to use the `fetch` API directly. This will allow us to simulate API responses and ensure that our application functions as expected.
+
+Integration and end-to-end tests are currently located under `./client/src/tests`. In the future, integration tests will be moved to `./client/src/tests/integration`.
+
+**Acceptance Criteria:**
+
+- [ ] Each key route and feature (e.g., **Profile**, **Quizzes**, **Quiz**, **Forum**) has at least one integration test.
+- [ ] Integration tests are moved to `./client/src/tests/integration`.
+- [ ] At least one end-to-end test validates a complete user workflow for critical application features.
+
+
+### Mobile
 
 As stated in the frontend section; the unit tests are only effective in areas without dependencies on external systems and since most mobile functionality is tightly coupled with either the server or browser APIs, we focused on testing vanilla TypeScript utilities, namely a function combining the different types of hints fetched from the backend. 
 
