@@ -2,19 +2,20 @@
 
 1. **Quiz**
    - 1.1. Creation [WEB]
-   - 1.2. Hint creation with photos etc.
-   - 1.3. Quiz points and difficulty level [BUG]
-   - 1.4. Review local storage bug [WEB]
-   - 1.5. Review on mobile
-   - 1.6. Taking quiz question-by-question [WEB]
-   - 1.7. Photo upload
-   - 1.8. Pronunciation
-   - 1.9. Alt for photo (Backend as well)
+   - 1.3. UX fix for quiz creation [FIX, MOBILE]
+   - 1.2. Navigate to feed after creation [BUG, MOBILE]
+   - 1.2. Hint creation with photos [FEAT, WEB, MOBILE]
+       - 1.9. Alt text for photo [BACKEND, WEB, MOBILE]
+   - 1.3. Quiz points and difficulty level [BUG, BACKEND]
+   - 1.4. Review local storage bug [BUG, WEB]
+   - 1.5. Review [FIX, MOBILE]
+   - 1.6. Taking quiz question-by-question [FIX, WEB]
+   - 1.8. Pronunciation [FEAT, WEB, MOBILE]
    - 1.10. Feedback on taken quizzes
 2. **Forum**
-   - 2.1. Creation
-   - 2.2. General on mobile
-   - 2.3. Photo on forum question
+   - 2.1. Asking quiz questions[FEAT, MOBILE]
+   - 2.2. Interaction sync problem [BUG, MOBILE]
+   - 2.3. Photo on forum question [FEAT, WEB, MOBILE]
 3. **Profile**
    - 3.1. Select English proficiency (on register as well)
    - 3.2. Badge
