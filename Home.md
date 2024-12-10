@@ -57,7 +57,7 @@
 | 2024-11-05 | [Lab Report #5](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%235) |
 | 2024-11-12 | [Lab Report #6](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%236) |
 | 2024-11-19 | [Lab Report #7](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-%237) |
-
+| 2024-12-10 | [Lab Report for Lab 9](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-for-Lab-9)|
 
 ## 📆 Meeting Notes
 
