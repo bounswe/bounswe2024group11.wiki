@@ -1,10 +1,11 @@
-## Week 1: 23 - 29 September
-| Task                                                      | Type      | Time Taken |
-|:-----------------------------------------------------------|:-----------|:------------|
-| TBD                         | General   | 1.5 hour     |
 
-## Week 2: 30 September - 6 October
+
+
+## Week 3: 10-16 December
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
-| TBD                         | General   | 1.5 hour     |
+| Badge Designs                         | Design   | 2 hour     |
+| User Achievements Model & View                       | Backend & DB   | 3 hour     |
+| Profile Model -> Interests Model, Score Model                       | Backend & DB   | 1 hour     |
+| Profile Photo Upload in Register  | Frontend & Backend & DB   | 2 hour     |
 
