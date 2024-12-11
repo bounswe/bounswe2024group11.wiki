@@ -55,4 +55,5 @@
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
 | fix achievements
-| fix interests in profile [PR](https://github.com/bounswe/bounswe2024group11/pull/741) | 1 hour | 2 hours
+| fix interests in profile [PR](https://github.com/bounswe/bounswe2024group11/pull/741) |  | 1 hour | 2 hours |
+| implement reivew quiz feature [issue]() ||| 1 hour |
