@@ -50,3 +50,9 @@
 | implement quiz point calculation [issue-link](), [PR-link]() | Implementation | 2 hours | |
 | close [forum answer PR](https://github.com/bounswe/bounswe2024group11/pull/642) | Repo | 30 min | 1 hour |
 | prepare fixtures to populate DB for the demo [issue](), [commit-link]() | Database | 3 hours |
+
+## Week : 10-16 December
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----|
+| fix achievements
+| fix interests in profile [PR](https://github.com/bounswe/bounswe2024group11/pull/741) | 1 hour | 2 hours
