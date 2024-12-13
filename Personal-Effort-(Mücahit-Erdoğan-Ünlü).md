@@ -56,4 +56,6 @@
 |-----------------------------------------------------------|-----------|------------|-----|
 | fix achievements
 | fix interests in profile [PR](https://github.com/bounswe/bounswe2024group11/pull/741) |  | 1 hour | 2 hours |
-| implement reivew quiz feature [issue]() ||| 1 hour |
+| implement review quiz feature [issue](https://github.com/bounswe/bounswe2024group11/issues/751) || 1 hour | 1 hour |
+| implement achievement notification [issue](https://github.com/bounswe/bounswe2024group11/issues/763), PR |  |3 hours | 3.5 hours |
+| write issues [issue1](https://github.com/bounswe/bounswe2024group11/issues/767), [issue2](https://github.com/bounswe/bounswe2024group11/issues/763), [issue3](https://github.com/bounswe/bounswe2024group11/issues/759), [issue4](https://github.com/bounswe/bounswe2024group11/issues/758), [issue5](https://github.com/bounswe/bounswe2024group11/issues/756), [issue6](https://github.com/bounswe/bounswe2024group11/issues/708) | Management | 2 hours | 2 hours |
