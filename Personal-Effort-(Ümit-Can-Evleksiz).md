@@ -18,3 +18,5 @@
 | Profile Photo Upload in Register  | Frontend & Backend & DB   | 2 hours     |
 | Turquiz Achievements Page | Frontend | 3 hours |
 | Feed Feature Scoping | General | 2 hours |
+| User Achievements Endpoint | Backend | 1 hour |
+| Create Quiz | Frontend | 10 hours |
