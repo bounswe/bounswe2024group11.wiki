@@ -19,7 +19,7 @@
 | Turquiz Achievements Page | Frontend | 3 hours |
 | Feed Feature Scoping | General | 2 hours |
 | User Achievements Endpoint | Backend | 1 hour |
-| Create Quiz (THIS IS THE THING, LITERALLY) | Frontend | 24 hours |
+| Create Quiz ([THIS IS THE THING, LITERALLY](https://github.com/bounswe/bounswe2024group11/pull/764)) | Frontend | 24 hours |
 | Sound Effects on Take Quiz | Frontend | 2 hours |
 | VoiceOver Feature for Pronunciation | Frontend | 2 hours |
 | Product Coherence | UX, Copywriting | 1 hours |
