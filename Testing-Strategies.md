@@ -4,7 +4,7 @@ The general test plan for the project includes the following testing strategies:
 
 1. **Unit Testing**: Individual components will be tested in isolation as they are being developed to ensure they function as expected. Mock data will be used to simulate external dependencies where necessary.
 
-2. **Integration Testing**: The interaction between different modules and components will be tested to verify their proper integration and ensure data flows correctly across the system with mock data. This testing will be implemented as two features that interact with each other is developed.
+2. **Integration Testing**: The interaction between different modules and components will be tested to verify their proper integration and ensure data flows correctly across the system with mock data.This testing will be implemented as two features that interact with each other is developed.
 
 3. **Mock Data**: Mock data will be used during testing to simulate real-world inputs and edge cases, ensuring the application performs as expected under various scenarios.
 
