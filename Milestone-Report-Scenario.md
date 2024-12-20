@@ -17,4 +17,11 @@ He wants to use the forum feature of the platform in order to deeply learn about
 - "He wants to compete against other users and be able to get achievements": Turquiz has a leaderboard ranking users based on points and an achievement system displaying badges on the user profile and badges page showing all achievements
 - "He also wants to create online quizzes about the topics he likes": Turquiz allows quiz creation 
 - "He wants to tag the quizzes with the right topic tags": Turquiz allows tag addition to adding topics while creating quizzes
-- "":
+- "He believes hints can be useful in some questions": Turquiz allows adding hints while creating quizzes and displaying hints while solving quizzes.
+- "Interactive quizzes": Quizzes provide auditory feedback upon solving each question and allow users to review their mistakes which can be done by going to the quizzes taken section of the profile page.
+- "he would appreciate a feed that is tailored to his needs": Turquiz provides a homepage tailored to users' interests. The users can add and remove new interest from this page.
+- "He wants to use the forum feature of the platform to deeply learn about cars in English": Turquiz provides a forum page displaying forum questions that allow semantic searching.
+- "He wants to discover other users, that are interested in cars": Homepage and forum page containing forum questions and quizzes that have links to the profile of the authors' of the contents 
+- "Follow them for further related content in English": The profile page contains a follow button to follow users
+- "He also wants to upvote and bookmark the posts he likes, downvote the ones he dislikes": Forum questions allow users to upvote, downvote, or bookmark them.
+- " and block the authors of those posts": The profile page contains a block button to block users
