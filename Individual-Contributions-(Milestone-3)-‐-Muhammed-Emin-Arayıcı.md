@@ -1,5 +1,7 @@
 ### Muhammed Emin Arayıcı
 
+[Personal Efforts Page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Muhammed-Emin-Aray%C4%B1c%C4%B1))
+
 #### Role
 
 - Mobile
