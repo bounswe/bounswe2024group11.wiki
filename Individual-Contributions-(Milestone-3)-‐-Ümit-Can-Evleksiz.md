@@ -49,33 +49,25 @@
 
 > [56] All CM3 issues assigned to me can be found in [this link](https://github.com/bounswe/bounswe2024group11/issues?page=1&q=assignee%3A%40me+is%3Aclosed+is%3Aissue+milestone%3A%22Customer+Milestone+3%22).
 
-> All my PR's regarding the CM3 can be found in this link.
+> [21] All my PR's regarding the CM3 can be found in [this link](https://github.com/bounswe/bounswe2024group11/pulls?q=assignee%3A%40me+is%3Aclosed+is%3Apr+milestone%3A%22Customer+Milestone+3%22).
 
 #### Code-Related Significant Issues
 
 
-   | Issue | Description |
-   |:---------|-------------|
-   |[#815](https://github.com/bounswe/bounswe2024group11/issues/815)| Server-side semantic search with a few improvements on the forum loader function.
+
 
 #### Management-Related Significant Issues 
     
-   | Issue | Description |
-   |:---------|-------------|
-   |[#815](https://github.com/bounswe/bounswe2024group11/issues/815)| Server-side semantic search with a few improvements on the forum loader function.
+
    
 #### PRs
     
-   | PR | Description |
-   |:---------|-------------|
-   |[#815](https://github.com/bounswe/bounswe2024group11/issues/815)| Server-side semantic search with a few improvements on the forum loader function.
+
 
 
 #### Unit Tests 
 
-  | Unit Test | Description |
-  |:---------|-------------|
-  |[#815](https://github.com/bounswe/bounswe2024group11/issues/815)| Server-side semantic search with a few improvements on the forum loader function.
+
 
 
 #### Additional Information 
