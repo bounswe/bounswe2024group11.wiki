@@ -64,6 +64,9 @@ Glossary'de bazı yerler ayrıntılı olmuş olabilir. Sadeleşmeye gidilebilir.
 * 1.1.2.12 Registered users should be able to give text-based feedback for the quizzes they took.
 * 1.1.2.13 Registered users shall be able to see the creator of quizzes.
 * 1.1.2.14 Registered users shall be able to view a quiz feed.
+* 1.1.2.15 Registered users should be able to add hints in different categories while creating quiz questions.
+* 1.1.2.16 Registered users should be able to take hints in different categories while taking quizzes.
+* 1.1.2.17 Registered users should be able to play the pronunciation of the keyword of the quiz questions.
 
 </details>
 
