@@ -22,9 +22,9 @@
 - Created Demo Scenario for Final Milestone
 
 #### API Contributions
-1. Implemented leaderboard enpoint for user to see where s/he is ranked and the leaderboard with scores of other users aswell. This endpoint also filters blocked users. This feature contributes to the gamification related part of the project.
+1. Implemented leaderboard enpoint for user to see where s/he is ranked and the leaderboard with scores of other users aswell. This endpoint also filters blocked users. This feature is also a crucial aspect of the gamification part of the project.
 
-Here is a sample call to the endpoint from the terminal using `curl` (Before executing it, you may need to change Bearer token in the headers part with an active JWT access token of yourself):
+Here is a sample call to the endpoint from the terminal using `curl` (Do not forget to change Bearer token in the headers part with an active JWT access token of yourself):
 ```bash
 curl -X 'GET' \
   'http://138.68.102.215:8000/api/v1/leaderboard/' \
@@ -500,12 +500,12 @@ An example response:
 
 | Issue Title                                      | Description                                                                                   | Issue and/or PR Link                                                 |
 |-------------------------------------------------|-----------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
-| Implement Script for Resetting Leaderboard in Periods | I researched possible ways of implementing the related script for resetting leaderboard scores periodically and implemented the part of backend which can be adjusted.                                | [#797](https://github.com/bounswe/bounswe2024group11/issues/797) (solved and created) |
-| Implement Block Filter For Quizzes, Forum Questions and Answer | I have implemented block filter for various endpoints to prevent the user see the quiz questions and forum qestions of the blocked user to ensure clean user interactions. | [#809](https://github.com/bounswe/bounswe2024group11/issues/809) (solved and created) |
+| Implement Script for Resetting Leaderboard in Periods | I researched possible ways of implementing the related script for resetting leaderboard scores periodically and implemented the part of backend which can be adjusted.                                | [#797](https://github.com/bounswe/bounswe2024group11/issues/797) , PR [#812](https://github.com/bounswe/bounswe2024group11/pull/812) (solved and created) |
+| Implement Block Filter For Quizzes, Forum Questions and Answer | I have implemented block filter for various endpoints to prevent the user see the quiz questions and forum qestions of the blocked user to ensure clean user interactions. | [#809](https://github.com/bounswe/bounswe2024group11/issues/809) (solved and created) , PR [#817](https://github.com/bounswe/bounswe2024group11/pull/817) |
 | Add New Sub-Features to Forum                   | Created a detailed plan for adding new sub-features to the forum and specified the tasks properly.                             | [#733](https://github.com/bounswe/bounswe2024group11/issues/733) (created) |
 | Sound Effects on Take Quiz                      | Reviewed implementation of sound effects for coreect and incorrect answers in quiz-taking which Umitcan has implemented successfully.  | [#791](https://github.com/bounswe/bounswe2024group11/issues/791) (reviewed) |
 | Add Proficiency Feature for Users               | Reviewed the addition of a proficiency feature for users to allow them to define their skill or expertise level, which is an important issue for our domain and purpose. | [#795](https://github.com/bounswe/bounswe2024group11/issues/795) (reviewed) |
-| Implement Leaderboard Logic and Endpoint        | I have developed an endpoint to retrieve leaderboards sorted by quiz scores. Ensured that users can access the leaderboards and restricted quiz score comparisons to users within the same proficiency level for accuracy and fairness.  | [#785](https://github.com/bounswe/bounswe2024group11/issues/785) (solved) |
+| Implement Leaderboard Logic and Endpoint        | I have developed an endpoint to retrieve leaderboards sorted by quiz scores. Ensured that users can access the leaderboards and restricted quiz score comparisons to users within the same proficiency level for accuracy and fairness.  | [#785](https://github.com/bounswe/bounswe2024group11/issues/785) , PR [#808](https://github.com/bounswe/bounswe2024group11/pull/808) (solved) |
 
 #### Management-Related Significant Issues
 
@@ -523,6 +523,5 @@ An example response:
 | [#817](https://github.com/bounswe/bounswe2024group11/pull/817) | Developed and integrated filtering mechanisms to exclude blocked users from appearing in feed and quiz pages, enhancing user experience and moderation. (Solved) |
 | [#808](https://github.com/bounswe/bounswe2024group11/pull/808) | Added leaderboard functionality with a robust backend implementation, including the creation of a view and serializer to retrieve and display user rankings efficiently. (Solved) |
 | [#805](https://github.com/bounswe/bounswe2024group11/pull/805) |  Reviewed the addition of proficiency levels to the user model and profile serializer. Provided feedback to ensure proper integration and functionality. (Reviewed) |
-| [#734](https://github.com/bounswe/bounswe2024group11/issues/734) | Designed and implemented a comprehensive demo scenario for the final milestone, showcasing key features and demonstrating the project’s functionality to stakeholders. (Contributed) |
-| [#725](https://github.com/bounswe/bounswe2024group11/pull/725) | Contributed to Lab 8 functionality, focusing on implementing backend logic and integrating key features to meet Milestone 3 objectives. (Contributed) |
+| [#725](https://github.com/bounswe/bounswe2024group11/pull/725) | Contributed to Lab 8 functionality, focusing on test strategies, design and integrating key features to meet Milestone 3 objectives. (Contributed) |
 
