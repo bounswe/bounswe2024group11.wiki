@@ -527,3 +527,4 @@ An example response:
 | [#805](https://github.com/bounswe/bounswe2024group11/pull/805) |  Reviewed the addition of proficiency levels to the user model and profile serializer. Provided feedback to ensure proper integration and functionality. (Reviewed) |
 | [#725](https://github.com/bounswe/bounswe2024group11/pull/725) | Contributed to Lab 8 functionality, focusing on test strategies, design and integrating key features to meet Milestone 3 objectives. (Contributed) |
 
+[Personal Effort](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Arda-Vural))
