@@ -55,12 +55,70 @@
 
 #### Code-Related Significant Issues
 
-
-
+| Issue Name                                               | Issue Link                                                                                 |
+|----------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| Populate Database Tags                                   | [#892](https://github.com/bounswe/bounswe2024group11/issues/892)                         |
+| Distinct Illustrations For Quiz and Forum Creation       | [#883](https://github.com/bounswe/bounswe2024group11/issues/883)                         |
+| Replace Client-Side Sorting with Server-Side Sorting     | [#879](https://github.com/bounswe/bounswe2024group11/issues/879)                         |
+| Shuffle Quiz Choices                                     | [#877](https://github.com/bounswe/bounswe2024group11/issues/877)                         |
+| Add Follower and Followings to Profile Page             | [#874](https://github.com/bounswe/bounswe2024group11/issues/874)                         |
+| Add Suggested People To The Feed                        | [#873](https://github.com/bounswe/bounswe2024group11/issues/873)                         |
+| Implement Sorting for Forum and Quiz Pages for Client   | [#869](https://github.com/bounswe/bounswe2024group11/issues/869)                         |
+| Set Proficiency On Profile                              | [#860](https://github.com/bounswe/bounswe2024group11/issues/860)                         |
+| Set Proficiency on Register                             | [#859](https://github.com/bounswe/bounswe2024group11/issues/859)                         |
+| Create Generic Collapsible Menu Component               | [#856](https://github.com/bounswe/bounswe2024group11/issues/856)                         |
+| A mysterious quiz card                                  | [#853](https://github.com/bounswe/bounswe2024group11/issues/853)                         |
+| Load Data From Server For Quiz Review                   | [#850](https://github.com/bounswe/bounswe2024group11/issues/850)                         |
+| Turkish Characters Corrupted & Rendered Incorrectly     | [#846](https://github.com/bounswe/bounswe2024group11/issues/846)                         |
+| Connect Leaderboard Page to the Backend                 | [#841](https://github.com/bounswe/bounswe2024group11/issues/841)                         |
+| Accessible Collapsible Menu                             | [#836](https://github.com/bounswe/bounswe2024group11/issues/836)                         |
+| Profile Page Earned Points Explanation                  | [#835](https://github.com/bounswe/bounswe2024group11/issues/835)                         |
+| Quiz Rework                                             | [#832](https://github.com/bounswe/bounswe2024group11/issues/832)                         |
+| Forum Rework                                            | [#831](https://github.com/bounswe/bounswe2024group11/issues/831)                         |
+| Implement Accessible and Responsive Hamburger Menu      | [#829](https://github.com/bounswe/bounswe2024group11/issues/829)                         |
+| Quiz Submission Bug                                     | [#828](https://github.com/bounswe/bounswe2024group11/issues/828)                         |
+| Client Side Pagination & Load More Button for Profile  | [#824](https://github.com/bounswe/bounswe2024group11/issues/824)                         |
+| Fix Z-index Issue On Quiz Type 2 with Hint              | [#821](https://github.com/bounswe/bounswe2024group11/issues/821)                         |
+| Implement Semantic Search On Forum                      | [#815](https://github.com/bounswe/bounswe2024group11/issues/815)                         |
+| Display Image Hints as Img                              | [#810](https://github.com/bounswe/bounswe2024group11/issues/810)                         |
+| Use Fallback Image on Uploaded Photos                   | [#803](https://github.com/bounswe/bounswe2024group11/issues/803)                         |
+| Change in ID Retrieval Method in Backend                | [#799](https://github.com/bounswe/bounswe2024group11/issues/799)                         |
+| Multiple Achievement Popover Overlap                    | [#798](https://github.com/bounswe/bounswe2024group11/issues/798)                         |
+| Refine and Enhance Copywriting on Client                | [#794](https://github.com/bounswe/bounswe2024group11/issues/794)                         |
+| Sound Effects on Take Quiz                              | [#791](https://github.com/bounswe/bounswe2024group11/issues/791)                         |
+| Implement Receiving An Achievement Notification         | [#784](https://github.com/bounswe/bounswe2024group11/issues/784)                         |
+| Introduce Zustand for Quiz Creation Process             | [#780](https://github.com/bounswe/bounswe2024group11/issues/780)                         |
+| Implement Semantically Related Forum Questions Endpoint | [#774](https://github.com/bounswe/bounswe2024group11/issues/774)                         |
+| Implement Follow Features on Client Service             | [#771](https://github.com/bounswe/bounswe2024group11/issues/771)                         |
+| Implement Loader For Components                         | [#766](https://github.com/bounswe/bounswe2024group11/issues/766)                         |
+| Use SWR for component-scoped data fetching              | [#765](https://github.com/bounswe/bounswe2024group11/issues/765)                         |
+| Take Quizzes Question By Question                       | [#762](https://github.com/bounswe/bounswe2024group11/issues/762)                         |
+| Change Quiz Serializer to Include My Latest Answers     | [#760](https://github.com/bounswe/bounswe2024group11/issues/760)                         |
+| Enrich Home Page with Feed Endpoint                     | [#754](https://github.com/bounswe/bounswe2024group11/issues/754)                         |
+| Implement Review Quiz Feature                           | [#749](https://github.com/bounswe/bounswe2024group11/issues/749)                         |
+| Badges/Achievements Route on Client                     | [#742](https://github.com/bounswe/bounswe2024group11/issues/742)                         |
+| Enrich Profile Model to Include Customisation and Gamification | [#740](https://github.com/bounswe/bounswe2024group11/issues/740)                  |
+| Upload Profile Photo on Register                        | [#737](https://github.com/bounswe/bounswe2024group11/issues/737)                         |
+| Add New Sub-Features to Forum                           | [#733](https://github.com/bounswe/bounswe2024group11/issues/733)                         |
+| Implement EasyAccess Menu                               | [#731](https://github.com/bounswe/bounswe2024group11/issues/731)                         |
+| Add New Sub-Features to Profile                         | [#729](https://github.com/bounswe/bounswe2024group11/issues/729)                         |
+| Implement Quiz Creation                                      | [#728](https://github.com/bounswe/bounswe2024group11/issues/728)                         |
+| Create Achievements Table and Many To Many Relations with Users | [#727](https://github.com/bounswe/bounswe2024group11/issues/727)                         |
+| Ask Confirmation Before Deleting a Forum Question           | [#721](https://github.com/bounswe/bounswe2024group11/issues/721)                         |
+| Add a Child Component to `<PageHead />`                     | [#720](https://github.com/bounswe/bounswe2024group11/issues/720)                         |
+| Implement Suspense & Loading Indicators with React Router   | [#719](https://github.com/bounswe/bounswe2024group11/issues/719)                         |
 
 #### Management-Related Significant Issues 
     
 
+| Issue Name                                               | Issue Link                                                                                 |
+|----------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| Ideation: Customisation for Newcomers                       | [#722](https://github.com/bounswe/bounswe2024group11/issues/722)                         | 
+| Quiz Freeze and Replace Feature Scopping                | [#730](https://github.com/bounswe/bounswe2024group11/issues/730)                         |
+| Create Demo Scenario For Final Milestone                | [#734](https://github.com/bounswe/bounswe2024group11/issues/734)                         |
+| Create and Document Testing Strategies                  | [#818](https://github.com/bounswe/bounswe2024group11/issues/818)                         |
+| Populate Database Forum Questions                       | [#893](https://github.com/bounswe/bounswe2024group11/issues/893)                         |
+| Design Badges for Achievements                          | [#743](https://github.com/bounswe/bounswe2024group11/issues/743)                         |
    
 #### PRs
     
