@@ -80,4 +80,21 @@
 |Implemented Create Answer on forumQuestionDetail for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/677), [PR](https://github.com/bounswe/bounswe2024group11/pull/676) | Mobile - Design | 4 hours |4.5 hours |
 |Implemented Voting mechanism on Forum Answers for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/705), [PR](https://github.com/bounswe/bounswe2024group11/pull/706) | Mobile - Design | 3 hours |3 hours |
 
+## Week 10: December 2 - December 8
+
+| Task | Type |Estimated Time |Time Taken |
+| :-------- | :-----:  | -----: | -----: |
+| Created a Documentation of [Domain-Specific Features](https://github.com/bounswe/bounswe2024group11/wiki/Domain%E2%80%90Specific-Features) [Issue](https://github.com/bounswe/bounswe2024group11/issues/726). |Repo  | 2 hours | 2 hours |
+| Implemented Profile Screen for Mobile Application. [Issue](https://github.com/bounswe/bounswe2024group11/issues/732), [PR](https://github.com/bounswe/bounswe2024group11/pull/746). |Mobile| 5 days | 5 days |
+
+## Week 11: December 9 - December 17
+
+| Task | Type |Estimated Time |Time Taken |
+| :-------- | :-----:  | -----: | -----: |
+| Implemented Synchronization for Forum Questions for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/735), [PR](https://github.com/bounswe/bounswe2024group11/pull/800). |Mobile| 2 days | 2 days |
+| Created [Lab Report for Lab 9](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-for-Lab-9). [Issue](https://github.com/bounswe/bounswe2024group11/issues/736). |Repo| 30 minutes | 30 minutes |
+| Implemented Edit and Delete Functionalities on Forum Questions for Mobile Application. [Issue](https://github.com/bounswe/bounswe2024group11/issues/744), [PR](https://github.com/bounswe/bounswe2024group11/pull/745). |Mobile| 6 hours | 6 hours |
+| Implemented Follow Feature in Mobile Service. [Issue](https://github.com/bounswe/bounswe2024group11/issues/772), [PR](https://github.com/bounswe/bounswe2024group11/pull/843). | Mobile | 2 days | 2 days |
+| Populated 50 forum questions for forum. | Database | 2 hours | 2 hours |
+
 
