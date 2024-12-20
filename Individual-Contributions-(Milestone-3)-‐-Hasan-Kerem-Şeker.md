@@ -77,4 +77,10 @@
 |[#786](https://github.com/bounswe/bounswe2024group11/pull/786) | feat(client): voiceover context & component for pronunciation |
 |[#819](https://github.com/bounswe/bounswe2024group11/pull/819) | feat(client): implement view taken quizzes, bookmarked forum questions, score, badges, achievements on profile page and implement block, unblock, follow, unfollow |
 
+### Unit Test
+| Test Description | PRs and/or Issues | Location |
+|---|---------|-------|
+| Wrote Unit Tests For Snake Case to Title Case Utility Function | [Commit](https://github.com/bounswe/bounswe2024group11/pull/834/commits/d583c7d6aaac24bbfa712d9d21ef2d444254f25d) [Issue](https://github.com/bounswe/bounswe2024group11/issues/757) | [location](https://github.com/bounswe/bounswe2024group11/blob/main/client/src/tests/string.test.ts) | 
+
+
 ---
