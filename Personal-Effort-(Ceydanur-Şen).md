@@ -31,7 +31,7 @@
 | Updated swagger for forum question endpoint with Mücahit Erdoğan Ünlü [issue](https://github.com/bounswe/bounswe2024group11/issues/556) | Implementation | 20 min | 30 min |
 
 
-## Week 11: 15 - 21 December
+## Week 10: 8- 14 December
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
 | Implemented interest endpoint for the user experience and to be used in profile page [#767](https://github.com/bounswe/bounswe2024group11/issues/767)  
