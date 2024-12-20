@@ -31,10 +31,10 @@ The homepage's network part shows forum questions from the users you follow.
 - You can provide a hint for the question. This can be a synonym, definition, or image fetched by Turquiz or a custom synonym, definition, or image provided by the user. You can add more questions by clicking the add question button. You can submit the quiz when you are satisfied.
 ******************
 ![Screenshot from 2024-12-20 21-37-57](https://github.com/user-attachments/assets/494da159-b214-4101-9d53-883a0f8c33f5)
-- After clicking the start quiz button you will see the question. Pick an
+- After clicking the start quiz button you will see the question. Pick an option and then check the answer. The system will provide an immediate feedback.
 ******************
 ![Screenshot from 2024-12-20 21-38-17](https://github.com/user-attachments/assets/5faa5519-e479-49cd-85d8-d1f1a3b42e5e)
-
+- After clicking finish quiz you can go back to all quizzes or review the quiz.
 
 ******************
 ![Screenshot from 2024-12-20 20-26-50](https://github.com/user-attachments/assets/08861951-a13d-4be4-9c6f-437b7c12121e)
