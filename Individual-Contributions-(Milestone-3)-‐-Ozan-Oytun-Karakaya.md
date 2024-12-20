@@ -1,6 +1,6 @@
 ### Ozan Oytun Karakaya
 
-You can see the Ozan Oytun Karakaya's Personal Efforts [here](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Ozan-Oytun-Karakaya)).
+You can see the Ozan Oytun Karakaya's Personal Efforts [here](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Efforts-(Ozan-Oytun-Karakaya))).
 
 #### Role
 
