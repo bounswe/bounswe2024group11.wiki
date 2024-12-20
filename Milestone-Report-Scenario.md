@@ -17,6 +17,8 @@
 ![Screenshot from 2024-12-20 20-29-36](https://github.com/user-attachments/assets/7bf9dc5b-5716-4818-9ca8-37bbc89afa8a)
 ![Screenshot from 2024-12-20 20-29-53](https://github.com/user-attachments/assets/8698251a-4068-4597-886a-74da09594ad0)
 
+[Link to the code in the project repository for user interface design](https://github.com/bounswe/bounswe2024group11/tree/main/client/src/routes).
+The routes folder in this link contains all page routes displayed above in the screenshots. Every file with the extension of .tsx contains user interface designs.
 
 ### Scenario
 
