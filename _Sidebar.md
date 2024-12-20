@@ -4,11 +4,7 @@
 
 ## ⏳ Status
 
-* **Implementation Phase 1**
-* **Design**
-* _Scenarios & Mockups_
-* _Software Requirements Specification_
-* _Forming the Team_
+*DONE*
 
 
 ## 🧑🏼‍💻 Team
