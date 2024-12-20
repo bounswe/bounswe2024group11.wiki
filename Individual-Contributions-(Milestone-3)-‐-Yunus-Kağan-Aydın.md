@@ -39,7 +39,8 @@
 
 |Issue Title|Description|Issue and/or PR Link|
 |-----------|-----------|--------------------|
-| Multiple Achievement Popover Overlap | Assigned Ümit Can to fix Multiple Achievement Popover Overlap bug which is caused by hovering too fast over multiple achievement badges | [#798](https://github.com/bounswe/bounswe2024group11/issues/798) |
+|Create Lab Report for Lab 9   | The tasks and plans which is created in the lab should be documented. | [#736](https://github.com/bounswe/bounswe2024group11/issues/736)  |
+|Create a Documentation of Domain-Specific Features   | We must create a documentation of the domain-specific features in order to present the work done at lab 8. | [#726](https://github.com/bounswe/bounswe2024group11/issues/726)  |
 
 
 
@@ -56,9 +57,7 @@
 
 
 ### Unit Test
-| Test Description | PRs and/or Issues | Location |
-|---|---------|-------|
-| Wrote Unit Tests For Snake Case to Title Case Utility Function | [Commit](https://github.com/bounswe/bounswe2024group11/pull/834/commits/d583c7d6aaac24bbfa712d9d21ef2d444254f25d) [Issue](https://github.com/bounswe/bounswe2024group11/issues/757) | [location](https://github.com/bounswe/bounswe2024group11/blob/main/client/src/tests/string.test.ts) | 
+* Unit test for quizzes is written by Muhammed Emin Arayıcı. It can be seen [here](https://github.com/bounswe/bounswe2024group11/blob/main/mobile/app/tests/quiz.test.ts). 
 
 
 ---
