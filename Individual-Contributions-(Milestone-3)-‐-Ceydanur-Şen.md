@@ -14,7 +14,7 @@
 
 - Implementation of profile endpoint with its model, serializer, and views. (I have implemented profile endpoint at the end of the milestone 2 but we could not use it and tested it back then)
 - Enrich profile endpoint implemented. We needed additional fields for the profile endpoint such as interests, badges, and proficiency level.
-     - Implementation of proficiency(beginner, intermediate, advanced) field with its views and updates to profile serialzier
+     - Implementation of proficiency (beginner, intermediate, advanced) field with its views and updates to profile serializer
      - Implemenation of CD endpoints of interest
      - Implementation of achievements endpoint
 - Keeping in track according to the project plan with Muhammet Emin Çiftçi.
