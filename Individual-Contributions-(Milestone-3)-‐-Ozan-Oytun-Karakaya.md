@@ -42,7 +42,7 @@ You can see the Ozan Oytun Karakaya's Personal Efforts with their attached artif
 |Issue Title|Description|Issue and/or PR Link|
 |-----------|-----------|--------------------|
 | Document Primary Features Implemented | Decided on and documented the [Primary Features](https://github.com/bounswe/bounswe2024group11/wiki/Primary-Features-of-Turquiz) we have implemented after CM2. | [#725](https://github.com/bounswe/bounswe2024group11/pull/725#issuecomment-2514667456) |
-| Create Demo Scenario For Final Milestone | Generated a scenario to present in the Final Milestone. | [#734](https://github.com/bounswe/bounswe2024group11/issues/734)|
+| Create Demo Scenario For Final Milestone | Generated the [Final Demo Scenario](https://github.com/bounswe/bounswe2024group11/wiki/Final-Customer-Milestone-%E2%80%90-Demo-Presentation-Scenario) to present in the Final Milestone. | [#734](https://github.com/bounswe/bounswe2024group11/issues/734)|
 | Implement Follow Features on Client Service | Opened the issue for client service implementation for follow and block endpoints. | [#771](https://github.com/bounswe/bounswe2024group11/issues/771) |
 | Implement Follow Features on Mobile Service | Opened the issue for mobile service implementation for follow and block endpoints. | [#772](https://github.com/bounswe/bounswe2024group11/issues/772) |
 
