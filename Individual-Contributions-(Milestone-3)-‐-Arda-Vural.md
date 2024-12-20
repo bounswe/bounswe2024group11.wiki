@@ -1,7 +1,5 @@
 ### Arda Vural
 
-[Personal Effort Page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Arda-Vural))
-
 #### Role
 
 - Backend
