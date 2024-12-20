@@ -1,4 +1,10 @@
-### Hasan Kerem Şeker, Group F, Frontend
+### Hasan Kerem Şeker
+
+[Personal Effort Page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Hasan-Kerem-%C5%9Eeker))
+
+#### Role
+
+- Frontend
 
 #### Responsibilities
 
