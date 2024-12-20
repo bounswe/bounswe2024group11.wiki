@@ -31,24 +31,29 @@ The homepage's network part shows forum questions from the users you follow.
 - You can provide a hint for the question. This can be a synonym, definition, or image fetched by Turquiz or a custom synonym, definition, or image provided by the user. You can add more questions by clicking the add question button. You can submit the quiz when you are satisfied.
 ******************
 ![Screenshot from 2024-12-20 21-37-57](https://github.com/user-attachments/assets/494da159-b214-4101-9d53-883a0f8c33f5)
-- After clicking the start quiz button you will see the question. Pick and option and click to check answer button. Turquiz will provide you a feedback.
+- After clicking the start quiz button you will see the question. Pick an
 ******************
 ![Screenshot from 2024-12-20 21-38-17](https://github.com/user-attachments/assets/5faa5519-e479-49cd-85d8-d1f1a3b42e5e)
-- When you finish the last question, you can go back to the quizzes or review quiz. Click review quiz to review.
+
+
 ******************
 ![Screenshot from 2024-12-20 20-26-50](https://github.com/user-attachments/assets/08861951-a13d-4be4-9c6f-437b7c12121e)
 - You can view forum questions on the forum page. You can click a question for more details. You can search forum questions based on tags or sort them based on the defined filters or you can create a question.
 - You can add a forum question by clicking on the "New Forum Question" button on the top right corner.
 *************************************
-![Screenshot from 2024-12-20 21-44-23](https://github.com/user-attachments/assets/cd400c40-a476-4c63-a3b2-def68bb3d8c6)
-- When you click a forum question you can view the question and its answers. You can write your answer and submit your answer. You can also see related questions below.
-*************************************
 ![Screenshot from 2024-12-20 20-27-30](https://github.com/user-attachments/assets/da5a145b-b763-4176-b50c-ec13c0f0b27f)
 - You can provide a title and question details here. Both are required. Optinally, you can upload a photo or search for a tag in both English or Turkish, with the help of the switch next to the input. 
 - When you search for a tag, you'll see the results matching you search query. There might be multiple words with the same visible text. You can choose a tag among them.
-*************************
 ![Screenshot from 2024-12-20 20-28-21](https://github.com/user-attachments/assets/e34822ee-8232-4c3e-8bd7-7db0ccc14082)
 - You can see all of the avaiable achievements under `/achievements` route. It will display the ones you earned the ones you haven't yet if you are logged-in.
 ![Screenshot from 2024-12-20 20-28-49](https://github.com/user-attachments/assets/4fb60554-c5bb-47a0-bd80-c9fed14fc2f6)
+- You can see the Leaderboard under `/leaderboard`. You will see the list of users sorted by their TP (Turquiz Points).
 ![Screenshot from 2024-12-20 20-29-36](https://github.com/user-attachments/assets/7bf9dc5b-5716-4818-9ca8-37bbc89afa8a)
+- You can see your profile under `/profile`. It will redirect you to `/profile/:your-username`. If you want to go someone else's profile with the username `"username"` You can do so by navigating to `/profile/:username`.
+- Your profile will display the number of followers and followings you have, a form to change your English Proficiency, the tags you are interested in, the achievements you have earned (up to 5).
+- In the below sections, you can see the forum questions you have bookmarked, the quizzzes you have taken. 
+- You can engage with the forum questions: Upvote, Downvote, Unbookmark, Delete (If its a post of yours)
+- You can Review or Re-attempt a quiz you have taken.
 ![Screenshot from 2024-12-20 20-29-53](https://github.com/user-attachments/assets/8698251a-4068-4597-886a-74da09594ad0)
+- You can see the number of people you have blocked in the Turquiz app. You can open the dialog menu to display the people you have blocked. 
+- You can navigate to the profile of these people or Unblock directly from this dialog popup.
