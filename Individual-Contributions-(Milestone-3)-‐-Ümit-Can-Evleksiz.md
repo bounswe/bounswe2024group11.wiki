@@ -1,10 +1,12 @@
 ### Ümit Can Evleksiz 
 
-[Personal Effort Document](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(%C3%9Cmit-Can-Evleksiz))
+> This document summarizes the work I have done for the Customer Milestone 3.
 
-> [56] [All My CM3 Issues](https://github.com/bounswe/bounswe2024group11/issues?page=1&q=assignee%3A%40me+is%3Aclosed+is%3Aissue+milestone%3A%22Customer+Milestone+3%22).
+> [Personal Effort Document](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(%C3%9Cmit-Can-Evleksiz))
 
-> [21] [All My CM3 PRs](https://github.com/bounswe/bounswe2024group11/pulls?q=assignee%3A%40me+is%3Aclosed+is%3Apr+milestone%3A%22Customer+Milestone+3%22).
+> [All My CM3 Issues [56]](https://github.com/bounswe/bounswe2024group11/issues?page=1&q=assignee%3A%40me+is%3Aclosed+is%3Aissue+milestone%3A%22Customer+Milestone+3%22)
+
+> [All My CM3 PRs [21]](https://github.com/bounswe/bounswe2024group11/pulls?q=assignee%3A%40me+is%3Aclosed+is%3Apr+milestone%3A%22Customer+Milestone+3%22)
 
 #### Role
   - Frontend
@@ -122,12 +124,34 @@
    
 #### PRs
     
+| PR Title                                                                                                   | PR Link                                                                                 |
+|------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
+| des(client): use distinct illustration for quiz and forum creation                                         | [#884](https://github.com/bounswe/bounswe2024group11/pull/884)                         |
+| refactor(client): improve loading states on home forum and quizzes                                         | [#881](https://github.com/bounswe/bounswe2024group11/pull/881)                         |
+| feat(client): server-side sorting on forum and quizzes                                                     | [#880](https://github.com/bounswe/bounswe2024group11/pull/880)                         |
+| feat(client): update proficiency from user profile                                                         | [#876](https://github.com/bounswe/bounswe2024group11/pull/876)                         |
+| feat(client): display follower and following count on profile                                              | [#875](https://github.com/bounswe/bounswe2024group11/pull/875)                         |
+| feat(client): add and remove interests, suggested tags and people. feed layout improvements                | [#872](https://github.com/bounswe/bounswe2024group11/pull/872)                         |
+| feat(client): add proficiency selection to register                                                        | [#866](https://github.com/bounswe/bounswe2024group11/pull/866)                         |
+| feat(client): customised, configurable home feed                                                           | [#854](https://github.com/bounswe/bounswe2024group11/pull/854)                         |
+| fix(client): no longer reliance on the local storage for quiz answers                                      | [#849](https://github.com/bounswe/bounswe2024group11/pull/849)                         |
+| feat(client): semantic search for quizzes                                                                  | [#845](https://github.com/bounswe/bounswe2024group11/pull/845)                         |
+| feat(client): connect leaderboard to server                                                                | [#839](https://github.com/bounswe/bounswe2024group11/pull/839)                         |
+| ux(client): major accessibility, layout, and design improvements on quiz and forum feed                    | [#830](https://github.com/bounswe/bounswe2024group11/pull/830)                         |
+| ux(client): display skeleton screens for route loadings                                                    | [#826](https://github.com/bounswe/bounswe2024group11/pull/826)                         |
+| ux(client): (cmd+K) command menu to access navigation and actions                                          | [#825](https://github.com/bounswe/bounswe2024group11/pull/825)                         |
+| feat(client): voiceover context & component for pronunciation                                              | [#786](https://github.com/bounswe/bounswe2024group11/pull/786)                         |
+| feat(client): multistep quiz creation                                                                      | [#764](https://github.com/bounswe/bounswe2024group11/pull/764)                         |
+| feat(client): show answers question by question on quizzes                                                 | [#761](https://github.com/bounswe/bounswe2024group11/pull/761)                         |
+| feat(client): add achievements route                                                                       | [#750](https://github.com/bounswe/bounswe2024group11/pull/750)                         |
+| feat(des): add all badges to public folder                                                                 | [#748](https://github.com/bounswe/bounswe2024group11/pull/748)                         |
+| feat(backend): add achievements model and relationship                                                     | [#741](https://github.com/bounswe/bounswe2024group11/pull/741)                         |
+| feat: implement profile photo upload on register                                                           | [#738](https://github.com/bounswe/bounswe2024group11/pull/738)                         |
 
-
-
-#### Unit Tests 
-
-
+### Unit Test
+| Test Description | Location |
+|---|---------|
+| Quiz Title Displayed Text | [Location](https://github.com/bounswe/bounswe2024group11/blob/main/client/src/tests/quiz.test.ts) | 
 
 
 #### Additional Information 
