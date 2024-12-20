@@ -1,6 +1,6 @@
 ### Ceydanur Şen
 
-[Personal Effort Page]()
+[Personal Effort Page](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(Ceydanur-%C5%9Een))
 
 #### Role
 - Backend
@@ -663,11 +663,9 @@ An example response:
 
 
 ### Unit Tests
-
-
-
-#### Additional
-
+|Unit Test | Summary |
+|---|---------|
+|I have implemeneted unit tests for quiz and quiz question endpoints but when the quiz creation related branch is deleted unfortunately the tests implemented for quiz and quiz question are deleted also. (In the issue it can be seen that one of the acceptance criteria is unit test implementation.)|Related PR: [#624](https://github.com/bounswe/bounswe2024group11/pull/624) , Related Issue: [#594](https://github.com/bounswe/bounswe2024group11/issues/594)
 
 
 ---
