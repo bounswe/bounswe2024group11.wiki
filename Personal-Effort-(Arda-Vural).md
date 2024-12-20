@@ -30,3 +30,10 @@
 | Implemented Vote endpoints for Forum Questions [branch](https://github.com/bounswe/bounswe2024group11/tree/forum-question-votes) , [issue](https://github.com/bounswe/bounswe2024group11/issues/543) | Implementation(Backend) | 2 hours| 2 hours|
 | Reviewed and adressed the issues in register endpoint [PR](https://github.com/bounswe/bounswe2024group11/pull/517). | Review | 30 min | 30 min |
 | Researched swagger and unit test usage for best practices with Muhammet Emin Çiftçi. | Research | 30 min | 30 min |
+
+
+## Week 7: November 4 - November 10
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Document WCAG 2.1 Standards  [issue](https://github.com/bounswe/bounswe2024group11/issues/596) | Repo | 30 minutes | 1 hour |
+
