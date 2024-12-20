@@ -37,3 +37,42 @@
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Document WCAG 2.1 Standards  [issue](https://github.com/bounswe/bounswe2024group11/issues/596) | Repo | 30 minutes | 1 hour |
 
+
+After Milestone 2 , Until Milestone 3;
+
+
+## Week 1: November 25 - December 1
+| Task                                                      | Type      | Time Taken |
+|:-----------------------------------------------------------|:-----------|:------------|
+| Attended Lab | Lab | 2 hours|
+| Researched about scripts | General | 1 hour |
+
+
+## Week 2: December 2 - 8
+| Task                                                      | Type      | Time Taken |
+|:-----------------------------------------------------------|:-----------|:------------|
+| Attended Lab | Lab | 2 hours |
+| Worked on demo presentation scenarios | General | 1 hour |
+| Attended meeting for planning | General | 1 hour |
+
+
+
+## Week 3: December 9 - 15 
+| Task                                                      | Type      | Time Taken |
+|:-----------------------------------------------------------|:-----------|:------------| 
+| Implement Leaderboard Logic and Endpoint                          | Backend| 3 hours     |
+| Attended meeting for design choices and last features with backend team                      | Backend & Design   | 2 hours    |
+| Sound Effects on Take Quiz Review | Frontend | 30 mins|
+| Created Demo Scenario For Final Milestone  | Documentation and Wiki | 30 mins|
+
+
+
+## Week 4: December 16 - 17
+
+| Task                                                      | Type      | Time Taken |
+|:-----------------------------------------------------------|:-----------|:------------|
+| Implement Script for Resetting Leaderboard in Periods | Backend| 1 hour |
+| Milestone Demo Presentation Preparation | General | 1 hours |
+| Implement Block Filter For Quizzes, Forum Questions and Answer | Backend| 1 hour |
+| Created and Documented  Testing Strategies| Documentation and Design| 1.5 hours |
+
