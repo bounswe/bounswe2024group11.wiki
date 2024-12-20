@@ -2,7 +2,7 @@
 
 #### Responsibilities
 
-- I am implemented the Web application's front end with Ümit Can Evleksiz. 
+- I implemented the Web application's front end with Ümit Can Evleksiz. 
 - We divided the things that needed to be done and reviewed each other's outputs to push only high-quality code to the main branch. Therefore, I am also responsible for code reviews.
 
 #### Main Contributions
