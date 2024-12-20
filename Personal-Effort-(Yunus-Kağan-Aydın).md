@@ -93,7 +93,7 @@
 | :-------- | :-----:  | -----: | -----: |
 | Implemented Synchronization for Forum Questions for Mobile Application [Issue](https://github.com/bounswe/bounswe2024group11/issues/735), [PR](https://github.com/bounswe/bounswe2024group11/pull/800). |Mobile| 2 days | 2 days |
 | Created [Lab Report for Lab 9](https://github.com/bounswe/bounswe2024group11/wiki/Lab-Report-for-Lab-9). [Issue](https://github.com/bounswe/bounswe2024group11/issues/736). |Repo| 30 minutes | 30 minutes |
-| Implemented Edit and Delete Functionalities on Forum Questions for Mobile Application. [Issue](https://github.com/bounswe/bounswe2024group11/issues/744), [PR](https://github.com/bounswe/bounswe2024group11/pull/745). |Mobile| 6 hours | 6 hours |
+| Implemented Edit and Delete Functionalities on Forum Questions and Forum Answers for Mobile Application. [Issue](https://github.com/bounswe/bounswe2024group11/issues/744), [PR #1](https://github.com/bounswe/bounswe2024group11/pull/745) [PR #2](https://github.com/bounswe/bounswe2024group11/pull/807). |Mobile| 6 hours | 6 hours |
 | Implemented Follow Feature in Mobile Service. [Issue](https://github.com/bounswe/bounswe2024group11/issues/772), [PR](https://github.com/bounswe/bounswe2024group11/pull/843). | Mobile | 2 days | 2 days |
 | Populated 50 forum questions for forum. | Database | 2 hours | 2 hours |
 
