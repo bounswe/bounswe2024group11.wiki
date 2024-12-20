@@ -203,7 +203,7 @@ Response Body
 
 |Issue Title|Description|Issue and/or PR Link|
 |-----------|-----------|--------------------|
-| Add Photo Upload to Forum Creation | Implemented image upload in the creation Forum Questions on the Frontend |[#739](https://github.com/bounswe/bounswe2024group11/issues/739) [#779](https://github.com/bounswe/bounswe2024group11/pull/c) |
+| Add Photo Upload to Forum Creation | Implemented image upload in the creation Forum Questions on the Frontend |[#739](https://github.com/bounswe/bounswe2024group11/issues/739) [#779](https://github.com/bounswe/bounswe2024group11/pull/779) |
 | [Implemented Explicit Voiceover and Component Pronounication on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/752) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/786)| Implementation(Client)  |  |
 | [Wrote Unit Tests For Snake Case to Title Case Utility Function](https://github.com/bounswe/bounswe2024group11/issues/757) [Commit Link](https://github.com/bounswe/bounswe2024group11/pull/834/commits/d583c7d6aaac24bbfa712d9d21ef2d444254f25d)| Test(Client) |  | 
 |[Implemented View Switching on Forum Images on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/768) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/779)| Implementation(Client) |  |
