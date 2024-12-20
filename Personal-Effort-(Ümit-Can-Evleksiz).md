@@ -1,12 +1,16 @@
 ## Week 1: November 25 - December 1
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
-
-
+| Attended Lab | Lab | 2 hours|
+| Researched about gamification | General | 1 hour |
+| Worked on accessibility | Frontend | 2 hours |
+| Worked on user scenarios | General | 1 hour |
 
 ## Week 2: December 2 - 8
 | Task                                                      | Type      | Time Taken |
 |:-----------------------------------------------------------|:-----------|:------------|
+| Attended Lab | Lab | 2 hours |
+| Worked on demo presentation scenarios | General | 1 hour |
 
 
 ## Week 3: December 9 - 15 
