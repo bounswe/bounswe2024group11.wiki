@@ -61,8 +61,9 @@ Glossary'de bazı yerler ayrıntılı olmuş olabilir. Sadeleşmeye gidilebilir.
 * 1.1.2.9 Registered users should be able to see their global ranking at their proficiency level.
 * 1.1.2.10 Users should be able to search quizzes semantically.
 * 1.1.2.11 Registered users should be able to rate the quizzes they took.
-* 1.1.2.12 Registered users shall be able to see the creator of quizzes.
-* 1.1.2.13 Registered users shall be able to view a quiz feed.
+* 1.1.2.12 Registered users should be able to give text-based feedback for the quizzes they took.
+* 1.1.2.13 Registered users shall be able to see the creator of quizzes.
+* 1.1.2.14 Registered users shall be able to view a quiz feed.
 
 </details>
 
