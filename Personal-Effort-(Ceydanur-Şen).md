@@ -21,7 +21,7 @@
 | Worked on Sequence Diagrams with Mücahit Erdoğan Ünlü [issue](https://github.com/bounswe/bounswe2024group11/issues/518) | Design | 45 min | 90 min |
 | Looked at example usages of BabelNet API with Mücahit Erdoğan Ünlü [issue](https://github.com/bounswe/bounswe2024group11/issues/519) | Design | 30 min | 20 min |
 
-## Week : October, 14-20
+## Week 4: October, 14-20
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
 | Researched Babelnet API usages and decided which API to use | Research | 1 hour | 1 hour |
@@ -29,3 +29,13 @@
 | Implemented pagination for Forum Question with Mücahit Erdoğan Ünlü [issue](https://github.com/bounswe/bounswe2024group11/issues/556) - [PR](https://github.com/bounswe/bounswe2024group11/pull/561) | Implementation | 30 min | 50 min |
 | Implemented unit tests for pagination and updated unit tests for forum question with Mücahit Erdoğan Ünlü [issue](https://github.com/bounswe/bounswe2024group11/issues/556) | Implementation | 30 min | 30 min |
 | Updated swagger for forum question endpoint with Mücahit Erdoğan Ünlü [issue](https://github.com/bounswe/bounswe2024group11/issues/556) | Implementation | 20 min | 30 min |
+
+
+## Week 11: 15 - 21 December
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----|
+| Implemented interest endpoint for the user experience and to be used in profile page [#767](https://github.com/bounswe/bounswe2024group11/issues/767)  
+| Implemented achievements endpoint for the user experience and to be used in profile page [#756](https://github.com/bounswe/bounswe2024group11/issues/756) | Implementation | 1 hour | 1 hour |
+| Implemented proficiency API to be used in feed and filtering functionality [#795](https://github.com/bounswe/bounswe2024group11/issues/795) | Implementation | 1 hour | 1 hour |
+|Fixed taken quizzes endpoint (The fix is requested by the client team and I tried to find the solution for this) with Mücahit Erdoğan Ünlü. [#814](https://github.com/bounswe/bounswe2024group11/issues/814) | Implementation |1 hour | 1 hour |
+|Created Demo Scenario For Final Milestone [#734](https://github.com/bounswe/bounswe2024group11/issues/734)| Documentation |1 hour | 1 hour|
