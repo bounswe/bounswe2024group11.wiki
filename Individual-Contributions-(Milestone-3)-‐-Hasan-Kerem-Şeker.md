@@ -66,10 +66,15 @@
 
 |PR | Summary |
 |---|---------|
-|[#680](https://github.com/bounswe/bounswe2024group11/pull/680) | fix(client): can load quiz page |
-|[#695](https://github.com/bounswe/bounswe2024group11/pull/695) | feat(client): implement view hint |
-|[#707](https://github.com/bounswe/bounswe2024group11/pull/707) | feat(client): create initial profile page |
-|[#613](https://github.com/bounswe/bounswe2024group11/pull/613) | lab(client): lab6 work  |
-|[#646](https://github.com/bounswe/bounswe2024group11/pull/646) | lab: work done for lab7 & forum integration  |
+|[#885](https://github.com/bounswe/bounswe2024group11/pull/885) | feat(client): more concise forum question title while asking quiz question on forum |
+|[#878](https://github.com/bounswe/bounswe2024group11/pull/878) | feat(client): indicate loading states on actions with photo upload |
+|[#870](https://github.com/bounswe/bounswe2024group11/pull/870) | feat(client): add block unblock follow unfollow toast notification |
+|[#863](https://github.com/bounswe/bounswe2024group11/pull/863) | feat(client): add semantic search to the forum |
+|[#839](https://github.com/bounswe/bounswe2024group11/pull/839) | feat(client): connect leaderboard to server  |
+|[#834](https://github.com/bounswe/bounswe2024group11/pull/834) | feat(client): implement clientside pagination for profile taken_quizzes and bookmarked_posts | 
+|[#779](https://github.com/bounswe/bounswe2024group11/pull/779) | feat(be): implement image_file upload while forum_question creation |
+|[#781](https://github.com/bounswe/bounswe2024group11/pull/781) | feat(client): display related forum questions |
+|[#786](https://github.com/bounswe/bounswe2024group11/pull/786) | feat(client): voiceover context & component for pronunciation |
+|[#819](https://github.com/bounswe/bounswe2024group11/pull/819) | feat(client): implement view taken quizzes, bookmarked forum questions, score, badges, achievements on profile page and implement block, unblock, follow, unfollow |
 
 ---
