@@ -1,4 +1,4 @@
-### Hasan Kerem Şeker
+### Hasan Kerem Şeker, Group F, Frontend
 
 #### Responsibilities
 
@@ -7,197 +7,18 @@
 
 #### Main Contributions
 
-- Created Initial forum page with mock server
-- Connected Quiz Page to the backend
-- Implemented initial hint functionality
-- Created initial profile page
-- Implemented forum pagination for the web page
-
-#### API Contributions
-
-- <b>/api/v1/quizzes:</b> This endpoint retrieves all quizzes in a paginated manner. I used it to display a feed of quizzes. It requires quizzes per page and the current page number to retrieve quizzes. If they are not provided, default values determined by the backend team are used.
-```
-curl -X 'GET' \
-  'http://127.0.0.1:8000/api/v1/quizzes/?page=1&per_page=1' \
-  -H 'accept: application/json'
-```
-Response Body
-```
-{
-  "count": 2,
-  "next": null,
-  "previous": null,
-  "results": [
-    {
-      "id": 2,
-      "title": "Cars Quiz",
-      "description": "Test your knowledge about cars",
-      "difficulty": 2,
-      "author": {
-        "id": 3,
-        "username": "jackma",
-        "email": "jackma@email.com",
-        "full_name": "jackma",
-        "avatar": "https://api.dicebear.com/9.x/avataaars/webp?accessories=eyepatch,kurt,prescription01&seed=David%20Bush"
-      },
-      "tags": [
-        {
-          "name": "car",
-          "linked_data_id": "bn:00007309n",
-          "description": "A motor vehicle with four wheels; usually propelled by an internal combustion engine"
-        }
-      ],
-      "type": 2,
-      "created_at": "2024-11-12T12:33:23Z",
-      "questions": [
-        {
-          "id": 6,
-          "question_text": "Kaput",
-          "question_point": 0,
-          "choices": [
-            {
-              "id": 21,
-              "choice_text": "Hood",
-              "is_correct": true
-            },
-            {
-              "id": 22,
-              "choice_text": "Fender",
-              "is_correct": false
-            },
-            {
-              "id": 23,
-              "choice_text": "Bumper",
-              "is_correct": false
-            },
-            {
-              "id": 24,
-              "choice_text": "Windshield",
-              "is_correct": false
-            }
-          ],
-          "hints": []
-        },
-      ],
-      "num_taken": 3,
-      "is_taken": false,
-      "rating": {
-        "score": 4,
-        "count": 1
-      },
-      "is_my_quiz": false,
-      "quiz_point": 0
-    },
-  ]
-}
-```
-- <b>/api/v1/quizzes/{id}:</b> This endpoint retrieves the quiz with the given id. I used it to get the quiz the user was going to solve. 
-```
-curl -X 'GET' \
-  'http://127.0.0.1:8000/api/v1/quizzes/2/' \
-  -H 'accept: application/json'
-```
-Response Body
-```
-{
-  "id": 2,
-  "title": "Cars Quiz",
-  "description": "Test your knowledge about cars",
-  "difficulty": 2,
-  "author": {
-    "id": 3,
-    "username": "jackma",
-    "email": "jackma@email.com",
-    "full_name": "jackma",
-    "avatar": "https://api.dicebear.com/9.x/avataaars/webp?accessories=eyepatch,kurt,prescription01&seed=David%20Bush"
-  },
-  "tags": [
-    {
-      "name": "car",
-      "linked_data_id": "bn:00007309n",
-      "description": "A motor vehicle with four wheels; usually propelled by an internal combustion engine"
-    }
-  ],
-  "type": 2,
-  "created_at": "2024-11-12T12:33:23Z",
-  "questions": [
-    {
-      "id": 6,
-      "question_text": "Kaput",
-      "question_point": 0,
-      "choices": [
-        {
-          "id": 21,
-          "choice_text": "Hood",
-          "is_correct": true
-        },
-        {
-          "id": 22,
-          "choice_text": "Fender",
-          "is_correct": false
-        },
-        {
-          "id": 23,
-          "choice_text": "Bumper",
-          "is_correct": false
-        },
-        {
-          "id": 24,
-          "choice_text": "Windshield",
-          "is_correct": false
-        }
-      ],
-      "hints": []
-    },
-      ],
-  ],
-  "num_taken": 3,
-  "is_taken": false,
-  "rating": {
-    "score": 4,
-    "count": 1
-  },
-  "is_my_quiz": false,
-  "quiz_point": 0
-}
-```
-- <b>/api/v1/take-quiz/:</b> This endpoint saves users quiz results after solving it to the backend.
-```
-curl 'http://138.68.97.90:8000/api/v1/take-quiz/' \
-  -H 'Accept: application/json' \
-  -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzMzNDkzMDU1LCJpYXQiOjE3MzI4ODgyNTUsImp0aSI6IjQ4ZjZmOTcyYjlmMDQ3YzNiZjMwMjU2Yzk3ZDRjYWQ1IiwidXNlcl9pZCI6MTN9.XiXhDA5mAAL-F72Phsxp51rktjPYPp7QNq_RwVJ0IkQ' \
-  -H 'Content-Type: application/json' \
-  --data-raw '{"quiz":16,"answers":[{"question":49,"answer":191,"is_hint_used":false},{"question":50,"answer":197,"is_hint_used":false}]}' 
-```
-Response Body
-```
-{
-    "id": 68,
-    "quiz": 16,
-    "user": 13,
-    "date": "2024-11-29T13:51:28.874251Z",
-    "answers": [
-        {
-            "id": 206,
-            "take_quiz": 68,
-            "question": 49,
-            "answer": 191,
-            "is_hint_used": false
-        },
-        {
-            "id": 207,
-            "take_quiz": 68,
-            "question": 50,
-            "answer": 197,
-            "is_hint_used": false
-        }
-    ],
-    "score": 20,
-    "correct_answer_count": 1,
-    "wrong_answer_count": 1,
-    "empty_answer_count": 0
-}
-```
+- Added Photo Upload to Forum Creation
+- Implemented Explicit Voiceover and Component Pronounication on the Frontend
+- Wrote Unit Tests For Snake Case to Title Case Utility Function
+- Implemented View Switching on Forum Images on the Frontend
+- Implemented block, unblock, follow, unfollow features on the Frontend 
+- Implemented Toast Message on Forum Actions on the Frontend
+- Implemented Viewing Semantically Related Forum Questions on the Frontend
+- Implemented View Solved Quizzes on the Frontend
+- Implemented Client Side Pagination & Load More Button for Profile Items on the Frontend
+- Connected Leaderboard Page on the Frontend to the Backend
+- Implemented semantic search on the Forum Page of the Frontend
+- Implemented Displaying Blocked users on the Profile Page of the Frontend
 
 #### Code Related Significant Issues
 
@@ -226,11 +47,20 @@ Response Body
 
 |Issue Title|Description|Issue and/or PR Link|
 |-----------|-----------|--------------------|
-|Move Forum Question Creation to a New Page | Assigned Ümit Can to move forum question creation to the new page | [#687](https://github.com/bounswe/bounswe2024group11/issues/687) |
-|Forum Question Tagging on Client | Assigned Ümit Can to allow tagging while creating forum question | [#683](https://github.com/bounswe/bounswe2024group11/issues/683) |
-|Use cookie instead of localStorage | Assigned Ümit Can to use cookies instead of localStorage | [#674](https://github.com/bounswe/bounswe2024group11/issues/674) |
-|Forum Question Search Based On Tag | Assigned Ümit Can to allow search question based on tags | [#684](https://github.com/bounswe/bounswe2024group11/issues/684) |
-|Use Axios on the Client Side | Assigned Ümit Can to use Axios on the Web Application | [#673](https://github.com/bounswe/bounswe2024group11/issues/673) |
+| Multiple Achievement Popover Overlap | Assigned Ümit Can to fix Multiple Achievement Popover Overlap bug which is caused by hovering too fast over multiple achievement badges | [#798](https://github.com/bounswe/bounswe2024group11/issues/798) |
+| Display Image Hints as Img | Assigned Ümit Can to display image hints as image instead of url text | [#810](https://github.com/bounswe/bounswe2024group11/issues/810) |
+| Return Full Forum Questions From Backend Profile Endpoint | Assigned Mücahit to change profile/{username}/ endpoint to return full forum questions to eliminate the need to second request to the backend | [#811](https://github.com/bounswe/bounswe2024group11/issues/811) |
+| Display Solved Quizzes On the Profile Page | Assigned myself to Display Solved Quizzes On the Profile Page | [#813](https://github.com/bounswe/bounswe2024group11/issues/813) |
+| Return Full Quizzes Taken From Backend Profile Endpoint | Assigned Mücahit and Ceyda to change profile/{username}/ endpoint to return full quizzes eliminate the need to second request to the backend | [#814](https://github.com/bounswe/bounswe2024group11/issues/814) |
+| Quiz Rework | Assigned Ümit Can and me to refine quizzes page | [#832](https://github.com/bounswe/bounswe2024group11/issues/832) |
+| Leaderboard Endpoint Returns Wrong Score | Assigned Mücahit to fix leaderboard endpoint which was returning 0 for every user| [#840](https://github.com/bounswe/bounswe2024group11/issues/840) |
+| Connect Leaderboard Page to the Backend | Assigned myself to connect leaderboard page to backend | [#841](https://github.com/bounswe/bounswe2024group11/issues/841) |
+| Forum Rework | Assigned Ümit Can and me to refine forum page | [#831](https://github.com/bounswe/bounswe2024group11/issues/831) |
+| Implement Semantic Search On Forum | Assigned Ümit Can and me to implement semantic search on forum page| [#815](https://github.com/bounswe/bounswe2024group11/issues/815) |
+| Implement Forum Question Image Features On Mobile | Assigned Muhammed Emin Arayıcı and Yunus Kağan Aydın to implement uploading and displaying forum question image on mobile | [#778](https://github.com/bounswe/bounswe2024group11/issues/778) |
+
+
+
 
 #### PRs
 
