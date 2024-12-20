@@ -72,4 +72,22 @@
 | Task                                                      | Type      | Estimated Time | Time Taken |
 |-----------------------------------------------------------|-----------|----------------|------------|
 | Bug-Fix on Prod. environment for Turquiz application with Muhammed Emin Arayici and Umit Can Evleksiz. | Devops | ? | 3 hours |
-| [Documented build & run instructions](https://github.com/bounswe/bounswe2024group11/commit/80403cd2351feffb6f9103d1a08dbc2b48bd27f7) for local deployment in README.md in main for CM2. | Devops | 2 hours | 2.5 hours | 
+| [Documented build & run instructions](https://github.com/bounswe/bounswe2024group11/commit/80403cd2351feffb6f9103d1a08dbc2b48bd27f7) for local deployment in README.md in main for CM2. | Devops | 2 hours | 2.5 hours |
+
+## Week 11: December, 2-8
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Document implemented Primary Features in PR [#725](https://github.com/bounswe/bounswe2024group11/pull/725#issuecomment-2514667456), documentation about Primary Features is [here](https://github.com/bounswe/bounswe2024group11/wiki/Primary-Features-of-Turquiz) | General | 2 hours | 2 hours|
+
+## Week 12: December: 9-15
+| Task                                                      | Type      | Estimated Time | Time Taken |
+|-----------------------------------------------------------|-----------|----------------|------------|
+| Created and documented the [Final Demo Scenario](https://github.com/bounswe/bounswe2024group11/wiki/Final-Customer-Milestone-%E2%80%90-Demo-Presentation-Scenario) with Muhammet Emin Ciftci, [#734](https://github.com/bounswe/bounswe2024group11/issues/734)| General | 2 hours | 3 hours |
+| Created the implementation structure for Follow/Block endpoints. See the discussion under issue [#758](https://github.com/bounswe/bounswe2024group11/issues/758) | Backend | 4 hours | 4 hours |
+| Implemented Follow/Block API endpoints and necessary adjustments for other endpoints under issues: [#758](https://github.com/bounswe/bounswe2024group11/issues/758), [#759](https://github.com/bounswe/bounswe2024group11/issues/759). PRs: [#769](https://github.com/bounswe/bounswe2024group11/pull/769), [#777](https://github.com/bounswe/bounswe2024group11/pull/777) | Backend | 3 hours | 5 hours |
+| Reviewed the PR for achievement notifications. PR [#782](https://github.com/bounswe/bounswe2024group11/pull/782) | Backend | 1 hour | 2 hours |
+| Analyzed and solved the bug-fix for score points in profile endpoint, [#789](https://github.com/bounswe/bounswe2024group11/issues/789) | Backend | ? | 2 hours |
+| Completed UATs for recently implemented features on local deployment environment, [#844](https://github.com/bounswe/bounswe2024group11/issues/844) | General, Devops | 3 hours | 5 hours |
+| Deployed the test application to development server, [#871](https://github.com/bounswe/bounswe2024group11/issues/871). | Devops | 1 hour | 1 hour |
+| Deployed the main application after testing to production environment, [#886](https://github.com/bounswe/bounswe2024group11/issues/886)| Devops | 2 hour | 2 hour |
+| Populated Turquiz with the data created in fixture format by Umit Can and Mucahit to production environment, [#892](https://github.com/bounswe/bounswe2024group11/issues/892), [#894](https://github.com/bounswe/bounswe2024group11/issues/894) | Devops | 1 hour | 3 hours | 
