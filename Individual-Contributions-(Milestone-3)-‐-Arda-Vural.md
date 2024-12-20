@@ -494,6 +494,10 @@ An example response:
     }
 ]
 ```
+2. I have updated Forum Questions get endpoint to filter in such a way to prevent the main user from seeing the questions of the blocked users. I am not going to give the example call for that api since it is already given in another individual contribution.
+
+3. I have also updated Quizzes in similar way for users not to see the quizzes of the other blocked users. Again, I am not going to give the example call for that api for cleannes since it is already given in another individual contribution .
+
 
 
 #### Code Related Significant Issues
@@ -505,7 +509,7 @@ An example response:
 | Add New Sub-Features to Forum                   | Created a detailed plan for adding new sub-features to the forum and specified the tasks properly.                             | [#733](https://github.com/bounswe/bounswe2024group11/issues/733) (created) |
 | Sound Effects on Take Quiz                      | Reviewed implementation of sound effects for coreect and incorrect answers in quiz-taking which Umitcan has implemented successfully.  | [#791](https://github.com/bounswe/bounswe2024group11/issues/791) (reviewed) |
 | Add Proficiency Feature for Users               | Reviewed the addition of a proficiency feature for users to allow them to define their skill or expertise level, which is an important issue for our domain and purpose. | [#795](https://github.com/bounswe/bounswe2024group11/issues/795) (reviewed) |
-| Implement Leaderboard Logic and Endpoint        | I have developed an endpoint to retrieve leaderboards sorted by quiz scores. Ensured that users can access the leaderboards and restricted quiz score comparisons to users within the same proficiency level for accuracy and fairness.  | [#785](https://github.com/bounswe/bounswe2024group11/issues/785) , PR [#808](https://github.com/bounswe/bounswe2024group11/pull/808) (solved) |
+| Implement Leaderboard Logic and Endpoint        | I have developed an endpoint with its serializer to retrieve leaderboards sorted by quiz scores. Ensured that users can access the leaderboards and restricted quiz score comparisons to users within the same proficiency level for accuracy and fairness.  | [#785](https://github.com/bounswe/bounswe2024group11/issues/785) , PR [#808](https://github.com/bounswe/bounswe2024group11/pull/808) (solved) |
 
 #### Management-Related Significant Issues
 
