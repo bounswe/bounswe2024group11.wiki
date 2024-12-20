@@ -63,32 +63,114 @@
 **Quiz Detail screen**
 ***
 ![Screenshot 2024-12-20 at 20 22 04](https://github.com/user-attachments/assets/418866d0-1cf3-460f-bddd-28e888860a78)
+<br/>
+**Quiz Question screen**
+***
 ![Screenshot 2024-12-20 at 20 22 13](https://github.com/user-attachments/assets/34c63644-8b4b-4291-89e8-33006b1cad20)
+<br/>
+**Image Hint in Quiz Question**
+***
 ![Screenshot 2024-12-20 at 20 22 25](https://github.com/user-attachments/assets/8c94cfd9-f692-4e74-b79c-e2fd92789697)
+<br/>
+**Selecting an option in Quiz Question**
+***
 ![Screenshot 2024-12-20 at 20 22 31](https://github.com/user-attachments/assets/b51e5221-13b4-4a03-a194-6cc1e35da8e4)
-![Screenshot 2024-12-20 at 20 22 41](https://github.com/user-attachments/assets/0a14c6b9-232a-4708-814b-e62f5883466e)
+<br/>
+**Correct selection in Quiz Question**
+***
 ![Screenshot 2024-12-20 at 20 22 58](https://github.com/user-attachments/assets/fe3a8b82-aeb7-43fd-89ef-7a9307614c5d)
+<br/>
+**Wrong selection in Quiz Question**
+***
 ![Screenshot 2024-12-20 at 20 23 10](https://github.com/user-attachments/assets/51ea8381-9a8c-4597-851e-badd9539e381)
+<br/>
+**Empty selection in Quiz Question**
+***
 ![Screenshot 2024-12-20 at 20 23 24](https://github.com/user-attachments/assets/64688b32-7c92-46d2-9ff8-a98edfe13cb9)
+<br/>
+**Definition Hint in Quiz Question**
+***
 ![Screenshot 2024-12-20 at 20 23 34](https://github.com/user-attachments/assets/4aa9267c-ceb5-411c-9a71-643997a9490e)
+<br/>
+**Quiz result screen**
+***
 ![Screenshot 2024-12-20 at 20 25 06](https://github.com/user-attachments/assets/761d4104-4d96-4ae3-8fcf-e4090539bf3a)
+<br/>
+**Rating a quiz**
+***
 ![Screenshot 2024-12-20 at 20 26 32](https://github.com/user-attachments/assets/711acaf7-9e49-42b5-bcf8-f1b6bebbb2bb)
+<br/>
+**Quiz title**
+***
 ![Screenshot 2024-12-20 at 20 26 42](https://github.com/user-attachments/assets/e1398da2-44c3-40bf-a3ea-6b3b8cc6f741)
+<br/>
+**Quiz description**
+***
 ![Screenshot 2024-12-20 at 20 26 57](https://github.com/user-attachments/assets/b90e8e64-d442-4515-9a14-aaf1dec35199)
+<br/>
+**Quiz tags**
+***
 ![Screenshot 2024-12-20 at 20 27 11](https://github.com/user-attachments/assets/f3d4f359-8296-4e72-86dd-f844ed5bbebb)
+<br/>
+**Quiz tags searching**
+***
 ![Screenshot 2024-12-20 at 20 27 32](https://github.com/user-attachments/assets/2b036787-a45f-4053-9468-e592c8688632)
+<br/>
+**Quiz tags selecting**
+***
 ![Screenshot 2024-12-20 at 20 27 38](https://github.com/user-attachments/assets/89d72c95-09d5-4c37-b613-e344ac8124e7)
+<br/>
+**Quiz type selecting**
+***
 ![Screenshot 2024-12-20 at 20 27 45](https://github.com/user-attachments/assets/d5621ab6-18e2-4a17-98bc-7d1a73b70c0b)
+<br/>
+**Quiz question typing**
+***
 ![Screenshot 2024-12-20 at 20 28 01](https://github.com/user-attachments/assets/3fe28bae-c8de-4702-b4a3-4121077f9ac8)
+<br/>
+**Retrieving correct sense in quiz question**
+***
 ![Screenshot 2024-12-20 at 20 28 11](https://github.com/user-attachments/assets/701c1e05-1e91-4d54-9a0e-78783436f8e8)
+<br/>
+**Selecting correct sense in quiz question**
+***
 ![Screenshot 2024-12-20 at 20 28 25](https://github.com/user-attachments/assets/8b9caf18-7751-42a2-a185-53286c67ffee)
-![Screenshot 2024-12-20 at 20 28 45](https://github.com/user-attachments/assets/488321d2-fa64-402c-b690-2eae89d7bf92)
+<br/>
+**Selecting the location of the correct sense in quiz options**
+***
 ![Screenshot 2024-12-20 at 20 29 02](https://github.com/user-attachments/assets/c92da171-9399-41c0-90f4-7fb1a27f8b41)
+<br/>
+**Hint type selection**
+***
 ![Screenshot 2024-12-20 at 20 29 08](https://github.com/user-attachments/assets/c076ecb8-7023-4298-ad86-4f782aa4ba60)
+<br/>
+**Hint selection**
+***
 ![Screenshot 2024-12-20 at 20 29 23](https://github.com/user-attachments/assets/0b65525d-28fc-458f-bb1d-b98776911d7b)
+<br/>
+**Review on creating a quiz**
+***
 ![Screenshot 2024-12-20 at 20 31 14](https://github.com/user-attachments/assets/348b5802-de65-4c4a-917b-5e2e916e81b2)
+<br/>
+**Forum leaderboard - mockdata**
+***
 ![Screenshot 2024-12-20 at 20 31 18](https://github.com/user-attachments/assets/bbf4e5d0-b280-404c-a116-ed80fa4ba6f1)
+<br/>
+**Quiz leaderboard - mockdata**
+***
 ![Screenshot 2024-12-20 at 20 31 38](https://github.com/user-attachments/assets/2b963ba9-242f-4fe1-b5fa-ea8b6fe95347)
+<br/>
+**My Quizzes tab on Profile**
+***
 ![Screenshot 2024-12-20 at 20 31 50](https://github.com/user-attachments/assets/4cd7f5e2-e336-470c-a891-eda82bd89c12)
+<br/>
+**My Questions tab on Profile**
+***
 ![Screenshot 2024-12-20 at 20 31 56](https://github.com/user-attachments/assets/f693223e-fb2c-4d0a-b68b-d2d949271f55)
+<br/>
+**Bookmarked Questions tab on Profile**
+***
 ![Screenshot 2024-12-20 at 20 32 01](https://github.com/user-attachments/assets/345b4c80-bc3d-4aba-a625-5d733b2990e4)
+<br/>
+**Upvoted Questions tab on Profile**
+***
