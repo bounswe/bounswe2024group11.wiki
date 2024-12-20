@@ -34,7 +34,7 @@
 ## Week 10: 8- 14 December
 | Task                                                      | Type      | Estimated Time | Time Taken 
 |-----------------------------------------------------------|-----------|------------|-----|
-| Implemented interest endpoint for the user experience and to be used in profile page [#767](https://github.com/bounswe/bounswe2024group11/issues/767)  
+| Implemented interest endpoint for the user experience and to be used in profile page [#767](https://github.com/bounswe/bounswe2024group11/issues/767) |Implementation|  
 | Implemented achievements endpoint for the user experience and to be used in profile page [#756](https://github.com/bounswe/bounswe2024group11/issues/756) | Implementation | 1 hour | 1 hour |
 | Implemented proficiency API to be used in feed and filtering functionality [#795](https://github.com/bounswe/bounswe2024group11/issues/795) | Implementation | 1 hour | 1 hour |
 |Fixed taken quizzes endpoint (The fix is requested by the client team and I tried to find the solution for this) with Mücahit Erdoğan Ünlü. [#814](https://github.com/bounswe/bounswe2024group11/issues/814) | Implementation |1 hour | 1 hour |
