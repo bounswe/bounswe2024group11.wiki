@@ -2,6 +2,10 @@
 
 [Personal Effort Document](https://github.com/bounswe/bounswe2024group11/wiki/Personal-Effort-(%C3%9Cmit-Can-Evleksiz))
 
+> [56] [All My CM3 Issues](https://github.com/bounswe/bounswe2024group11/issues?page=1&q=assignee%3A%40me+is%3Aclosed+is%3Aissue+milestone%3A%22Customer+Milestone+3%22).
+
+> [21] [All My CM3 PRs](https://github.com/bounswe/bounswe2024group11/pulls?q=assignee%3A%40me+is%3Aclosed+is%3Apr+milestone%3A%22Customer+Milestone+3%22).
+
 #### Role
   - Frontend
 
@@ -47,9 +51,7 @@
 - Added an English proficiency selector during the registration process and updated the profile page with this feature.
 - Populated the database with realistic forum questions, tags, and quizzes using a mix of app interface interaction, local development, scripting, and efficient use of Django fixtures for MySQL.
 
-> [56] All CM3 issues assigned to me can be found in [this link](https://github.com/bounswe/bounswe2024group11/issues?page=1&q=assignee%3A%40me+is%3Aclosed+is%3Aissue+milestone%3A%22Customer+Milestone+3%22).
 
-> [21] All my PR's regarding the CM3 can be found in [this link](https://github.com/bounswe/bounswe2024group11/pulls?q=assignee%3A%40me+is%3Aclosed+is%3Apr+milestone%3A%22Customer+Milestone+3%22).
 
 #### Code-Related Significant Issues
 
