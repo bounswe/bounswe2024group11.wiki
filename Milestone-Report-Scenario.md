@@ -1,6 +1,13 @@
 ### UI/UX
 
+![Screenshot from 2024-12-20 20-16-18](https://github.com/user-attachments/assets/198bf2ef-0088-445c-a49b-524c629af052)
+![Screenshot from 2024-12-20 20-17-09](https://github.com/user-attachments/assets/f2d36207-03a8-4d70-820e-0d2f790d4d3a)
+![Screenshot from 2024-12-20 20-18-57](https://github.com/user-attachments/assets/e7729009-1fd7-485c-bed1-372561be949f)
+![Screenshot from 2024-12-20 20-19-31](https://github.com/user-attachments/assets/984155cf-63ac-48c3-badc-92dd6db8c558)
+![Screenshot from 2024-12-20 20-20-06](https://github.com/user-attachments/assets/6dd6f22e-1c50-4288-a3e3-ba7c0fb7df40)
 
+
+![Screenshot from 2024-12-20 20-21-44](https://github.com/user-attachments/assets/7229d545-bdd2-4fa0-b7a5-69b4170f44af)
 ### Scenario
 
 Ali Yılmaz is a university student in Turkey who is passionate about cars and improving his English skills to enhance his career prospects and travel opportunities. He has a busy schedule with classes and a part-time job, so he often studies English during short breaks between his commitments. He wants to solve quizzes. Ali has tried several language-learning apps before, but he often felt they lacked culturally relevant content and practical learning resources tailored to his needs as a Turkish speaker. So he wants to see quizzes pertinent to his interests. Since he is just learning English, he does not wish to see quizzes too hard for him but he also wants to see harder quizzes when he improves his English sufficiently. However, just having quizzes is not enough for him. He needs a competition mechanism to keep him motivated and engaged. He wants to compete against other users and be able to get achievements.
