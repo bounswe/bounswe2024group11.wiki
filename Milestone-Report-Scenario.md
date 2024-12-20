@@ -1,4 +1,4 @@
-### UI/UX
+### User Interface / User Experience
 
 ![Screenshot from 2024-12-20 20-16-18](https://github.com/user-attachments/assets/198bf2ef-0088-445c-a49b-524c629af052)
 ![Screenshot from 2024-12-20 20-17-09](https://github.com/user-attachments/assets/f2d36207-03a8-4d70-820e-0d2f790d4d3a)
