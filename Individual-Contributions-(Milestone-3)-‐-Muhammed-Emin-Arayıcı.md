@@ -46,3 +46,9 @@ Example test result:
 ![Screenshot 2024-12-20 at 21 04 26](https://github.com/user-attachments/assets/f442e2d4-c179-4bd0-ad5b-e48701cb7509)
 
 
+---
+
+
+GitHub's contributions stats:
+
+![Screenshot 2024-12-20 at 21 20 39](https://github.com/user-attachments/assets/ff3dca1f-72cf-48d4-b772-64d74ed72140)
