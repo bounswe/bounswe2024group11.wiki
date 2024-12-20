@@ -28,8 +28,11 @@ The homepage's network part shows forum questions from the users you follow.
 - First, you need to enter a text to create a question. Later you will be asked to pick the correct option then you need to add the wrong options. You can shuffle the ordering of the options. 
 *************
 ![Screenshot from 2024-12-20 20-26-20](https://github.com/user-attachments/assets/50b47369-3a5b-4d9c-8541-87a1a1581790)
-- You can provide a hint for the question. This can be a synonym, definition, or image fetched by Turquiz or a custom synonym, definition, or image provided by the user. You can add more questions by clicking the add question button.
+- You can provide a hint for the question. This can be a synonym, definition, or image fetched by Turquiz or a custom synonym, definition, or image provided by the user. You can add more questions by clicking the add question button. You can submit the quiz when you are satisfied.
+******************
 ![Screenshot from 2024-12-20 20-26-50](https://github.com/user-attachments/assets/08861951-a13d-4be4-9c6f-437b7c12121e)
+- You can view forum questions on the forum page. You can click a question for more details. You can search forum questions based on tags or sort them based on the defined filters or you can create a question.
+*************************************
 ![Screenshot from 2024-12-20 20-27-30](https://github.com/user-attachments/assets/da5a145b-b763-4176-b50c-ec13c0f0b27f)
 ![Screenshot from 2024-12-20 20-28-21](https://github.com/user-attachments/assets/e34822ee-8232-4c3e-8bd7-7db0ccc14082)
 ![Screenshot from 2024-12-20 20-28-49](https://github.com/user-attachments/assets/4fb60554-c5bb-47a0-bd80-c9fed14fc2f6)
