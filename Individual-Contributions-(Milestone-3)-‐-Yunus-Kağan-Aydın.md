@@ -28,7 +28,7 @@
 |-----------|-----------|--------------------|
 | Populate Database Forum Questions | Populated 100 forum questions on frontend in order to have a realistic forum screen |[#893](https://github.com/bounswe/bounswe2024group11/issues/893) |
 | Implement Edit and Delete Functionalities on Forum Questions for Mobile Application | The mobile application needs edit and delete features on forum questions. |[#744](https://github.com/bounswe/bounswe2024group11/issues/744) [#745](https://github.com/bounswe/bounswe2024group11/pull/745) |
-| Implement Edit and Delete Functionalities on Forum Answers for Mobile Application | Populated 100 forum questions on frontend in order to have a realistic forum screen |[#806](https://github.com/bounswe/bounswe2024group11/issues/806) [#807](https://github.com/bounswe/bounswe2024group11/pull/807) |
+| Implement Edit and Delete Functionalities on Forum Answers for Mobile Application | The mobile application needs edit and delete features on forum answers. |[#806](https://github.com/bounswe/bounswe2024group11/issues/806) [#807](https://github.com/bounswe/bounswe2024group11/pull/807) |
 | Implement Profile Screen for Mobile Application | The mobile application has user info, my quizzes, solved quizzes and forum questions related to the user by creating, bookmarking and upvoting. |[#732](https://github.com/bounswe/bounswe2024group11/issues/732) [#807](https://github.com/bounswe/bounswe2024group11/pull/807) |
  
 
