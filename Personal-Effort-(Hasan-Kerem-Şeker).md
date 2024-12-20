@@ -61,7 +61,9 @@
 | [Implemented Toast Message on Forum Actions on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/773) [Commit Link](https://github.com/bounswe/bounswe2024group11/pull/834/commits/513417e2399e0f233828410c6c2229d6db484c10)| Implementation(Client) | 15 minutes | 15 minutes |
 | [Implemented Viewing Semantically Related Forum Questions on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/774) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/781)| Implementation(Client) | 1 hour | 2 hours |
 | [Implemented View Solved Quizzes on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/813) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/819)| Implementation(Client) | 1 hour | 2 hours |
-
+| Helped Backend Implementing Image Upload [Commit Link](https://github.com/bounswe/bounswe2024group11/pull/779/commits/1a3ea3c9cee9a9e72f8f023eb8c0f21764375be5)| Implementation(Backend) | 10 minutes | 20 minutes |
+| Fix not showşng tags on Forum QUestions on the Backend [Commit Link]
+(https://github.com/bounswe/bounswe2024group11/pull/779/commits/4289e04d33e4b8052c81fafee65607988a71f08a)| Fix(Backend) | 10 minutes | 20 minutes |
 
 ## Week 11: 15 - 21 December
 | Task                                                      | Type      | Estimated Time | Time Taken 
