@@ -1,0 +1,5 @@
+Ali Yılmaz is a university student in Turkey who is passionate about improving his English skills to enhance his career prospects and travel opportunities. He has a busy schedule with classes and a part-time job, so he often studies English during short breaks between his commitments. He wants to solve quizzes. Ali has tried several language-learning apps before, but he often felt they lacked culturally relevant content and practical learning resources tailored to his needs as a Turkish speaker. So he wants to see quizzes relevant to his interests.
+ He also wants to create online quizzes about the topics he likes. Recently, a friend mentioned a new app designed specifically for Turkish speakers learning English, which combines interactive quizzes with community-driven forums for discussion and practice. 
+He also uses the forum feature of the platform in order to deeply learn about words about sports in English. Moreover, he wants to discover other users, that are related with sports in the platform and follow them for further related content in English. He also wants to upvote and bookmark the post he liked.
+
+
