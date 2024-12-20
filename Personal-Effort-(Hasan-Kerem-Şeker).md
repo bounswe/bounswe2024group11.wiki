@@ -49,3 +49,26 @@
 |[Implemented Forum Pagination On ClientSide](https://github.com/bounswe/bounswe2024group11/issues/675) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/680/commits/f8bae35be674a98ad50572297a8155f17f5e27cb) which contains client/src/hooks/pagination.ts file. | Implementation(Client) | 1 hour | 2 hours |
 | [Implemented Initial Profile Page](https://github.com/bounswe/bounswe2024group11/issues/723) for client. [Pr link](https://github.com/bounswe/bounswe2024group11/pull/707) | Implementation(Client) | 2 hours | 3 hours |
 | [Connected Quizzes Page to the Backend](https://github.com/bounswe/bounswe2024group11/pull/680) | Implementation(Client) | 2 hours | 2.5 hours |
+
+## Week 10: 8 - 14 December
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----|
+| [Implemented image upload for the Forum Questions on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/739) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/779)| Implementation(Client) | 1 hour | 2 hours |
+| [Implemented Explicit Voiceover and Component Pronounication on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/752) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/786)| Implementation(Client)  | 2 hours | 90 minutes |
+| [Wrote Unit Tests For Snake Case to Title Case Utility Function](https://github.com/bounswe/bounswe2024group11/issues/757) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/834)| Test(Client) | 10 minutes | 10 minutes | 
+|[Implemented View Switching on Forum Images on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/768) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/779)| Implementation(Client) | 20 minutes | 20 minutes |
+| [Implement block, unblock, follow, unfollow features on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/771) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/819)| Implementation(Client) | 1 hour | 2 hours |
+| [Implemented Toast Message on Forum Actions on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/773) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/834)| Implementation(Client) | 15 minutes | 15 minutes |
+| [Implemented Viewing Semantically Related Forum Questions on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/774) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/781)| Implementation(Client) | 1 hour | 2 hours |
+| [Implemented View Solved Quizzes on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/813) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/819)| Implementation(Client) | 1 hour | 2 hours |
+
+
+## Week 11: 15 - 21 December
+| Task                                                      | Type      | Estimated Time | Time Taken 
+|-----------------------------------------------------------|-----------|------------|-----|
+|[Enhanced Ask Community Default Text](https://github.com/bounswe/bounswe2024group11/issues/792) [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/834)| Implementation(Client) | 30 minutes | 30 minutes |
+| [Fixed Quiz Author Profile Redirection Bug](https://github.com/bounswe/bounswe2024group11/issues/802)| Bug Fix(Client) | 30 minutes | 30 minutes |
+|[Implemented Fallback Image on Uploaded Photos](https://github.com/bounswe/bounswe2024group11/issues/803) [Commit Link](https://github.com/bounswe/bounswe2024group11/pull/819/commits/53990a24e2cbec90ea5e70d01591e7ca58c0fd1e) and later overhauled by Ümit Can [Pr Link](https://github.com/bounswe/bounswe2024group11/pull/830)| Implementation(Client) | 1 hour | 30 minutes |
+| [Removed N/A from unrated Quizzes on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/822) [Commit Link](https://github.com/bounswe/bounswe2024group11/pull/834/commits/327dfa8c50e299ba80e38ef5d2e6d8882955837d)| Improvement(Client) | 10 minutes | 20 minutes |
+| [Implemented Client Side Pagination & Load More Button for Profile Items on the Frontend](https://github.com/bounswe/bounswe2024group11/issues/824) [Commit Link](https://github.com/bounswe/bounswe2024group11/pull/834/commits/655ed561ee28356ddb8573b2c1a0e6314c6b1151) | | 2 hours | 2 hours|
+
