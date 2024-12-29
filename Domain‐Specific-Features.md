@@ -1,6 +1,6 @@
 | **Feature** | **Why It's Specific**   | **Progress Status**   |
 |-------------|---------------------------|------------------------------------------------|
-| Setting proficiency level in English at register phase.      | Specific to our platform which is focused on language learning and necessary for tailoring content to users' skill levels in order to use it on classification in quiz and leaderboard parts.  | None | Not Started |
+| Setting proficiency level in English at register phase.      | Specific to our platform which is focused on language learning and necessary for tailoring content to users' skill levels in order to use it on classification in quiz and leaderboard parts.  | Completed in Web|
 | Using [Babelnet](https://babelnet.org/) for the translations.      | Specific to our platform that uses babelnet to match the translations.  | Completed |
 | Creating endpoint for tagging      | Specific to our platform that uses a tagging endpoint in order to use it on quiz creation and forum question creation pages.   | Completed |
 | Hint options     | Specific to our platform which has different hint options such as definition, image, synonym, example, custom or none.  | In progress |
